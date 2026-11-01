@@ -11,8 +11,9 @@
 5. 국가 권력: `core-relations.csv`, `core-positions.csv`, `institution-aliases.csv` → 지도·협의·겸임·기관 동체를 판별한다.
 6. 법원: `judicial-courts.csv`, `judicial-territorial-jurisdiction.csv`. **행정상 상급과 사법상 관할은 구별**한다.
 7. 당: `party-local-candidates.csv`의 설치가능 후보는 실제 설치완료가 **아니다**.
-8. 기타: `local-election-commissions.csv`·`oreskal-election-review.csv`, `social-organizations.csv`·`social-central-units.csv`·`social-local-offices.csv`, `universities.csv`, `facilities.csv`.
-9. 제한·미정 사항: `PHASE2-VALIDATION.md`, `OPEN-ITEMS.md`, 각 `*-AUDIT.md` 문서.
+8. 군종별 부대유형: `military-echelon-types.csv`는 실제 군부대 명부가 아닌 법정 편제 **유형**이다. 명칭 불일치는 `MILITARY-STRUCTURE-AUDIT.md`에서 보존한다.
+9. 기타: `local-election-commissions.csv`·`oreskal-election-review.csv`, `social-organizations.csv`·`social-central-units.csv`·`social-local-offices.csv`, `universities.csv`, `facilities.csv`.
+10. 제한·미정 사항: `PHASE2-VALIDATION.md`, `OPEN-ITEMS.md`, 각 `*-AUDIT.md` 문서.
 
 ## 법령의 사실·템플릿·실제 상태의 구분
 
@@ -43,6 +44,7 @@
 | 당 지방위원회 | 697개 **설치 후보만 등록** |
 | 국립종합대학 | 13개 설치 원칙, 비수도 12곳의 공식 교명 확인대기 |
 | 주요 청사 | 6곳의 명칭과 확인된 위치·규모 |
+| 인민군 법정 편제유형 | 20개 유형 레코드 (공군 명칭 충돌 별도 표시) |
 
 위 합계를 **모두 독립된 실존 기관 수**로 더해서는 안 된다. 부서·별칭·유형·후보·표준편제가 혼재하며, 중복기관을 별도 통제한다.
 
