@@ -1,0 +1,3 @@
+canonical_institution_id,alias_institution_id,alias_name,reason,source_clause,status
+"C-AG-S02-N016","C-GOV-OFFICE","내각사무처","각료평의회법에서 정의한 기관과 내각사무처 직제 규정에 따른 기관은 동일 실체","S01-N005 제26조; S02-N016","동일기관-중복인스턴스 금지"
+"C-AG-S02-N041","X-RAIL-HEAD","철도총국","교통성 부령과 철도총국법이 동일한 철도총국을 규율","S01-N085 제5조; S02-N041","동일기관-중복인스턴스 금지"
