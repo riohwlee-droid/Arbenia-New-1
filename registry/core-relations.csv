@@ -7,4 +7,4 @@ source_institution_id,target_institution_id,relation_type,legal_basis,notes
 "C-PARTY-GENSEC-OFF","C-RAC-CHAIR-SEC","조건부 인력겸임","S03 총비서실 사무처 조직에 관한 총비서 지시 제3조","동일인이 총비서 및 국가사무위원장 겸직할 때에만 적용"
 "C-PARTY-MIL","C-ARMED","당의 군 지도 관계","S01-N023 제21조; S01-N025 제11조","국가 최고사령관·군 지휘계통 대체 금지"
 "C-SECURITY","C-GOV-COM","행정협조","S01-N006 제41조","특수중앙기관이며 각료평의회 직속 부처라고 추정하지 않음"
-"C-GUARD","C-RAC","경호 대상 국가기관 지원","S01-N006 제40조; S01-N054","청사 내 동거·지원과 법적 직속은 별개"
+"C-GUARD","C-RAC","경호 대상 국가기관 지원","S01-N006 제40조; S01-N056","청사 내 동거·지원과 법적 직속은 별개"
