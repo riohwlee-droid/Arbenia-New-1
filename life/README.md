@@ -1,5 +1,7 @@
 # 5번 생활제도 수동 운영 구성
 
+> **추가 보완 완료:** [5·6번 구체 판정·장부 계약](../implementation/phase56/README.md), [44건 전후상태 검토](../verification/phase56/README.md), [확인/해결한 미정](../implementation/phase56/DEPENDENCY-RESOLUTIONS.csv).
+
 법적 구조를 실제 사건과 장부로 연결하기 위한 분야별 절차를 정의했다. **각 절차의 원문 판정·서명·의결·대장 갱신은 대화 운영자가 직접 수행한다.** 자동 실행·자동 저장은 없다.
 
 | 모듈 | 내용 | 처리 경로 수 |

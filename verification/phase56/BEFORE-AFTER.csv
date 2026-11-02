@@ -1,0 +1,258 @@
+case_id,field,before,after
+T56-001,out_approved,true,true
+T56-001,in_approved,false,false
+T56-001,registered_address,"""TST-ADDR-A""","""TST-ADDR-A"""
+T56-001,move_case,"""해당없음:결과전용""","""전입확인대기"""
+T56-002,active_registration,"""TST-REG-A 상시""","""TST-REG-B 집단"""
+T56-002,new_registration_approved,true,true
+T56-002,new_kind,"""집단 비수용시설""","""집단 비수용시설"""
+T56-002,old_status,"""해당없음:결과전용""","""신등록시점 효력종료"""
+T56-002,old_history_preserved,"""해당없음:결과전용""",true
+T56-003,type,"""일반""","""일반"""
+T56-003,total,7,7
+T56-003,present,4,4
+T56-003,for,3,3
+T56-003,composition_valid,true,true
+T56-003,quorum,"""해당없음:결과전용""",true
+T56-003,vote_passed,"""해당없음:결과전용""",true
+T56-003,allocation,"""해당없음:결과전용""","""개별주택/적격/문서 추가확인"""
+T56-004,type,"""직장""","""직장"""
+T56-004,total,7,7
+T56-004,present,4,4
+T56-004,for,3,3
+T56-004,composition_valid,true,true
+T56-004,quorum,"""해당없음:결과전용""",false
+T56-004,vote_passed,"""해당없음:결과전용""",false
+T56-004,allocation,"""해당없음:결과전용""","""미확정"""
+T56-005,school_year,2026,2026
+T56-005,year_turns_six,2026,2026
+T56-005,seat_and_district,"""미입력""","""미입력"""
+T56-005,age_cohort,"""해당없음:결과전용""",true
+T56-005,enrolment,"""해당없음:결과전용""","""학구/배정확인대기"""
+T56-006,approved_capacity,20,20
+T56-006,current_registered,20,20
+T56-006,proposed_new,1,1
+T56-006,allow_extra_admission,"""해당없음:결과전용""",false
+T56-006,registered_count,"""해당없음:결과전용""",20
+T56-007,emergency,true,true
+T56-007,citizen_card_present,false,false
+T56-007,care_started,false,false
+T56-007,required_emergency_care,"""해당없음:결과전용""","""즉시진행"""
+T56-007,administrative_check,"""해당없음:결과전용""","""병행"""
+T56-007,delay_for_card,"""해당없음:결과전용""",false
+T56-008,procedure,"""주요침습처치""","""주요침습처치"""
+T56-008,qualified_clinician,false,false
+T56-008,emergency_support_available,true,true
+T56-008,qualified_procedure_approval,"""해당없음:결과전용""",false
+T56-008,required_emergency_support,"""해당없음:결과전용""","""계속"""
+T56-008,referral,"""해당없음:결과전용""","""자격기관연계"""
+T56-009,home_kind,"""직속오르에스칼""","""직속오르에스칼"""
+T56-009,adjacent,true,true
+T56-009,destination_same_tier1,false,false
+T56-009,other_exemption,false,false
+T56-009,free_by_adjacency,"""해당없음:결과전용""",false
+T56-009,travel_permit,"""해당없음:결과전용""","""필요경로 확인"""
+T56-010,same_tier1_trip,true,true
+T56-010,possible_delegation_clause,true,true
+T56-010,actual_delegation_document,null,null
+T56-010,local_issue_authority,"""해당없음:결과전용""","""미확인"""
+T56-010,application,"""해당없음:결과전용""","""접수/내무성 경로 가능"""
+T56-010,issued_permit,"""해당없음:결과전용""",null
+T56-011,divorce_decision,true,true
+T56-011,family_register_updated,false,false
+T56-011,resident_register_updated,false,false
+T56-011,divorce_effective,"""해당없음:결과전용""",false
+T56-011,notification_case,"""해당없음:결과전용""","""내무등록체계 통보/등록대기"""
+T56-012,urgent_protection,true,true
+T56-012,local_temporary_guardian_decision,true,true
+T56-012,court_final_guardian_decision,false,false
+T56-012,temporary_guardian,"""해당없음:결과전용""","""지방결정범위에서 기록"""
+T56-012,final_guardian,"""해당없음:결과전용""","""법원결정대기"""
+T56-012,adoption,"""해당없음:결과전용""",false
+T56-013,weekday,"""일요일""","""일요일"""
+T56-013,start_hour,9,9
+T56-013,duration_minutes,360,360
+T56-013,schedule_legal_duration,"""해당없음:결과전용""",false
+T56-013,published_as_valid,"""해당없음:결과전용""",false
+T56-014,year_lates,4,5
+T56-014,new_confirmed_late,1,1
+T56-014,already_reported_for_same_event,false,false
+T56-014,upward_report_case,"""해당없음:결과전용""","""생성"""
+T56-014,conviction,"""해당없음:결과전용""",false
+T56-015,standard_type,"""권고""","""권고"""
+T56-015,contract_adopts,true,true
+T56-015,law_requires,false,false
+T56-015,certificate_basis,false,false
+T56-015,standard_binding,"""해당없음:결과전용""",true
+T56-015,inspection_basis,"""해당없음:결과전용""","""해당계약/표준"""
+T56-016,production_plan_approved,true,true
+T56-016,appropriation_limit,null,null
+T56-016,proposed_commitment,100,100
+T56-016,commitment_approved,"""해당없음:결과전용""",false
+T56-016,issue,"""해당없음:결과전용""","""예산배정/목적·한도확인대기"""
+T56-017,members,29,29
+T56-017,present,16,16
+T56-017,for,9,9
+T56-017,important,false,false
+T56-017,quorum,"""해당없음:결과전용""",true
+T56-017,motion_passed,"""해당없음:결과전용""",true
+T56-018,members,29,29
+T56-018,present,16,16
+T56-018,for,9,9
+T56-018,important,true,true
+T56-018,quorum,"""해당없음:결과전용""",true
+T56-018,motion_passed,"""해당없음:결과전용""",false
+T56-018,required_for,"""해당없음:결과전용""",11
+T56-019,raw_material_below_standard,true,true
+T56-019,important_process,true,true
+T56-019,agreed_correction_plan,false,false
+T56-019,normal_input_authorised,"""해당없음:결과전용""",false
+T56-019,material_status,"""해당없음:결과전용""","""보정협의/책임확인대기"""
+T56-020,critical_machine,true,true
+T56-020,test_run_complete,true,true
+T56-020,major_defect,true,true
+T56-020,shipment_authorised,"""해당없음:결과전용""",false
+T56-020,defect_case,"""해당없음:결과전용""","""보완/재검사"""
+T56-021,construction_approval,true,true
+T56-021,all_required_inspections_passed,true,true
+T56-021,grid_confirmation,true,true
+T56-021,operating_authority_and_resources,true,true
+T56-021,inspection_barrier_cleared,"""해당없음:결과전용""",true
+T56-021,operation_ready,"""해당없음:결과전용""","""해당 발령/시각대로 기록가능"""
+T56-022,construction_approval,true,true
+T56-022,all_required_inspections_passed,false,false
+T56-022,grid_confirmation,true,true
+T56-022,commercial_operation,"""해당없음:결과전용""",false
+T56-022,planned_operation,"""해당없음:결과전용""",false
+T56-023,registration_exception_valid,true,true
+T56-023,airworthiness_valid,false,false
+T56-023,crew_qualified,true,true
+T56-023,ordinary_operation_authorised,"""해당없음:결과전용""",false
+T56-023,issue,"""해당없음:결과전용""","""감항요건 미충족"""
+T56-024,origin_stock_t,30,20
+T56-024,dispatched_t,10,10
+T56-024,destination_stock_t,0,0
+T56-024,received,false,false
+T56-024,in_transit_t,"""해당없음:결과전용""",10
+T56-024,custody,"""해당없음:결과전용""","""운송기관"""
+T56-025,citizen_age,20,20
+T56-025,sex,"""여성""","""여성"""
+T56-025,deferment_or_exemption,false,false
+T56-025,extension_order,false,false
+T56-025,conscription_subject,"""해당없음:결과전용""",true
+T56-025,ordinary_term_years,"""해당없음:결과전용""",3
+T56-025,actual_release,"""해당없음:결과전용""","""입영/기간산정/전역결정 확인"""
+T56-026,volunteer_application,true,true
+T56-026,served_as_private,false,false
+T56-026,nco_promotion_training,false,false
+T56-026,direct_nco_appointment,"""해당없음:결과전용""",false
+T56-026,possible_route,"""해당없음:결과전용""","""병 입대/복무→심사/교육→부사관"""
+T56-027,special_warrant_rejected,true,true
+T56-027,elapsed_hours,23,23
+T56-027,measure_stopped,true,true
+T56-027,restored,true,true
+T56-027,stop_restoration_deadline_breached,"""해당없음:결과전용""",false
+T56-027,record_retained,"""해당없음:결과전용""",true
+T56-028,special_warrant_rejected,true,true
+T56-028,elapsed_hours,26,26
+T56-028,measure_stopped,false,false
+T56-028,restored,false,false
+T56-028,stop_restoration_deadline_breached,"""해당없음:결과전용""",true
+T56-028,custody_label,"""해당없음:결과전용""","""기한위반 쟁점"""
+T56-028,lawful_completion,"""해당없음:결과전용""",false
+T56-029,decision_type,"""판결""","""판결"""
+T56-029,special_period,false,false
+T56-029,appeal_within_10_days,false,false
+T56-029,ten_day_period_legally_elapsed,true,true
+T56-029,ordinary_finality,"""해당없음:결과전용""",true
+T56-029,reconsideration,"""해당없음:결과전용""","""별도 법정 개시 없으면 생성안함"""
+T56-030,fixed_term_years,6,6
+T56-030,served_years,4,4
+T56-030,conduct_good,true,true
+T56-030,special_restriction,false,false
+T56-030,parole_decision,false,false
+T56-030,ordinary_parole_review_threshold,"""해당없음:결과전용""",true
+T56-030,released,"""해당없음:결과전용""",false
+T56-030,remaining_years,"""해당없음:결과전용""",2
+T56-031,used_citizen_passport,true,true
+T56-031,elapsed_hours,18,18
+T56-031,first_report_and_deposit,true,true
+T56-031,exception,false,false
+T56-031,passport_12h_timely,"""해당없음:결과전용""",false
+T56-031,overseas_24h_outer_limit_met,"""해당없음:결과전용""",true
+T56-031,immediate_reporting_issue,"""해당없음:결과전용""","""별도평가"""
+T56-032,return_relative_day,0,0
+T56-032,report_relative_day,2,2
+T56-032,deposit_return_relative_day,4,4
+T56-032,same_day_counting_assumed,true,true
+T56-032,report_within_3_days,"""해당없음:결과전용""",true
+T56-032,passport_return_within_3_of_report,"""해당없음:결과전용""",true
+T56-032,single_return_date_deadline,"""해당없음:결과전용""",false
+T56-033,grade,"""조건부공개""","""조건부공개"""
+T56-033,review_complete,true,true
+T56-033,required_edits_fulfilled,false,false
+T56-033,distribution_authorised,"""해당없음:결과전용""",false
+T56-033,public_knowledge_generated,"""해당없음:결과전용""",false
+T56-034,grade,"""제한공개""","""제한공개"""
+T56-034,allowed_audience,"[""TST-ORG-A""]","[""TST-ORG-A""]"
+T56-034,recipient,"""TST-ORG-A""","""TST-ORG-A"""
+T56-034,other_requirements_met,true,true
+T56-034,distribution_to_recipient,"""해당없음:결과전용""",true
+T56-034,distribution_to_all_residents,"""해당없음:결과전용""",false
+T56-035,base_rank,"""제3급 과장관""","""제3급 과장관"""
+T56-035,concurrent_rank,"""제3급 국장관""","""제3급 국장관"""
+T56-035,lawful_taking_office,true,true
+T56-035,register_updated,false,false
+T56-035,effective_rank,"""해당없음:결과전용""","""제3급 국장관"""
+T56-035,effective_from,"""해당없음:결과전용""","""취임일"""
+T56-035,original_position_power_expanded,"""해당없음:결과전용""",false
+T56-036,baseline_before_first_special,"""제3급 과장관""","""제3급 과장관"""
+T56-036,independent_promotion,"""제2급 과장관""","""제2급 과장관"""
+T56-036,concurrent_offices,"[""제3급 국장관"", ""제2급 국장관""]","[""제3급 국장관"", ""제2급 국장관""]"
+T56-036,after_higher_office_ends,"""해당없음:결과전용""","""제3급 국장관"""
+T56-036,after_all_concurrent_end,"""해당없음:결과전용""","""제2급 과장관"""
+T56-036,naive_original_rank_restore,"""해당없음:결과전용""",false
+T56-037,members,100,100
+T56-037,public_vote,true,true
+T56-037,lawful_nomination,true,true
+T56-037,for,51,51
+T56-037,election_passed,"""해당없음:결과전용""",true
+T56-037,state_or_military_office_granted,"""해당없음:결과전용""",false
+T56-038,final_selection_approved,true,true
+T56-038,registered,false,false
+T56-038,training_complete,false,false
+T56-038,special_service_status,"""해당없음:결과전용""",false
+T56-038,deployment,"""해당없음:결과전용""","""등록/교육확인대기"""
+T56-039,department_has_topic,true,true
+T56-039,coercive_authority_basis,null,null
+T56-039,topic_routing,"""해당없음:결과전용""",true
+T56-039,coercive_measure_authorised,"""해당없음:결과전용""",false
+T56-039,followup,"""해당없음:결과전용""","""실체권한근거 확인"""
+T56-040,chair_oral_recognition,true,true
+T56-040,explicit_no_record_direction,true,true
+T56-040,recognition_invalid_solely_for_no_paper,"""해당없음:결과전용""",false
+T56-040,verbatim_or_summary_stored,"""해당없음:결과전용""",false
+T56-041,flag_holder,"""최고인민의회 의장""","""최고인민의회 의장"""
+T56-041,session_open,true,true
+T56-041,official_presence,true,true
+T56-041,security_exception,false,false
+T56-041,session_condition_met,"""해당없음:결과전용""",true
+T56-041,management_record,"""해당없음:결과전용""","""게양위치/시간/반출입 기록"""
+T56-042,flag_holder,"""최고인민의회 의장""","""최고인민의회 의장"""
+T56-042,session_open,false,false
+T56-042,official_presence,true,true
+T56-042,other_special_basis,false,false
+T56-042,ordinary_use_authorised,"""해당없음:결과전용""",false
+T56-042,flag_inventory_destroyed,"""해당없음:결과전용""",false
+T56-043,facility_type,"""개별특별법 운영금지 없는 일반시설""","""개별특별법 운영금지 없는 일반시설"""
+T56-043,inspection_passed,false,false
+T56-043,cabinet_safety_conditional_approval,true,true
+T56-043,condition_fulfilled,true,true
+T56-043,limited_operation_only,"""해당없음:결과전용""",true
+T56-043,passed_facility_registration,"""해당없음:결과전용""",false
+T56-044,facility_type,"""발전소""","""발전소"""
+T56-044,inspection_passed,false,false
+T56-044,general_limited_operation_approval,true,true
+T56-044,requested,"""상업/계획운전""","""상업/계획운전"""
+T56-044,automatic_individual_law_waiver,"""해당없음:결과전용""",false
+T56-044,ordinary_operation_authorised,"""해당없음:결과전용""",false

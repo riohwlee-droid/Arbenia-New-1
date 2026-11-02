@@ -60,3 +60,15 @@ delegations,실제 권한위임·대결,delegations.csv,헤더만/초기상태 �
 deadlines,기한·예정처리,deadlines.csv,헤더만/초기상태 없음
 meetings,회의·출석·표결,meetings.csv,헤더만/초기상태 없음
 transactions,대장 일괄변경·복구,transactions.csv,헤더만/초기상태 없음
+attendance_events,집회별 출결과 연간 보고기준,attendance_events.csv,헤더만/초기상태 없음
+threshold_counters,누적횟수와 이미 생성한 보고사건,threshold_counters.csv,헤더만/초기상태 없음
+rank_adjustments,겸직 특별승급·기준직급·환원,rank_adjustments.csv,헤더만/초기상태 없음
+permit_conditions,허가별 목적·기간·장소·접촉 조건,permit_conditions.csv,헤더만/초기상태 없음
+official_notifications,개별 통지와 상대기관 접수확인,official_notifications.csv,헤더만/초기상태 없음
+inventory_movements,실물수량과 보관책임 변동,inventory_movements.csv,헤더만/초기상태 없음
+case_number_sequences,공식 재판사건번호 일련순번,case_number_sequences.csv,헤더만/초기상태 없음
+case_links,상소·이송·재고·후속사건의 대응,case_links.csv,헤더만/초기상태 없음
+recurring_obligations,주·월·년 집회/보고/평가,recurring_obligations.csv,헤더만/초기상태 없음
+publication_issues,발행호별 승인·등급·배포,publication_issues.csv,헤더만/초기상태 없음
+passport_deposits,여권 임치·일시반환·재임치,passport_deposits.csv,헤더만/초기상태 없음
+special_warrants,국가안전사건 특별영장 사후통제,special_warrants.csv,헤더만/초기상태 없음

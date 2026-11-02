@@ -1,0 +1,1 @@
+movement_id,transaction_id,item_id,unit,quantity,from_custody_id,to_custody_id,dispatch_at,received_at,loss_reason,evidence_doc,status
