@@ -1,5 +1,7 @@
 # Arbenia-New-1
 
+> **이번 조문별 보완:** [13개 문서·300개 U 처리규칙](implementation/semantic/README.md), [44개 문서상 경계사례](verification/semantic/README.md)를 작성했다. **전수완료는 아니다.** 기존 개별검토45개와 구별해 추적하며, 추가 개별규칙이 필요한6,719개 U 및 혼재경계 일부는 내부미완으로 유지한다.
+
 > **3~6번 추가 보완:** [59개 상세판정과 입력/내부미완 분리](implementation/phase36/README.md). 실제 시작값의 빈칸은 추후 입력이며, 전수 의미분해 미완과는 구별한다. 전체완료로 일괄 승격하지 않았다.
 > **5·6번 후속 보완:** [22모듈·76경로의 구체 판정표122개](implementation/phase56/README.md) · [44건 고정입력 전후상태](verification/phase56/README.md). 기존61개 양식에12개를 추가하여 상태양식은 현재73개다.
 

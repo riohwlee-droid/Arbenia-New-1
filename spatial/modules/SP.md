@@ -43,3 +43,9 @@
 실제 4급 설치·경계·필지·건축과 실주소는 법령의 정적 규칙만으로 확정할 수 없다. SP 슬롯은 실제 시설 설치 사실이 아니다.
 
 이 모듈은 법령을 개정하지 않는다. 현행성·충돌·하위규범 공백은 [공백대장](../../implementation/OPEN-DEPENDENCIES.csv)에서 확인하고, 판정에 결정적인 공백은 별도 보완/해석 사건으로 분리한다.
+
+## 조문별 추가 처리규칙
+
+[S01-N067](../../implementation/semantic/rules/S01-N067.csv) · [S01-N090](../../implementation/semantic/rules/S01-N090.csv) · [S01-N091](../../implementation/semantic/rules/S01-N091.csv).
+
+이번 표는 각 원문 단위의 주체·입력/요건·처리·상태효과·예외·기한·장부를 구체화한다. 기존 규칙과 함께 적용하며, 원문이 최종 기준이다. [전체 현황/미작성 범위](../../implementation/semantic/README.md)와 [사건 적용순서](../../implementation/semantic/OPERATING-RULES.md)를 먼저 확인한다. 빈 실제값과 아직 작성되지 않은 법적 규칙을 구별한다.

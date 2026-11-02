@@ -1,5 +1,7 @@
 # 3~6번 제공자료 기준 보완
 
+> **후속 조문별 보완:** [새300개 U 규칙과 최신 전수현황](../semantic/README.md). 이 문서의603개 사용근거 수는 기존181개 규칙의 근거사용 집계이며 전수 개별해석완료 수가 아니다.
+
 2026-11-02. 실제 인물·재고를 채우는 단계와 기존 원문을 규칙으로 옮기는 단계를 구분한다.
 
 이번 보완은 **상세 판정 59개**를 추가했다. [3번 공간](../../spatial/SOURCE-DECISIONS.md) · [4번 절차](../../procedures/SOURCE-DECISIONS.md) · [5번 생활](../../life/SOURCE-DECISIONS.md) · [6번 전문](../../specialist/SOURCE-DECISIONS.md) · [판정표](ADDITIONAL-RULES.csv).
