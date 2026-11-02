@@ -24,3 +24,6 @@
 - **국가 구현 완료**: 전체 대상의 연결·해석·상태·운영검증 누락이 없음을 증빙함. **현재 이 판정은 보류**.
 
 [처리경로 전체](PROCEDURE-ROUTES.csv) · [원문 전수 연결](coverage/README.md) · [남은 의존사항](OPEN-DEPENDENCIES.csv) · [변경 이력](PHASE3-6-CHANGELOG.md)
+
+
+[전수 항·호 문자분해](clauses/README.md) · [사건번호 규칙 개별검토](semantic/README.md)

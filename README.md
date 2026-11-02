@@ -26,3 +26,6 @@
 **7번 국가 초기상태와 8번 실제 운영검증·플레이는 아직 시작하지 않았다.** 실제 4급·완전주소·재직자·예산·실재고·진행사건을 임의 확정하지 않았다. 정적 파일은 대화 운영자가 읽고 판정·수정·저장해야 바뀐다. 법령집만 읽은 AI가 자동으로 전국을 실행하는 구조는 아니다.
 
 최종 작업 기록: [3~6번 보완 기록](implementation/PHASE3-6-CHANGELOG.md).
+
+
+[전수 항·호 문자분해](implementation/clauses/README.md) · [사건번호 규칙 개별검토](implementation/semantic/README.md)

@@ -1,0 +1,3 @@
+issue_id,source_units,issue,source_check,handling
+SEM-001,S02-N049-U024,제23조5항이 등록하여에서 중단,원문 norms와 sources/S02.txt blob8c173735b05fe4bd8fd73cd00bcd94d1530e3aff 동일 결손,임의복원금지; 법원조직법 제19조의 법관직권개시 별도적용
+SEM-002,S02-N049-U011;S02-N049-U024,재고대상 제10조3항2/3심 vs 제23조1항3심 문언차,두 조문병존,상위 법원조직법/현행해석 확인; 사건번호규칙만으로 심판권 확대금지
