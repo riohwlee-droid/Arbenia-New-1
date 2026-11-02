@@ -1,19 +1,15 @@
 # Arbenia-New-1
 
-아르베니아의 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소.
+아르베니아의 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **정적 법정자료·설계·실제 국가상태를 구별한다.** GitHub Actions, Python/JavaScript 실행 코드, 외부 AI API 없이 Markdown·CSV·원본 텍스트로 구축한다.
 
 ## 먼저 읽기
 
-- **[2단계 국가·당·지역 기관 통합등록부](registry/REGISTRY.md)**
-- **[2단계 검증 결과](registry/PHASE2-VALIDATION.md)**
-- [2단계 미정·누락 추적](registry/OPEN-ITEMS.md)
-- [전체 법령 구현 목록](implementation/INDEX.md)
-- [집계·검증·현재 한계](implementation/COVERAGE.md)
-- [출처와 버전](implementation/SOURCES.md)
-- [작성·운영 기준](implementation/METHOD.md)
-- [원문 대조 작업](implementation/REVIEW.md)
-- [구현 작업 순서](implementation/ROADMAP.md)
+- **[구현 로드맵](implementation/ROADMAP.md)**: 1~8번과 각 단계의 완료수준
+- **[2번 국가기관·당·지방 등록부](registry/REGISTRY.md)** / [검증](registry/PHASE2-VALIDATION.md) / [미정](registry/OPEN-ITEMS.md)
+- **[3번 영토·주소·청사·공관·직책기](spatial/README.md)** / [청사 층별 공간](spatial/BUILDINGS-AND-FLOORS.md) / [확정성과 미정](spatial/VERIFICATION.md)
+- **[4번 규범·문서·회의·예산·구제 절차](procedures/README.md)** / [절차 23개 목록](procedures/CATALOG.csv) / [검증 명세 32개](procedures/ACCEPTANCE-TESTS.md)
+- [전체 법령 구현 목록](implementation/INDEX.md) / [원문 대조](implementation/REVIEW.md) / [출처](implementation/SOURCES.md) / [원문 누락 정정](implementation/ERRATA.md) / [운영 기준](implementation/METHOD.md)
 
-1단계에서 첨부 PDF 5개를 대상으로 185개 문서·편, 본문·부칙 6,807개 조문 표제를 집계했으나, **2단계에서 S02 부령 1건의 문서 분리 누락을 발견하여 보완**했다([정정 기록](implementation/ERRATA.md)). 기존 수치는 정정 전 집계다. **이는 구현 대상 목록이며 국가 구현 완료가 아니다.** 2단계에서는 전국 1~3급 행정구역·지방 인민기관·중앙 직제·군·당·법원·사회조직을 정적 법정대장으로 연결했다. 다만 설치 후보, 기본편제와 실제 현행 조직을 구별하며, 모든 규범·조문 및 실제 운영까지 완료된 것은 아니다. 기존 문서에는 조문별 작업·상태·출처·추출 원문이 있다. 법적 요건과 예외의 항·호별 해석은 다음 단계다.
+1단계는 PDF 5개 법령/규정 목록의 기초(옛 통계 185문서·6,807개 조문)를 작성했다. 2단계에 S02 부령 문서 1개 분리 누락을 발견해 [S02-X001](implementation/norms/S02-X001.md)을 보완했다. **옛 집계는 재계산 전 수치**다. 2단계는 실명 697개 1~3급 행정구역, 지역 기관, 중앙 직제, 사법기관, 사회조직 정적 대장을 구축했다.
 
-GitHub Actions 및 Python/JavaScript 실행 파일 없이 문서와 대장으로 관리한다. 자동 실행이나 백그라운드 운영을 전제로 하지 않는다.
+3번에서는 기존 법정구역/청사에 3개 청사의 별표 층별 공간 및 주소·공관·직책기 규칙을 연결했다. 4번에서는 핵심 국가행정 절차를 상태·권한·증빙·반례 중심으로 정의했다. **실제 4급 구역, 건물별 완전주소, 재직자, 예산액, 모든 특별절차, 실제 사건 검증·플레이는 아직 미완료**. 문서가 있다고 실제 국가가 자동 실행되는 것은 아니다.
