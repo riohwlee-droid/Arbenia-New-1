@@ -1,5 +1,6 @@
 # 4번 — 절차의 상태기계(문서로 운영)
 
+> **제공자료 추가 보완:** [원문 판정 보완](SOURCE-DECISIONS.md) · [입력과 내부 미완의 구분](../implementation/phase36/README.md).
 > **후속 보완:** [전결표·서식·특별절차](SUPPLEMENT.md) · [개별 판정서](DECISION-SHEET.md) · [저장/시간/복구](TRANSACTIONS.md) · [원문 경로](../implementation/coverage/README.md) · [생활](../life/README.md) · [전문영역](../specialist/README.md).
 
 [구현 순서](../implementation/ROADMAP.md) · [절차 목록](CATALOG.csv) · [테스트](ACCEPTANCE-TESTS.md)

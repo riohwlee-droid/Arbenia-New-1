@@ -1,5 +1,6 @@
 # Arbenia-New-1
 
+> **3~6번 추가 보완:** [59개 상세판정과 입력/내부미완 분리](implementation/phase36/README.md). 실제 시작값의 빈칸은 추후 입력이며, 전수 의미분해 미완과는 구별한다. 전체완료로 일괄 승격하지 않았다.
 > **5·6번 후속 보완:** [22모듈·76경로의 구체 판정표122개](implementation/phase56/README.md) · [44건 고정입력 전후상태](verification/phase56/README.md). 기존61개 양식에12개를 추가하여 상태양식은 현재73개다.
 
 아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
