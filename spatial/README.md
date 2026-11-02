@@ -1,5 +1,7 @@
 # 3번 — 영토·주소·청사·공관·기 체계 정적 구현
 
+> **후속 보완:** [잔여 공간 등록·확정 규칙](COMPLETION-RULES.md), [장소 연결요구](PLACE-REQUIREMENTS.csv), [4급 조사요구](FOURTH-TIER-REQUIREMENTS.csv), [상세 배치증거](ANNEX-EVIDENCE.csv)를 추가했다. 실제 전국주소 미완 상태는 유지한다.
+
 [전체 순서](../implementation/ROADMAP.md) · [2단계 기본대장](../registry/REGISTRY.md) · [검증](VERIFICATION.md)
 
 ## 무엇이 현재 존재하는가

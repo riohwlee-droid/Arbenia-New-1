@@ -1,0 +1,23 @@
+form_id,title,source_file,annex,path,status
+FORM-LAW-1,법률 제정안 서식,S02-N041,별표 1,forms/FORM-LAW-1.md,추출양식/이미지미대조
+FORM-LAW-2,법률 개정안 서식,S02-N041,별표 2,forms/FORM-LAW-2.md,추출양식/이미지미대조
+FORM-LAW-3,법률 폐지안 서식,S02-N041,별표 3,forms/FORM-LAW-3.md,추출양식/이미지미대조
+FORM-CHAIR-1,국가사무위원장령 제정안 서식,S02-N041,별표 1,forms/FORM-CHAIR-1.md,추출양식/이미지미대조
+FORM-CHAIR-2,국가사무위원장령 개정안 서식,S02-N041,별표 2,forms/FORM-CHAIR-2.md,추출양식/이미지미대조
+FORM-CHAIR-3,국가사무위원장령 폐지안 서식,S02-N041,별표 3,forms/FORM-CHAIR-3.md,추출양식/이미지미대조
+FORM-RAC-1,국가사무위원회 결정 제정안 서식,S02-N042,별표 1,forms/FORM-RAC-1.md,추출양식/이미지미대조
+FORM-RAC-2,국가사무위원회 지시 제정안 서식,S02-N042,별표 2,forms/FORM-RAC-2.md,추출양식/이미지미대조
+FORM-CABINET-1,내각결정 제정안 서식,S02-N043,별표 1,forms/FORM-CABINET-1.md,추출양식/이미지미대조
+FORM-CAB-REG-1,내각시행규정 제정안 서식,S02-N044,별표 1,forms/FORM-CAB-REG-1.md,추출양식/이미지미대조
+FORM-CAB-REG-2,내각시행규정 개정안 서식,S02-N044,별표 2,forms/FORM-CAB-REG-2.md,추출양식/이미지미대조
+FORM-CAB-REG-3,내각시행규정 폐지안 서식,S02-N044,별표 3,forms/FORM-CAB-REG-3.md,추출양식/이미지미대조
+FORM-MIN-1,부령 제정안 서식,S02-N045,별표 1,forms/FORM-MIN-1.md,추출양식/이미지미대조
+FORM-MIN-2,부령 개정안 서식,S02-N045,별표 2,forms/FORM-MIN-2.md,추출양식/이미지미대조
+FORM-MIN-3,부령 폐지안 서식,S02-N045,별표 3,forms/FORM-MIN-3.md,추출양식/이미지미대조
+FORM-SECTOR-1,부문규정 제정안 서식,S02-N046,별표 1,forms/FORM-SECTOR-1.md,추출양식/이미지미대조
+FORM-SECTOR-2,부문규정 개정안 서식,S02-N046,별표 2,forms/FORM-SECTOR-2.md,추출양식/이미지미대조
+FORM-SECTOR-3,부문규정 폐지안 서식,S02-N046,별표 3,forms/FORM-SECTOR-3.md,추출양식/이미지미대조
+FORM-LOCAL-1,지방시행규정 제정안 서식,S02-N047,별표 1,forms/FORM-LOCAL-1.md,추출양식/이미지미대조
+FORM-LOCAL-2,지방시행규정 개정안 서식,S02-N047,별표 2,forms/FORM-LOCAL-2.md,추출양식/이미지미대조
+FORM-LOCAL-3,지방시행규정 폐지안 서식,S02-N047,별표 3,forms/FORM-LOCAL-3.md,추출양식/이미지미대조
+FORM-LOCAL-4,지방인민위원회 결정 제정안 서식,S02-N047,별표 4,forms/FORM-LOCAL-4.md,추출양식/이미지미대조

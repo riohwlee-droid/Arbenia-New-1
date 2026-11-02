@@ -1,0 +1,1 @@
+permit_id,person_id,home_territory_id,destination_id,purpose,starts_at,ends_at,issuer,delegation_doc,delivered_at,evidence_doc,status

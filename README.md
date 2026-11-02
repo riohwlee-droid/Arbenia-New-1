@@ -1,15 +1,25 @@
 # Arbenia-New-1
 
-아르베니아의 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **정적 법정자료·설계·실제 국가상태를 구별한다.** GitHub Actions, Python/JavaScript 실행 코드, 외부 AI API 없이 Markdown·CSV·원본 텍스트로 구축한다.
+아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
 
-## 먼저 읽기
+## 이어서 읽기
 
-- **[구현 로드맵](implementation/ROADMAP.md)**: 1~8번과 각 단계의 완료수준
-- **[2번 국가기관·당·지방 등록부](registry/REGISTRY.md)** / [검증](registry/PHASE2-VALIDATION.md) / [미정](registry/OPEN-ITEMS.md)
-- **[3번 영토·주소·청사·공관·직책기](spatial/README.md)** / [청사 층별 공간](spatial/BUILDINGS-AND-FLOORS.md) / [확정성과 미정](spatial/VERIFICATION.md)
-- **[4번 규범·문서·회의·예산·구제 절차](procedures/README.md)** / [절차 23개 목록](procedures/CATALOG.csv) / [검증 명세 32개](procedures/ACCEPTANCE-TESTS.md)
-- [전체 법령 구현 목록](implementation/INDEX.md) / [원문 대조](implementation/REVIEW.md) / [출처](implementation/SOURCES.md) / [원문 누락 정정](implementation/ERRATA.md) / [운영 기준](implementation/METHOD.md)
+- **[현재 로드맵](implementation/ROADMAP.md)** — 3·4번 보완 및 5·6번 작성 수준, 남은 과제
+- **[3번 공간 보완](spatial/COMPLETION-RULES.md)** — 4급·장소 조사요구, 상세 배치증거와 실제주소 확정 규칙
+- **[4번 절차 보완](procedures/SUPPLEMENT.md)** — 전결표·22개 서식·특별절차 연결·저장/복구
+- **[5번 생활](life/README.md)** — 주민·배치·주거·배급·교육·의료·통행·가족·재산·사회조직
+- **[6번 전문영역](specialist/README.md)** — 산업·농업·수송·군·보안·사법·대외·출입국·언론·당 운영 등
+- [공통 상태장부 양식](state-templates/README.md) / [개별 판정서](procedures/DECISION-SHEET.md) / [사건·시간·저장](procedures/TRANSACTIONS.md)
+- [원문 전수 연결](implementation/coverage/README.md) / [인수 검토](verification/PHASE3-6-REVIEW.md) / [남은 의존사항](implementation/OPEN-DEPENDENCIES.csv)
 
-1단계는 PDF 5개 법령/규정 목록의 기초(옛 통계 185문서·6,807개 조문)를 작성했다. 2단계에 S02 부령 문서 1개 분리 누락을 발견해 [S02-X001](implementation/norms/S02-X001.md)을 보완했다. **옛 집계는 재계산 전 수치**다. 2단계는 실명 697개 1~3급 행정구역, 지역 기관, 중앙 직제, 사법기관, 사회조직 정적 대장을 구축했다.
+## 기존 구축자료
 
-3번에서는 기존 법정구역/청사에 3개 청사의 별표 층별 공간 및 주소·공관·직책기 규칙을 연결했다. 4번에서는 핵심 국가행정 절차를 상태·권한·증빙·반례 중심으로 정의했다. **실제 4급 구역, 건물별 완전주소, 재직자, 예산액, 모든 특별절차, 실제 사건 검증·플레이는 아직 미완료**. 문서가 있다고 실제 국가가 자동 실행되는 것은 아니다.
+[전체 법령 목록](implementation/INDEX.md) · [출처](implementation/SOURCES.md) · [작성 기준](implementation/METHOD.md) · [원문 검토](implementation/REVIEW.md) · [정정이력](implementation/ERRATA.md) · [2번 기관등록](registry/REGISTRY.md) · [기관 미정](registry/OPEN-ITEMS.md) · [기존 공간](spatial/README.md) · [기존 절차23개](procedures/CATALOG.csv)
+
+## 현재 상태
+
+이번 보완에는 생활7·전문15개와 공간/국가일반을 합쳐 **24개 모듈·81개 수동 처리경로**, 원문186개 파일의 **7,065개 연결행**, 서식22개, 장부양식61개가 있다. 연결행은 중복을 제거한 법령·조문·요건 수가 아니다. 원문의 항·호별 개별 해석과 실제 사건 운영검증을 이 수치로 대신하지 않는다.
+
+**7번 국가 초기상태와 8번 실제 운영검증·플레이는 아직 시작하지 않았다.** 실제 4급·완전주소·재직자·예산·실재고·진행사건을 임의 확정하지 않았다. 정적 파일은 대화 운영자가 읽고 판정·수정·저장해야 바뀐다. 법령집만 읽은 AI가 자동으로 전국을 실행하는 구조는 아니다.
+
+최종 작업 기록: [3~6번 보완 기록](implementation/PHASE3-6-CHANGELOG.md).

@@ -1,0 +1,55 @@
+# GV 국가조직·회의·규범·문서·일반절차
+
+**완료수준: 수동 절차 정의·장부 연결. 실제 국가 운영검증은 7·8번 자료로 별도 수행한다.**
+
+[공통 판정서](../../procedures/DECISION-SHEET.md) · [저장·복구](../../procedures/TRANSACTIONS.md) · [전체 원문 경로](../../implementation/coverage/README.md)
+
+## 적용 원문과 연결 대장
+
+원문: [S01-N001](../../implementation/norms/S01-N001.md) · [S01-N002](../../implementation/norms/S01-N002.md) · [S01-N003](../../implementation/norms/S01-N003.md) · [S01-N004](../../implementation/norms/S01-N004.md) · [S01-N005](../../implementation/norms/S01-N005.md) · [S01-N006](../../implementation/norms/S01-N006.md) · [S01-N007](../../implementation/norms/S01-N007.md) · [S01-N008](../../implementation/norms/S01-N008.md) · [S01-N009](../../implementation/norms/S01-N009.md) · [S01-N012](../../implementation/norms/S01-N012.md) · [S01-N013](../../implementation/norms/S01-N013.md) · [S01-N014](../../implementation/norms/S01-N014.md) · [S01-N015](../../implementation/norms/S01-N015.md) · [S01-N016](../../implementation/norms/S01-N016.md) · [S01-N017](../../implementation/norms/S01-N017.md) · [S01-N019](../../implementation/norms/S01-N019.md) · [S01-N040](../../implementation/norms/S01-N040.md) · [S01-N055](../../implementation/norms/S01-N055.md) · [S01-N069](../../implementation/norms/S01-N069.md) · [S02-N016](../../implementation/norms/S02-N016.md) · [S02-N019](../../implementation/norms/S02-N019.md) · [S02-N020](../../implementation/norms/S02-N020.md) · [S02-N036](../../implementation/norms/S02-N036.md) · [S02-N041](../../implementation/norms/S02-N041.md) · [S02-N042](../../implementation/norms/S02-N042.md) · [S02-N043](../../implementation/norms/S02-N043.md) · [S02-N044](../../implementation/norms/S02-N044.md) · [S02-N045](../../implementation/norms/S02-N045.md) · [S02-N046](../../implementation/norms/S02-N046.md) · [S02-N047](../../implementation/norms/S02-N047.md) · [S02-N050](../../implementation/norms/S02-N050.md) · [S02-N051](../../implementation/norms/S02-N051.md) · [S02-N052](../../implementation/norms/S02-N052.md) · [S02-X001](../../implementation/norms/S02-X001.md)
+
+대장: [cases](../../state-templates/cases.csv) · [documents](../../state-templates/documents.csv) · [delegations](../../state-templates/delegations.csv) · [deadlines](../../state-templates/deadlines.csv) · [meetings](../../state-templates/meetings.csv) · [transactions](../../state-templates/transactions.csv)
+
+## 처리 경로
+
+### GV-01 기존 P-01~23 호출
+
+조건·예외·관할: CATALOG.csv의 사건유형을 선택하고 본문·별표·서식·유보사항을 함께 조회한다. 조문 범위만 읽고 전결권을 추정하지 않는다.
+
+진행: 원문확인→권한→접수/심사→회의/결재→정본→공포/통지→효력/집행→점검/구제.
+
+기록·실패 통제: 특별절차가 있으면 분야 모듈을 우선 조회하고 일반 행정절차로 강제 대체하지 않는다.
+
+근거: procedures/CATALOG.csv; S01-N008·040·055.
+
+### GV-02 전결·대결·후열·회의 검증
+
+조건·예외·관할: 사무 구분·기관별 전결표·유보·상향·대결/후열·의결정족수·서명을 대조한다.
+
+진행: 안건/문서→사무분류→유보/전결표→실제 재직/대결근거→결재/회의→후열/등록.
+
+기록·실패 통제: 권한 문서 미확인은 권한 없음 판정과 구분해 자료확인 대기로 둔다.
+
+근거: S02-N050~052; S01-N003·005·013·016·019.
+
+### GV-03 규범 서식·변경·공포
+
+조건·예외·관할: forms/INDEX.md의 종류별 제정·개정·폐지 서식을 고르고 대비표·개정문·서명·시행문구를 원문에 맞춰 작성한다.
+
+진행: 서식선택→필드기입→내용/권한심사→의결/발령→정본→관보/시행→판본대응.
+
+기록·실패 통제: 서식의 예시 조문을 현행법으로 적용하지 않는다. 날짜·호수·서명자를 임의 확정하지 않는다.
+
+근거: S02-N041~047; S01-N040·055·069.
+
+## 접수부터 종결까지의 공통 처리
+
+각 경로는 관련 원문 **본문·항·호·단서·별표·부칙**을 함께 열어 판정서에 옮긴 뒤 수행한다. 접수된 사실만으로 승인·효력을 만들지 않는다. 법정 권한, 현재 재직/대리, 적용시점, 증빙, 기한, 재량 사유, 결과문서, 개별 통지, 집행, 이의/사후통제의 해당 여부를 모두 적는다. 없는 항목은 이유를 붙여 해당없음, 미확인 사항은 자료확인대기다.
+
+정상 경로·명시적 예외·권한 부재·증빙 누락·기한 경과를 확인하고 각 분기에서 전후 대장·후속 사건·정보를 알게 되는 주체를 적는다. 분야별 법정 기한을 찾지 못했다면 임의 법정 기한을 생성하지 않는다.
+
+## 경계와 미정값
+
+모든 조문의 개별 법적 해석 완료를 주장하지 않는다. 전수 경로표는 원문을 찾아 실행판정을 남기기 위한 장치다.
+
+이 모듈은 법령을 개정하지 않는다. 현행성·충돌·하위규범 공백은 [공백대장](../../implementation/OPEN-DEPENDENCIES.csv)에서 확인하고, 판정에 결정적인 공백은 별도 보완/해석 사건으로 분리한다.

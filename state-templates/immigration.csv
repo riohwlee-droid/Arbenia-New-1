@@ -1,0 +1,1 @@
+immigration_id,person_id,visa_type,visa_doc,permitted_purpose,permitted_places,valid_from,valid_to,actual_entry_at,actual_exit_at,status

@@ -1,0 +1,62 @@
+register_id,purpose,template,status
+persons,주민 원부,persons.csv,헤더만/초기상태 없음
+households,가구·부양,households.csv,헤더만/초기상태 없음
+residences,거주등록·실제위치,residences.csv,헤더만/초기상태 없음
+credentials,증명·자격증,credentials.csv,헤더만/초기상태 없음
+placements,노동·교육·직장 배치,placements.csv,헤더만/초기상태 없음
+housing,주거배정·공실,housing.csv,헤더만/초기상태 없음
+ration_entitlements,배급권·할당,ration_entitlements.csv,헤더만/초기상태 없음
+inventories,실물 재고,inventories.csv,헤더만/초기상태 없음
+deliveries,교부·수령·인계,deliveries.csv,헤더만/초기상태 없음
+enrolments,학적·출결·평가,enrolments.csv,헤더만/초기상태 없음
+qualifications,자격·검사·유효성,qualifications.csv,헤더만/초기상태 없음
+care_records,의료·전원·방역,care_records.csv,헤더만/초기상태 없음
+travel_permits,국내 여행증,travel_permits.csv,헤더만/초기상태 없음
+assets,재산·사용권·관리권,assets.csv,헤더만/초기상태 없음
+contracts,계약·채권·이행,contracts.csv,헤더만/초기상태 없음
+family_events,가족 신분변동,family_events.csv,헤더만/초기상태 없음
+claims,민사·가사·행정·노동 청구,claims.csv,헤더만/초기상태 없음
+memberships,당·사회조직·생활반 소속,memberships.csv,헤더만/초기상태 없음
+schedules,집회·일정·예약,schedules.csv,헤더만/초기상태 없음
+knowledge,기관·인물 인지,knowledge.csv,헤더만/초기상태 없음
+plans,국가·부문·단위 계획,plans.csv,헤더만/초기상태 없음
+budgets,예산·한도·집행,budgets.csv,헤더만/초기상태 없음
+accounts,금융·국고·결제,accounts.csv,헤더만/초기상태 없음
+standards,공식 표준·분류·코드,standards.csv,헤더만/초기상태 없음
+production_units,기업·농장·발전소,production_units.csv,헤더만/초기상태 없음
+utility_allocations,전기·가스·열·수도 공급,utility_allocations.csv,헤더만/초기상태 없음
+routes,노선·시설 경로,routes.csv,헤더만/초기상태 없음
+vehicles,항공·철도·도로·선박 장비,vehicles.csv,헤더만/초기상태 없음
+journeys,운행·여정·탑승,journeys.csv,헤더만/초기상태 없음
+cargo,화물·위험물·인도,cargo.csv,헤더만/초기상태 없음
+military_units,실제 군부대,military_units.csv,헤더만/초기상태 없음
+appointments,인사·보직·직급,appointments.csv,헤더만/초기상태 없음
+orders,명령·재량·집행,orders.csv,헤더만/초기상태 없음
+incidents,사고·신고·초동,incidents.csv,헤더만/초기상태 없음
+evidence,증거·진술·보존,evidence.csv,헤더만/초기상태 없음
+reports,보고·점검·시정,reports.csv,헤더만/초기상태 없음
+cases,모든 사건의 공통 장부,cases.csv,헤더만/초기상태 없음
+warrants,영장·긴급예외·심사,warrants.csv,헤더만/초기상태 없음
+judgments,판결·확정·상소,judgments.csv,헤더만/초기상태 없음
+custody,체포·구금·수용·호송,custody.csv,헤더만/초기상태 없음
+passports,여권·임치·반납,passports.csv,헤더만/초기상태 없음
+immigration,출입국·사증·체류,immigration.csv,헤더만/초기상태 없음
+overseas_groups,재외공민·공관·생활반,overseas_groups.csv,헤더만/초기상태 없음
+publications,언론·문화·공표,publications.csv,헤더만/초기상태 없음
+heritage,혁명사적 지정·보호,heritage.csv,헤더만/초기상태 없음
+elections,선거·후보·명부·결과,elections.csv,헤더만/초기상태 없음
+party_documents,당 문건·말씀·과업,party_documents.csv,헤더만/초기상태 없음
+projects,분야사업·중점건설,projects.csv,헤더만/초기상태 없음
+symbols,상징·기관기·휘장,symbols.csv,헤더만/초기상태 없음
+flag_movements,직책기·물품 반출입,flag_movements.csv,헤더만/초기상태 없음
+territory_details,4급 등 실제 추가구역,territory_details.csv,헤더만/초기상태 없음
+parcels,필지·토지번호,parcels.csv,헤더만/초기상태 없음
+buildings,실제 건물·단지,buildings.csv,헤더만/초기상태 없음
+rooms,층·방·용도,rooms.csv,헤더만/초기상태 없음
+occupancy,점유·사용·출입,occupancy.csv,헤더만/초기상태 없음
+adjacency,구역간 인접성,adjacency.csv,헤더만/초기상태 없음
+documents,정본·서식·송달·판본,documents.csv,헤더만/초기상태 없음
+delegations,실제 권한위임·대결,delegations.csv,헤더만/초기상태 없음
+deadlines,기한·예정처리,deadlines.csv,헤더만/초기상태 없음
+meetings,회의·출석·표결,meetings.csv,헤더만/초기상태 없음
+transactions,대장 일괄변경·복구,transactions.csv,헤더만/초기상태 없음
