@@ -59,3 +59,9 @@
 [S01-N008](../../implementation/semantic/rules/S01-N008.csv) · [S01-N039](../../implementation/semantic/rules/S01-N039.csv) · [S01-N040](../../implementation/semantic/rules/S01-N040.csv) · [S01-N055](../../implementation/semantic/rules/S01-N055.csv) · [S01-N091](../../implementation/semantic/rules/S01-N091.csv).
 
 이번 표는 각 원문 단위의 주체·입력/요건·처리·상태효과·예외·기한·장부를 구체화한다. 기존 규칙과 함께 적용하며, 원문이 최종 기준이다. [전체 현황/미작성 범위](../../implementation/semantic/README.md)와 [사건 적용순서](../../implementation/semantic/OPERATING-RULES.md)를 먼저 확인한다. 빈 실제값과 아직 작성되지 않은 법적 규칙을 구별한다.
+
+## 2026-11-03 후속 규칙 연결
+
+[S01-N001 조문별 규칙](../../implementation/semantic/rules/S01-N001.csv) · [적용/쟁점/검토사례](../../implementation/semantic/CIVIL-CONSTITUTION.md).
+
+기존경로와 원문 전체를 함께 적용한다. 작성상태를 전수교차해석/실제국가 검증완료로 해석하지 않으며, 쟁점과 실제값의 공란을 분리한다.
