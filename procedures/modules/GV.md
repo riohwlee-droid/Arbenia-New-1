@@ -65,3 +65,9 @@
 [S01-N001 조문별 규칙](../../implementation/semantic/rules/S01-N001.csv) · [적용/쟁점/검토사례](../../implementation/semantic/CIVIL-CONSTITUTION.md).
 
 기존경로와 원문 전체를 함께 적용한다. 작성상태를 전수교차해석/실제국가 검증완료로 해석하지 않으며, 쟁점과 실제값의 공란을 분리한다.
+
+## 국가사무위원회·내각·인사 조문별 규칙
+
+[위원회법33](../../implementation/semantic/rules/S01-N002.csv) · [운영35](../../implementation/semantic/rules/S01-N003.csv) · [비서지원실34](../../implementation/semantic/rules/S01-N004.csv) · [각료평의회43](../../implementation/semantic/rules/S01-N005.csv) · [통계총국지위5](../../implementation/semantic/rules/S01-N007.csv) · [고위공직임면26](../../implementation/semantic/rules/S01-N011.csv).
+
+의결·공포·시행·통지를 분리하고, 회피정족수·긴급지시 사후보고/추인·비서 원문/병행기록·권한별 인사경로를 원문과 함께 적용한다. 내부규칙 발의문언 SEM-008은 해당요건만 보류한다. [176개 추가범위·미완](../../implementation/semantic/CENTRAL-GOVERNMENT.md) · [32개 사례](../../verification/semantic/CENTRAL-GOVERNMENT-CASES.csv).
