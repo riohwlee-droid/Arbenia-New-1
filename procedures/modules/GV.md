@@ -71,3 +71,9 @@
 [위원회법33](../../implementation/semantic/rules/S01-N002.csv) · [운영35](../../implementation/semantic/rules/S01-N003.csv) · [비서지원실34](../../implementation/semantic/rules/S01-N004.csv) · [각료평의회43](../../implementation/semantic/rules/S01-N005.csv) · [통계총국지위5](../../implementation/semantic/rules/S01-N007.csv) · [고위공직임면26](../../implementation/semantic/rules/S01-N011.csv).
 
 의결·공포·시행·통지를 분리하고, 회피정족수·긴급지시 사후보고/추인·비서 원문/병행기록·권한별 인사경로를 원문과 함께 적용한다. 내부규칙 발의문언 SEM-008은 해당요건만 보류한다. [176개 추가범위·미완](../../implementation/semantic/CENTRAL-GOVERNMENT.md) · [32개 사례](../../verification/semantic/CENTRAL-GOVERNMENT-CASES.csv).
+
+## 중앙행정·직제·전결 조문별 규칙
+
+[중앙행정기관조직법58](../../implementation/semantic/rules/S01-N006.csv) · [내부조직직제법38](../../implementation/semantic/rules/S01-N009.csv) · [사무국전결규칙33](../../implementation/semantic/rules/S02-N050.csv) · [전결별표36업무경로](../../implementation/semantic/rules/S02-N050-ROUTING.csv).
+
+먼저 기관소속·설치규범·실제재직을 확인하고, 본문상 고유결재/의결·전결금지·상향요건을 적용한 뒤 표의 담당/전결/후열을 조회한다. 대결은 부재긴급·지정승인·금지요건을 별도로 확인한다. [129개 작성범위와 한계](../../implementation/semantic/ADMINISTRATION-DELEGATION.md) · [32개 사례](../../verification/semantic/ADMINISTRATION-DELEGATION-CASES.csv).
