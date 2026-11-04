@@ -1,0 +1,13 @@
+stage_id,source_unit_id,source_row_no,dispute_type,priority_body,higher_body,commission_condition,limits,source_document,review_cases
+SEM-S02-N052-U070-R01,S02-N052-U070,1,국가기관 내부 부서 간 분쟁,해당 기관 사무국·사무처·기획조정 부서,해당 기관장,위원회 의결 또는 위원장 인정 시,일상내부분쟁 자동직접접수 아님,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-228;TSEM-236
+SEM-S02-N052-U070-R02,S02-N052-U070,2,기관과 직속기관·산하기관 간 분쟁,해당 기관 내부 절차,해당 기관장,위원회 의결 또는 위원장 인정 시,각기관특별절차 적용,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-228;TSEM-236
+SEM-S02-N052-U070-R03,S02-N052-U070,3,중앙행정기관 간 통상 집행분쟁,핵심 조정기관,각료평의회·내각총리,위원회 의결 또는 위원장 인정 시,1차미해소→사무처조정안,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-228;TSEM-236
+SEM-S02-N052-U070-R04,S02-N052-U070,4,중앙행정기관과 지방 인민위원회 간 분쟁,관계 중앙행정기관·내무성·핵심 조정기관,각료평의회,위원회 의결 또는 위원장 인정 시,중대지방영향도 실제의결/인정 확인,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-228;TSEM-236
+SEM-S02-N052-U070-R05,S02-N052-U070,5,각료평의회와 최고인민의회 간 분쟁,기관 간 협의,필요시 예비조정,국가사무위원회 직접 조정,입법권·헌법권한 침해금지,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R06,S02-N052-U070,6,각료평의회와 최고재판소 간 분쟁,기관 간 협의,필요시 예비조정,국가사무위원회 직접 조정,재판권보호·행정지원/예산분쟁 구분,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R07,S02-N052-U070,7,각료평의회와 최고검찰소 간 분쟁,기관 간 협의,필요시 예비조정,국가사무위원회 직접 조정,수사기소권보호·협업자료분쟁 구분,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R08,S02-N052-U070,8,최고인민의회와 최고재판소 간 분쟁,기관 간 협의,필요시 예비조정,국가사무위원회 직접 조정,실체판결대행권 아님,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R09,S02-N052-U070,9,최고인민의회와 최고검찰소 간 분쟁,기관 간 협의,필요시 예비조정,국가사무위원회 직접 조정,법정감독/기소권 범위 유지,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R10,S02-N052-U070,10,최고재판소와 최고검찰소 간 분쟁,기관 간 협의·조정회의,필요시 예비조정,국가사무위원회 직접 조정,재판/기소판단과 연계집행분쟁 구분,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R11,S02-N052-U070,11,특수중앙기관과 다른 국가기관 간 분쟁,기관 간 협의,필요시 예비조정,국가사무위원회 직접 조정,특수독립권한·보안 제출대안 유지,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236
+SEM-S02-N052-U070-R12,S02-N052-U070,12,여러 헌법기관 또는 국가고위기관 관련 분쟁,관계기관 협의,국가사무위원회 사무국 예비검토,국가사무위원회 직접 조정,대상성·예비검토·실제조정결과 구분,implementation/norms/S02-N052.md#s02-n052-u070,TSEM-229;TSEM-236

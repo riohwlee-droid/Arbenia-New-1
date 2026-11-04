@@ -77,3 +77,9 @@
 [중앙행정기관조직법58](../../implementation/semantic/rules/S01-N006.csv) · [내부조직직제법38](../../implementation/semantic/rules/S01-N009.csv) · [사무국전결규칙33](../../implementation/semantic/rules/S02-N050.csv) · [전결별표36업무경로](../../implementation/semantic/rules/S02-N050-ROUTING.csv).
 
 먼저 기관소속·설치규범·실제재직을 확인하고, 본문상 고유결재/의결·전결금지·상향요건을 적용한 뒤 표의 담당/전결/후열을 조회한다. 대결은 부재긴급·지정승인·금지요건을 별도로 확인한다. [129개 작성범위와 한계](../../implementation/semantic/ADMINISTRATION-DELEGATION.md) · [32개 사례](../../verification/semantic/ADMINISTRATION-DELEGATION-CASES.csv).
+
+## 내각·중앙기관 전결 및 기관간 분쟁조정
+
+[내각전결38개 규칙](../../implementation/semantic/rules/S02-N051.csv) · [중앙전결/독립분쟁령71개](../../implementation/semantic/rules/S02-N052.csv) · [내각전결44행](../../implementation/semantic/rules/S02-N051-ROUTING.csv) · [중앙전결54행](../../implementation/semantic/rules/S02-N052-ROUTING.csv) · [분쟁단계12행](../../implementation/semantic/rules/S02-N052-DISPUTE-STAGES.csv) · [핵심기관7행](../../implementation/semantic/rules/S02-N052-COORDINATORS.csv).
+
+일반전결→상향/금지→법정최종권한을 대조하고, 분쟁은 기관자체/핵심1차/내각최종과 위원회 의결·위원장필요인정의 직접조정을 구분한다. S02-N052-U037 이후는 독립위원장령이며 중앙기관전결규정 부칙으로 인용하지 않는다. [범위·한계](../../implementation/semantic/CABINET-DISPUTES.md) · [40개 사례](../../verification/semantic/CABINET-DISPUTES-CASES.csv).
