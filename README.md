@@ -1,6 +1,6 @@
 # Arbenia-New-1
 
-> **2026-11-07 최신 후속:** 행정구역·지방기관·선거·선거위원회·통일전선추천체·노동당 조직법 **6문서 218개 U와 인민군2문서57개 U**, 그 뒤 6문서309개 U를 추가해, 연속 작업에 이어 경찰·소방·보안·형사소송·교정 5문서264개 U를 추가하여 회계·예산/표준·통계 2문서92개 U도 추가하여 총 **24문서1,060개 U**의 개별 수동규칙을 추가했다(경제체제·사회조직·국영중앙방송 3문서 120개 포함). 누적 **64개 원문파일 2,566개 U** 규칙과 별도 **45개 U 개별검토**, **추가 개별규칙 미작성 4,453개 U**다. 혼재 경계·타법교차확인·실제 운영검증은 별도 내부 미완이다. [영토·선거·당](implementation/semantic/TERRITORY-ELECTION-20261107.md) · [군사 기본/조직](implementation/semantic/MILITARY-20261107.md) · [군인사·사법·검찰](implementation/semantic/MILITARY-JUSTICE-20261107.md) · [경찰·소방·보안·형사소송·교정](implementation/semantic/ENFORCEMENT-20261107.md) · [회계·예산·표준·통계](implementation/semantic/FINANCE-STANDARDS-20261107.md) · [경제체제·사회조직·국영중앙방송](implementation/semantic/ECONOMY-SOCIETY-BROADCAST-20261107.md).
+> **2026-11-07 최신 후속:** 이번 작업에 [공무원·예술총국·생활반·형벌·교정처우 6문서 333 U](implementation/semantic/CIVIL-COMMUNITY-PENAL-20261107.md)와 [국가경호사령부·중앙은행 2문서 99 U](implementation/semantic/GUARD-BANK-20261107.md), **합계 8개 원문파일·432개 개별규칙**을 추가했다. 누적 **72개 원문파일 2,998개 U 개별수동규칙**, 별도 **45개 U 개별검토**, **4,021개 U 미작성**. [현재 로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [법문·교차법 충돌](implementation/semantic/SOURCE-ISSUES.csv). 항·호별 독립실행·타법 전면검증·실제 국가운영은 아직 미완이다.
 
 아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
 
@@ -12,6 +12,8 @@
 - **[경찰·소방·국가보안·형사소송·교정 264개 규칙](implementation/semantic/ENFORCEMENT-20261107.md)** — 영장심사 3일·특별영장 기각 24시간 복구·관할/현장지휘·시설인사/수용관리와 검증명세
 - **[국가회계·예산/국가표준·통계 92개 규칙](implementation/semantic/FINANCE-STANDARDS-20261107.md)** — 예산편성→의회승인→국고/결산·표준강제성·검정·코드개정/브리지테이블
 - **[경제체제·사회조직·국영중앙방송 120개 규칙](implementation/semantic/ECONOMY-SOCIETY-BROADCAST-20261107.md)** — 국가·협동/개인소유·계획/급부·조직생활·문화성 심사·방송위원회 3시간/1시간30분 뉴스승인
+- **[공무원·예술총국·생활반·형벌·교정처우 333개 규칙](implementation/semantic/CIVIL-COMMUNITY-PENAL-20261107.md)** — 법정 인사결정권·주민조직 주일집회·법정형·수용자 처우/쟁점
+- **[경호사령부·중앙은행 99개 규칙](implementation/semantic/GUARD-BANK-20261107.md)** — 별도 위원장령 경계·여단/대대/소대 정원·통화/은행·국고 및 내각승인
 - **[현재 로드맵](implementation/ROADMAP.md)** — 3·4번 보완 및 5·6번 작성 수준, 남은 과제
 - **[3번 공간 보완](spatial/COMPLETION-RULES.md)** — 4급·장소 조사요구, 상세 배치증거와 실제주소 확정 규칙
 - **[4번 절차 보완](procedures/SUPPLEMENT.md)** — 전결표·22개 서식·특별절차 연결·저장/복구
