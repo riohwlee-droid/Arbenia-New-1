@@ -83,3 +83,9 @@
 [내각전결38개 규칙](../../implementation/semantic/rules/S02-N051.csv) · [중앙전결/독립분쟁령71개](../../implementation/semantic/rules/S02-N052.csv) · [내각전결44행](../../implementation/semantic/rules/S02-N051-ROUTING.csv) · [중앙전결54행](../../implementation/semantic/rules/S02-N052-ROUTING.csv) · [분쟁단계12행](../../implementation/semantic/rules/S02-N052-DISPUTE-STAGES.csv) · [핵심기관7행](../../implementation/semantic/rules/S02-N052-COORDINATORS.csv).
 
 일반전결→상향/금지→법정최종권한을 대조하고, 분쟁은 기관자체/핵심1차/내각최종과 위원회 의결·위원장필요인정의 직접조정을 구분한다. S02-N052-U037 이후는 독립위원장령이며 중앙기관전결규정 부칙으로 인용하지 않는다. [범위·한계](../../implementation/semantic/CABINET-DISPUTES.md) · [40개 사례](../../verification/semantic/CABINET-DISPUTES-CASES.csv).
+
+## 최고인민의회·위원회·상임위원회
+
+[의회법53](../../implementation/semantic/rules/S01-N012.csv) · [의사규칙85](../../implementation/semantic/rules/S01-N013.csv) · [위원회구성31](../../implementation/semantic/rules/S01-N014.csv) · [사무처33](../../implementation/semantic/rules/S01-N015.csv) · [상임위29](../../implementation/semantic/rules/S01-N016.csv) · [상임사무국21](../../implementation/semantic/rules/S01-N017.csv) · [소관17분기](../../implementation/semantic/rules/COMMITTEE-JURISDICTION.csv).
+
+의안접수→회부→전문/법제심사→본회의→정본→상임공포→게재·시행을 연결한다. 본회의동수재투표와상임위장결정, 위원별정원/임기/겸임/최초회의, 휴회규칙개정미추인장래실효를 별도적용한다. SEM-009/010은 결론의존부분만 확인대기다. [범위와미완](../../implementation/semantic/ASSEMBLY.md) · [48개사례](../../verification/semantic/ASSEMBLY-CASES.csv).
