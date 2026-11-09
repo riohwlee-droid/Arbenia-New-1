@@ -1,11 +1,12 @@
 # Arbenia-New-1
 
-> **2026-11-09 최신:** [여권·재외공민·항공·철도·항만·3총국·국가중점건설·혁명사적/오르에스칼 10개 원문파일, 581 U 처리관문](implementation/semantic/CONSULAR-TRANSPORT-CONSTRUCTION-20261109.md)을 추가하고 원문별 규칙·연결·쟁점표를 갱신했다. 누적 **98개 원문파일·4,331 U 개별 수동규칙**, 별도 **45 U 개별검토**, **2,688 U 개별규칙 미작성**(7,064 U). [로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [쟁점표](implementation/semantic/SOURCE-ISSUES.csv). 항호 독립실행·전국 실제상태·타법정합 최종검증은 미완이다.
+> **2026-11-09 최신 전수 U 연결 검산:** [전체 원문 U 수동판정관문 보고](implementation/semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md). **186개 원문파일·7,064 U 전부에 판정 입구**, 이 중 **7,019 U 수동 처리관문 / 45 U 기존 개별검토 / 미연결 0 U**. 이번 추가 **3,269 U**; 185개 CSV 규칙표와 기존 개별검토는 [전체 목록](implementation/semantic/README.md)에서 탐색할 수 있다. 다만 **항·호 개별 의미분해·PDF 별표 도안/표 정본·규범간 최종 합치·실제 국가 운영 시험은 아직 미완**이다. [로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [쟁점표](implementation/semantic/SOURCE-ISSUES.csv).
 
 아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
 
 ## 이어서 읽기
 
+- **[7,064 U 전수연결 검산](implementation/semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md)** — 3,269 U 신규 관문, 지방행정구역/중앙부처 25개 직제·당 규율·청사·직급·기관기, 독립규범 경계와 아직 미완인 항호/원도안/사건검증
 - **[이번 581개 처리관문](implementation/semantic/CONSULAR-TRANSPORT-CONSTRUCTION-20261109.md)** — 여권 12시간/재외 24시간 신고, 귀국 기산점, 항공기/철도차량 검사, 항만입출항, 지방항만관리국 지역조건, 중점건설·오르에스칼 관할
 - **[중심도시·헌법개정·상훈·언론·출입국 275개 개별규칙](implementation/semantic/STATE-MEDIA-IMMIGRATION-20261109.md)** — 수도 거주·공관경호·휘장/상훈·헌법개정 정족수/기한·신문사 허가/검열·국경 여권과 출입국허가 분리
 - **[218개 신규 개별규칙과 교차쟁점](implementation/semantic/TERRITORY-ELECTION-20261107.md)** — 자료 내 근거가 있는 영토·지방기관·선거·당 규범의 추가 처리규칙 및 확인대기
