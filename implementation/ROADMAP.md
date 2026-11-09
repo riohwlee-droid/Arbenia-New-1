@@ -1,10 +1,10 @@
 # 구현 작업 순서
 
-> **2026-11-09 최신 후속:** [중심도시·헌법개정·공관·휘장·상훈·언론·출입국 8개 원문파일 275개 U](semantic/STATE-MEDIA-IMMIGRATION-20261109.md) 수동규칙 작성·원문연결. 직전 [농업·산업·에너지·기업 477개 U](semantic/AGRICULTURE-INDUSTRY-20261109.md) 및 앞선 후속차수까지 누적 **88개 원문파일·3,750개 U 개별규칙**, 별도 **45개 U 검토**, **3,269개 U 미작성**이다. 전항호 독립실행·실제 국가상태/시뮬레이션 검증·타법 정합 최종확정은 미완이다.
+> **2026-11-09 최신 후속:** [이번 여권·재외공민·항공·철도·항만·3총국·중점건설·사적/오르에스칼 581 U](semantic/CONSULAR-TRANSPORT-CONSTRUCTION-20261109.md) 추가 후 누적 **98개 원문파일·4,331개 U 수동 처리관문**, 별도 **45 U 기존 개별검토**, **2,688 U 미작성**(전체 7,064 U). 항호 독립기계실행·법령상 최종 정합·실제 국가 운영검증 미완.
 
 기준일 2026-11-02. 단계마다 정적 설계·실제 상태·운영검증을 구별한다. 이번 작업은 기존 3·4번을 보완하고 5·6번의 **수동 절차·장부 연결**을 작성했다. 남은 전수해석·실제 공간·국가 운영검증을 완료로 바꾸지 않는다.
 
-0. **원문 U별 수동규칙 전수 확장 중:** [이번 275 U 중심도시·헌법개정·상훈·언론·출입국](semantic/STATE-MEDIA-IMMIGRATION-20261109.md)과 [직전 477 U 농업·산업](semantic/AGRICULTURE-INDUSTRY-20261109.md)을 [원문별 PROGRESS](semantic/PROGRESS.csv) · [U 연결 COVERAGE-S01](semantic/COVERAGE-S01.csv)에 반영하고 기존 부분참조 이력 보존. [쟁점표](semantic/SOURCE-ISSUES.csv)에는 기존/이번 법령 간 권한, 문언상 불명확성·절차 분리를 추적한다. **3,269 U**는 자료 추가설정 이전에 원문 안에서 계속 처리할 일이다.
+0. **원문 U별 수동규칙 전수 확장 중:** [이번 581 U 추가자료](semantic/CONSULAR-TRANSPORT-CONSTRUCTION-20261109.md) 및  [이번 275 U 중심도시·헌법개정·상훈·언론·출입국](semantic/STATE-MEDIA-IMMIGRATION-20261109.md)과 [직전 477 U 농업·산업](semantic/AGRICULTURE-INDUSTRY-20261109.md)을 [원문별 PROGRESS](semantic/PROGRESS.csv) · [U 연결 COVERAGE-S01](semantic/COVERAGE-S01.csv)에 반영하고 기존 부분참조 이력 보존. [쟁점표](semantic/SOURCE-ISSUES.csv)에는 기존/이번 법령 간 권한, 문언상 불명확성·절차 분리를 추적한다. **2,688 U**는 자료 추가설정 이전에 원문 안에서 계속 처리할 일이다.
 1. **전체 목록의 원문 대조**: [REVIEW.md](REVIEW.md)의 전수 원문/이미지·표제·별표·조번호 검토 계속. [이번 경계 대응표](coverage/DOCUMENT-BOUNDARIES.csv)로 다른 N 문서에 혼재된 독립규범 9개 경계 구간을 식별. 원문 ID는 유지. 고유 법령·조문 재집계는 미완.
 2. **국가 구조**: [정적 등록부](../registry/REGISTRY.md)와 [기존 미정](../registry/OPEN-ITEMS.md) 유지. 전국 구역·법원·중앙/지방 직제의 실체적 설치·관할·임면·당 관계를 근거별 확인. 이번 후속작업이 2번의 모든 미정을 해소한 것은 아님.
 3. **영토·장소**: [공간 보완](../spatial/COMPLETION-RULES.md) 작성. 590개 3급 부모별 4급 조사요구, 기관/법원/법정 청사의 장소 연결요구, 3개 청사의 별표 전체 배치증거, 필지·건물·실·점유·인접성 장부와 확정 규칙을 추가. **실제 4급 실명·필지·전국 실제시설·완전주소는 미완**이며 증빙/7번 상태가 필요. [기존 검증](../spatial/VERIFICATION.md).
