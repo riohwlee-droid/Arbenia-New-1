@@ -1,6 +1,6 @@
 # Arbenia-New-1
 
-> **2026-11-07 최신 후속:** 이번 작업에 [공무원·예술총국·생활반·형벌·교정처우 6문서 333 U](implementation/semantic/CIVIL-COMMUNITY-PENAL-20261107.md)와 [국가경호사령부·중앙은행 2문서 99 U](implementation/semantic/GUARD-BANK-20261107.md), **합계 8개 원문파일·432개 개별규칙**을 추가했다. 누적 **72개 원문파일 2,998개 U 개별수동규칙**, 별도 **45개 U 개별검토**, **4,021개 U 미작성**. [현재 로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [법문·교차법 충돌](implementation/semantic/SOURCE-ISSUES.csv). 항·호별 독립실행·타법 전면검증·실제 국가운영은 아직 미완이다.
+> **2026-11-09 최신 후속:** [농업·협동농장·공업·금속·기계·에너지·발전소·국영기업 8원문파일 477개 규칙](implementation/semantic/AGRICULTURE-INDUSTRY-20261109.md)을 직접 작성했다. 누적 **80개 원문파일 3,475개 U 개별수동규칙**, 별도 **45개 U 검토**, **3,544개 U 미작성**(전체 7,064 U). [로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [원문/교차법 쟁점](implementation/semantic/SOURCE-ISSUES.csv). 항호별 독립기계실행·타법전수검증·실제 국가상태/운영은 미완이다.
 
 아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
 
@@ -14,6 +14,7 @@
 - **[경제체제·사회조직·국영중앙방송 120개 규칙](implementation/semantic/ECONOMY-SOCIETY-BROADCAST-20261107.md)** — 국가·협동/개인소유·계획/급부·조직생활·문화성 심사·방송위원회 3시간/1시간30분 뉴스승인
 - **[공무원·예술총국·생활반·형벌·교정처우 333개 규칙](implementation/semantic/CIVIL-COMMUNITY-PENAL-20261107.md)** — 법정 인사결정권·주민조직 주일집회·법정형·수용자 처우/쟁점
 - **[경호사령부·중앙은행 99개 규칙](implementation/semantic/GUARD-BANK-20261107.md)** — 별도 위원장령 경계·여단/대대/소대 정원·통화/은행·국고 및 내각승인
+- **[농업·산업·국영기업 477개 규칙](implementation/semantic/AGRICULTURE-INDUSTRY-20261109.md)** — 국가농업계획·협동농장총회·국유기업소·제철/기계·전력·발전소·원자력 특별승인 및 교차법 적용경계
 - **[현재 로드맵](implementation/ROADMAP.md)** — 3·4번 보완 및 5·6번 작성 수준, 남은 과제
 - **[3번 공간 보완](spatial/COMPLETION-RULES.md)** — 4급·장소 조사요구, 상세 배치증거와 실제주소 확정 규칙
 - **[4번 절차 보완](procedures/SUPPLEMENT.md)** — 전결표·22개 서식·특별절차 연결·저장/복구
