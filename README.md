@@ -6,6 +6,8 @@
 
 아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
 
+[문서상 조건·장부 인계 수동 추적 예시 6개](implementation/semantic/atomic/MANUAL-TRACE-SAMPLES.md).
+
 ## 이어서 읽기
 
 - **[7,064 U 전수연결 검산](implementation/semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md)** — 3,269 U 신규 관문, 지방행정구역/중앙부처 25개 직제·당 규율·청사·직급·기관기, 독립규범 경계와 아직 미완인 항호/원도안/사건검증
