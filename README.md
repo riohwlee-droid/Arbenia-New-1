@@ -1,5 +1,7 @@
 # Arbenia-New-1
 
+> **2026-11-10 심화:** [조문 내부 항·호 단위 후속판정 원장](implementation/semantic/atomic/README.md)에 **172개 원문 세부 분기·46개 회귀검증명세**를 추가했다. 총 7,064 U 전수 연결 다음 단계의 정밀화 작업이며, 최초 자료의 모든 항호 독립검증/실제 국가운영 완료를 뜻하지 않는다. [수동 적용 지침](implementation/semantic/atomic/APPLICATION-GUIDE.md) 참조.
+
 > **2026-11-09 최신 전수 U 연결 검산:** [전체 원문 U 수동판정관문 보고](implementation/semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md). **186개 원문파일·7,064 U 전부에 판정 입구**, 이 중 **7,019 U 수동 처리관문 / 45 U 기존 개별검토 / 미연결 0 U**. 이번 추가 **3,269 U**; 185개 CSV 규칙표와 기존 개별검토는 [전체 목록](implementation/semantic/README.md)에서 탐색할 수 있다. 다만 **항·호 개별 의미분해·PDF 별표 도안/표 정본·규범간 최종 합치·실제 국가 운영 시험은 아직 미완**이다. [로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [쟁점표](implementation/semantic/SOURCE-ISSUES.csv).
 
 아르베니아 법령에 근거한 대화형 생활 시뮬레이션 구축 저장소. **법령·정적 설계·실제 국가상태를 구별한다.** GitHub Actions·Python/JavaScript 실행 코드·외부 AI API 없이 Markdown·CSV·원본 텍스트로 운영한다.
