@@ -1,5 +1,7 @@
 # 조문별 처리규칙과 개별검토
 
+> **2026-11-10 민법 전체 조문 세부처리:** [민법 98 U·236개 항호·269개 구간의 282개 수동 판단분기 검증보고](atomic/CIVIL-SEMANTIC-COVERAGE-REPORT-20261110.md). 기작성 가족·상속 28개를 제외한 **90 U에 254개 규칙** 추가. [56건 새 고정입력](atomic/CIVIL-TEST-VECTORS.csv)과 [6개 수동 사건 추적](atomic/CIVIL-MANUAL-TRACES.md), [교차법령 확인표](atomic/CIVIL-CROSS-NORM-CHECKS.md)를 작성. 현재 누적 **820개/312개 U·206개 시나리오**. 모든 법령의 항호 최종 해석·실제 국가운영 검증과는 구별.
+
 > **2026-11-10 가족법·민법상속 통합 후속:** 가족법 [63 U·198 세부규칙](atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md) 및 민법 제81~88조 [8 U·28 세부규칙](atomic/CIVIL-FAMILY-SUCCESSION-REPORT-20261110.md), 모두 **71개 U에 226개 신규 판단분기**. 가족법 명시 항호 181개 및 민법 해당 항호 26개는 매핑 누락 0건. 전체 **566개 분기/222개 고유 U**, 150개 가정 검증 사례. 이 수치가 7,064개 U의 항호 전수 의미검증 완료는 아니다.
 
 > **2026-11-10 가족법 항·호별 의미분해:** [63 U·181개 항호 표지의 대응표와 198개 수동판정 분기 검산](atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md)을 추가. 가족법 [3개 상세 CSV 원장](atomic/README.md), [50건 별도 시나리오](atomic/FAMILY-TEST-VECTORS.csv), [민법·주민등록 등 교차확인표](atomic/FAMILY-CROSS-NORM-CHECKS.md), [6개 사건 수동 추적](atomic/FAMILY-MANUAL-TRACES.md)을 함께 볼 것. 기존 U별 기본 처리관문은 대체하지 않는다. 누적 **538개 세부분기·214 U**는 전체 7,064 U 전수해석 완료를 뜻하지 않는다.
