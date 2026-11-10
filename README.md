@@ -1,5 +1,7 @@
 # Arbenia-New-1
 
+> **이번 차수 최종 집계(2026-11-10):** [가족법 198개 상세 판단](implementation/semantic/atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md) 및 [민법 가족·상속 28개 상세 판단](implementation/semantic/atomic/CIVIL-FAMILY-SUCCESSION-REPORT-20261110.md)을 추가했다. [세부판정 목차](implementation/semantic/atomic/README.md)에 **누적 566개 의미분기·222 U·150건 검증명세·17건 수동 추적**을 연결. 세계의 실제 인물·사건·주택·재고 등 초기상태 미생성.
+
 > **2026-11-10 가족법 의미분해 확대:** [가족법 198개 독립판정·181항호 표지 대응·50건 검증명세](implementation/semantic/atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md)를 저장소에 추가. [세부판정 원장](implementation/semantic/atomic/README.md) 기준 **총 538개 선택적 의미분기·214개 U**, 검증 시나리오 138건·수동 추적 17건. 사용자가 입력할 실제 인물·시설 등 초기상태는 설정하지 않았다.
 
 > **2026-11-10 주민생활 법령 세부판정 추가:** [S01-N042~043 심화보고](implementation/semantic/atomic/LIFE-COVERAGE-REPORT-20261110.md)에 **168개 의미분기, 383개 원문 문자분할, 42건 가정 검사, 5건 수동 추적**을 등록. 기존 172개 항호분기와 합산한 **340개 선택적 세부 판단규칙**은 [세부규칙 목록](implementation/semantic/atomic/README.md)에서 탐색할 수 있다. 전체 항호 완성 또는 실제 국가 운영검증을 의미하지 않는다.
