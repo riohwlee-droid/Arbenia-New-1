@@ -23,7 +23,7 @@
 | [민법 나머지 전체 제1~80조·89~94조·부칙](CIVIL-SEMANTIC-COVERAGE-REPORT-20261110.md) | **254개** (83+84+64+23) | [56건](CIVIL-TEST-VECTORS.csv) | S01-N075 (추가 90 U, 98 U 전체 매핑 완료) |
 | **합계** | **820개** | **206건** | 기존 7,064 U 중 312개 U 선택적 정밀화 |
 
-두 주민생활 법령의 [383개 문자구간 분할표](LIFE-RAW-CLAUSE-SEGMENTS.csv)는 **820개 수동 의미분기와 별개**다. [수동 생활사건 5개 추적](LIFE-MANUAL-TRACES.md) 및 [가족법 수동추적 6건](FAMILY-MANUAL-TRACES.md)을 합산한 총 수동 추적은 17건.
+두 주민생활 법령의 [383개 문자구간 분할표](LIFE-RAW-CLAUSE-SEGMENTS.csv)는 **820개 수동 의미분기와 별개**다. 기존 [수동판정 추적 6건](MANUAL-TRACE-SAMPLES.md), [생활사건 5건](LIFE-MANUAL-TRACES.md), [가족법 6건](FAMILY-MANUAL-TRACES.md), [민법 6건](CIVIL-MANUAL-TRACES.md)을 합산한 문서상 수동 추적은 **23건**이다.
 
 ## 값의 의미
 
