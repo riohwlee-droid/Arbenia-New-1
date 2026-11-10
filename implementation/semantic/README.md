@@ -1,6 +1,8 @@
 # 조문별 처리규칙과 개별검토
 
-> **2026-11-10 여권법 전 조문 보완.** [61 U의 항·호별 판정표와 대장 인계](atomic/PASSPORT-COVERAGE-REPORT-20261110.md), [332개 원문 대응행](atomic/PASSPORT-CLAUSE-COVERAGE.csv), [20개 가정 검증명세](atomic/PASSPORT-TEST-VECTORS.csv). 기존 32개를 제외해 **300개 위치·44 U**를 처음 세부화했다. 누적 **1,120개 세부행·356개 U**이며 7,064 U 기본 연결과 구별한다.
+> **2026-11-10 출입국법·재외공민법 보완.** [두 법의 전 조문 판정표와 대장 인계](atomic/ENTRY-OVERSEAS-COVERAGE-REPORT-20261110.md)에 131개 U, 638개 항·호, 660개 세부행을 연결했다. 기존 위치 36개를 제외해 **624개 위치·106개 U**가 처음 상세화됐다. 가정 검증명세 30건과 수동 사건 추적 4건을 추가했다. 중복 제외 누적 **1,744개 세부행·462개 U·11개 원문, 검증명세 256건·수동 추적 30건**. 전체 원문 7,064 U의 기본 연결과는 별도다.
+
+> **2026-11-10 여권법 전 조문 보완.** [61 U의 항·호별 판정표와 대장 인계](atomic/PASSPORT-COVERAGE-REPORT-20261110.md), [332개 원문 대응행](atomic/PASSPORT-CLAUSE-COVERAGE.csv), [20개 가정 검증명세](atomic/PASSPORT-TEST-VECTORS.csv). 기존 32개를 제외해 **300개 위치·44 U**를 처음 세부화했다. 당시 누적 **1,120개 세부행·356개 U**이며 7,064 U 기본 연결과 구별한다.
 
 > **2026-11-10 민법 전체 조문 세부처리:** [민법 98 U·236개 항호·269개 구간의 282개 수동 판단분기 검증보고](atomic/CIVIL-SEMANTIC-COVERAGE-REPORT-20261110.md). 기작성 가족·상속 28개를 제외한 **90 U에 254개 규칙** 추가. [56건 새 고정입력](atomic/CIVIL-TEST-VECTORS.csv)과 [6개 수동 사건 추적](atomic/CIVIL-MANUAL-TRACES.md), [교차법령 확인표](atomic/CIVIL-CROSS-NORM-CHECKS.md)를 작성. 당시 누적 **820개/312개 U·206개 시나리오**. 모든 법령의 항호 최종 해석·실제 국가운영 검증과는 구별.
 
