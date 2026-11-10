@@ -1,5 +1,7 @@
 # 조문별 처리규칙과 개별검토
 
+> **2026-11-10 가족법 항·호별 의미분해:** [63 U·181개 항호 표지의 대응표와 198개 수동판정 분기 검산](atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md)을 추가. 가족법 [3개 상세 CSV 원장](atomic/README.md), [50건 별도 시나리오](atomic/FAMILY-TEST-VECTORS.csv), [민법·주민등록 등 교차확인표](atomic/FAMILY-CROSS-NORM-CHECKS.md), [6개 사건 수동 추적](atomic/FAMILY-MANUAL-TRACES.md)을 함께 볼 것. 기존 U별 기본 처리관문은 대체하지 않는다. 누적 **538개 세부분기·214 U**는 전체 7,064 U 전수해석 완료를 뜻하지 않는다.
+
 > **2026-11-10 주민생활 2차:** [기본법·거주관리 시행규정의 세부규칙 168개 및 원문 383구간](atomic/LIFE-COVERAGE-REPORT-20261110.md)을 추가했다. 관련 [42건 검증명세](atomic/LIFE-REGRESSION-CASES.csv)와 [5개 수동 절차 추적](atomic/LIFE-MANUAL-TRACES.md)을 함께 참조. 전체 기존 U별 수동판정관문을 대체하지 않으며, **누적 세부판정 340개는 선택적인 151 U 내부의 분기**다.
 
 > **2026-11-10 항·호 세부 정밀화:** [국내통행·여권·재외공민·법원 분야 172개 세부 분기 및 46개 검증명세](atomic/README.md)와 [국가 운영판정 안내](atomic/APPLICATION-GUIDE.md)를 추가했다. 기존 7,064개 U 커버리지와 별개인 **92개 U 내부의 선택적 정밀화**다. 전수 항호 독립실행 완료 수치로 합산하지 않는다.
