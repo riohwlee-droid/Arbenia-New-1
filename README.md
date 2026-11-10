@@ -1,5 +1,7 @@
 # Arbenia-New-1
 
+> **2026-11-10 가족법 의미분해 확대:** [가족법 198개 독립판정·181항호 표지 대응·50건 검증명세](implementation/semantic/atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md)를 저장소에 추가. [세부판정 원장](implementation/semantic/atomic/README.md) 기준 **총 538개 선택적 의미분기·214개 U**, 검증 시나리오 138건·수동 추적 17건. 사용자가 입력할 실제 인물·시설 등 초기상태는 설정하지 않았다.
+
 > **2026-11-10 주민생활 법령 세부판정 추가:** [S01-N042~043 심화보고](implementation/semantic/atomic/LIFE-COVERAGE-REPORT-20261110.md)에 **168개 의미분기, 383개 원문 문자분할, 42건 가정 검사, 5건 수동 추적**을 등록. 기존 172개 항호분기와 합산한 **340개 선택적 세부 판단규칙**은 [세부규칙 목록](implementation/semantic/atomic/README.md)에서 탐색할 수 있다. 전체 항호 완성 또는 실제 국가 운영검증을 의미하지 않는다.
 
 > **2026-11-10 심화:** [조문 내부 항·호 단위 후속판정 원장](implementation/semantic/atomic/README.md)에 **172개 원문 세부 분기·46개 회귀검증명세**를 추가했다. 총 7,064 U 전수 연결 다음 단계의 정밀화 작업이며, 최초 자료의 모든 항호 독립검증/실제 국가운영 완료를 뜻하지 않는다. [수동 적용 지침](implementation/semantic/atomic/APPLICATION-GUIDE.md) 참조.
