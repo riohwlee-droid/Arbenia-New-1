@@ -1,5 +1,7 @@
 # Arbenia-New-1
 
+> **2026-11-10 민법 전체 정밀화:** [민법 제1~94조·부칙의 98 U 상세분석 보고](implementation/semantic/atomic/CIVIL-SEMANTIC-COVERAGE-REPORT-20261110.md) 추가. 원문 **236개 명시적 항호와 33개 독립본문**, 민법 총 282개 수동 세부판정 연결; 이번 새 규칙 254개·검증명세 56건. [전체 세부원장](implementation/semantic/atomic/README.md) **누적 820개 세부판정/312 U·206건 시나리오·23개 수동추적**. 실제 주민·기관·시설 초기 국가 상태는 미구성.
+
 > **이번 차수 최종 집계(2026-11-10):** [가족법 198개 상세 판단](implementation/semantic/atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md) 및 [민법 가족·상속 28개 상세 판단](implementation/semantic/atomic/CIVIL-FAMILY-SUCCESSION-REPORT-20261110.md)을 추가했다. [세부판정 목차](implementation/semantic/atomic/README.md)에 **누적 566개 의미분기·222 U·150건 검증명세·17건 수동 추적**을 연결. 세계의 실제 인물·사건·주택·재고 등 초기상태 미생성.
 
 > **2026-11-10 가족법 의미분해 확대:** [가족법 198개 독립판정·181항호 표지 대응·50건 검증명세](implementation/semantic/atomic/FAMILY-SEMANTIC-COVERAGE-REPORT-20261110.md)를 저장소에 추가. [세부판정 원장](implementation/semantic/atomic/README.md) 기준 **총 538개 선택적 의미분기·214개 U**, 검증 시나리오 138건·수동 추적 17건. 사용자가 입력할 실제 인물·시설 등 초기상태는 설정하지 않았다.
