@@ -1,5 +1,7 @@
 # Arbenia-New-1
 
+> **2026-11-10 주민생활 법령 세부판정 추가:** [S01-N042~043 심화보고](implementation/semantic/atomic/LIFE-COVERAGE-REPORT-20261110.md)에 **168개 의미분기, 383개 원문 문자분할, 42건 가정 검사, 5건 수동 추적**을 등록. 기존 172개 항호분기와 합산한 **340개 선택적 세부 판단규칙**은 [세부규칙 목록](implementation/semantic/atomic/README.md)에서 탐색할 수 있다. 전체 항호 완성 또는 실제 국가 운영검증을 의미하지 않는다.
+
 > **2026-11-10 심화:** [조문 내부 항·호 단위 후속판정 원장](implementation/semantic/atomic/README.md)에 **172개 원문 세부 분기·46개 회귀검증명세**를 추가했다. 총 7,064 U 전수 연결 다음 단계의 정밀화 작업이며, 최초 자료의 모든 항호 독립검증/실제 국가운영 완료를 뜻하지 않는다. [수동 적용 지침](implementation/semantic/atomic/APPLICATION-GUIDE.md) 참조.
 
 > **2026-11-09 최신 전수 U 연결 검산:** [전체 원문 U 수동판정관문 보고](implementation/semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md). **186개 원문파일·7,064 U 전부에 판정 입구**, 이 중 **7,019 U 수동 처리관문 / 45 U 기존 개별검토 / 미연결 0 U**. 이번 추가 **3,269 U**; 185개 CSV 규칙표와 기존 개별검토는 [전체 목록](implementation/semantic/README.md)에서 탐색할 수 있다. 다만 **항·호 개별 의미분해·PDF 별표 도안/표 정본·규범간 최종 합치·실제 국가 운영 시험은 아직 미완**이다. [로드맵](implementation/ROADMAP.md) · [진행표](implementation/semantic/PROGRESS.csv) · [쟁점표](implementation/semantic/SOURCE-ISSUES.csv).
