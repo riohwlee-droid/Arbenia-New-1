@@ -1,6 +1,6 @@
 # 전체 법령 구현 목록
 
-> **2026-11-11 현재 현황.** [186개 원문·7,064 U의 기본 연결](semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md)과 [26개 원문의 1,158 U·3,594개 세부행](semantic/atomic/README.md)을 구별한다. 아래의 역사적 일괄 미구현/통계는 원자료 목록 상태다. 원문별 기본 연결은 [PROGRESS.csv](semantic/PROGRESS.csv), 상세 처리와 남은 해석은 [로드맵](ROADMAP.md)에서 확인한다. 전수 의미해석과 국가운영 검증은 미완이다.
+> **2026-11-11 현재 현황.** [186개 원문·7,064 U의 기본 연결](semantic/SOURCE-WIDE-RULE-COVERAGE-20261109.md)과 [27개 원문의 1,219 U·3,793개 세부행](semantic/atomic/README.md)을 구별한다. 아래의 역사적 일괄 미구현/통계는 원자료 목록 상태다. 원문별 기본 연결은 [PROGRESS.csv](semantic/PROGRESS.csv), 상세 처리와 남은 해석은 [로드맵](ROADMAP.md)에서 확인한다. 전수 의미해석과 국가운영 검증은 미완이다.
 
 > **3~6번 추가 보완:** [59개 상세판정과 입력/내부미완 분리](phase36/README.md). 실제 시작값의 빈칸은 추후 입력이며, 전수 의미분해 미완과는 구별한다. 전체완료로 일괄 승격하지 않았다.
 > **3~6번 후속 연결:** [원문경로 전수표](coverage/README.md) · [생활](../life/README.md) · [전문영역](../specialist/README.md). 아래의 과거 상태값과 통계는 일괄 완료로 바꾸지 않았다.
