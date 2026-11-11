@@ -32,7 +32,7 @@
 "S01-N031","아르베니아 인민민주공화국 검찰조직법","47","47","0","116","116","PROSECUTION-ATOMS-PART1.csv;PROSECUTION-ATOMS-PART2.csv","전 U 상세행 도달; 최종 해석·위임/정본 검증 별도"
 "S01-N032","아르베니아 인민민주공화국 인민경찰법","53","53","0","150","150","POLICE-ATOMS-PART1.csv;POLICE-ATOMS-PART2.csv","전 U 상세행 도달; 최종 해석·위임/정본 검증 별도"
 "S01-N033","아르베니아 인민민주공화국 소방총국 조직법","61","0","61","0","0","","상세표 미도달; 기본 U 연결은 존재"
-"S01-N034","아르베니아 인민민주공화국 국가보안성 조직법","43","0","43","0","0","","상세표 미도달; 기본 U 연결은 존재"
+"S01-N034","아르베니아 인민민주공화국 국가보안성 조직법","43","43","0","121","121","STATE-SECURITY-ATOMS-PART1.csv;STATE-SECURITY-ATOMS-PART2.csv","전 U 상세행 도달; 최종 해석·위임/정본 검증 별도"
 "S01-N035","아르베니아 인민민주공화국 형사소송법","56","56","0","129","129","CRIMINAL-PROCEDURE-ATOMS-PART1.csv;CRIMINAL-PROCEDURE-ATOMS-PART2.csv","전 U 상세행 도달; 최종 해석·위임/정본 검증 별도"
 "S01-N036","아르베니아 인민민주공화국 교정기관 조직법","51","51","0","152","152","CORRECTION-ORG-ATOMS-PART1.csv;CORRECTION-ORG-ATOMS-PART2.csv","전 U 상세행 도달; 최종 해석·위임/정본 검증 별도"
 "S01-N037","아르베니아 인민민주공화국 국가회계·예산 기본법","51","51","0","120","120","PUBLIC-BUDGET-ATOMS-PART1.csv;PUBLIC-BUDGET-ATOMS-PART2.csv","전 U 상세행 도달; 최종 해석·위임/정본 검증 별도"
