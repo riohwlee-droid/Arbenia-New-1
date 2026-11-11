@@ -1,6 +1,8 @@
 # 세부 항·호 수동 판정 원장 — 단계별 추가 정밀화 (2026-11-11)
 
-> **2026-11-11 철도·도로·항만총국3법 상세화.** [132 U·430항호·495개 세부행](TRANSPORT-BUREAUS-COVERAGE-REPORT-20261111.md)을 추가했다. 기본465행의 처리맥락·핵심135행 재작성·추가효과30행과 교차대조를 연결했다. 명세32건·추적6건 추가로 **누적8,780개 세부 위치·2,520 U·52개 원문, 명세650건·추적94건**이다. 상세행 미도달4,544 U와 기작성 복합문장·직제/위임·정본·실제운영검증은 남아 있다. SEM-067/093/097을 유지하고 SEM-098의 비상집행/조직/동원·위임단계를 추적한다.
+> **2026-11-12 위원회·운영·비서지원·내각4문서 상세화.** [145 U·527항호목·605개 세부행](EXECUTIVE-COVERAGE-REPORT-20261112.md)을 추가했다. 기본565행의 처리맥락·핵심138행 재작성·추가효과40행과 교차대조를 연결했다. 명세40건·추적6건 추가로 **누적9,385개 세부 위치·2,665 U·56개 원문, 명세690건·추적100건**이다. 상세행 미도달4,399 U와 기작성 복합문장·직제/위임·정본·실제운영검증은 남아 있다. SEM-008을 유지하고 SEM-099~102의 인용/비공개/기간특례/발의조건을 원문대로 추적한다.
+
+> **2026-11-11 철도·도로·항만총국3법 상세화.** [132 U·430항호·495개 세부행](TRANSPORT-BUREAUS-COVERAGE-REPORT-20261111.md)을 추가했다. 기본465행의 처리맥락·핵심135행 재작성·추가효과30행과 교차대조를 연결했다. 명세32건·추적6건 추가로 **당시 누적8,780개 세부 위치·2,520 U·52개 원문, 명세650건·추적94건**이다. 상세행 미도달4,544 U와 기작성 복합문장·직제/위임·정본·실제운영검증은 남아 있다. SEM-067/093/097을 유지하고 SEM-098의 비상집행/조직/동원·위임단계를 추적한다.
 
 > **2026-11-11 항공·철도·항만3법 상세화.** [222 U·748항호·833개 세부행](TRANSPORT-COVERAGE-REPORT-20261111.md)을 추가했다. 기본797행에 조문별 처리맥락, 핵심155행의 처리문장, 추가효과36행을 연결했다. 명세40건·추적6건 추가로 **당시 누적8,285개 세부 위치·2,388 U·49개 원문, 명세618건·추적88건**이다. 상세행 미도달4,676 U이며 기작성 복합문장·교차권한·위임/정본·운영검증도 남아 있다. SEM-066/067/093을 유지하고 SEM-096~097의 승인범위·직제규범층위를 원문대로 추적한다.
 
@@ -63,9 +65,10 @@
 | [공업·금속·기계·에너지·발전소](INDUSTRY-POWER-COVERAGE-REPORT-20261111.md) | **940개** | [40건](INDUSTRY-POWER-TEST-VECTORS.csv) | S01-N061~N065 (269 U) |
 | [항공·철도·항만](TRANSPORT-COVERAGE-REPORT-20261111.md) | **833개** | [40건](TRANSPORT-TEST-VECTORS.csv) | S01-N082~N084 (222 U) |
 | [철도·도로·항만총국](TRANSPORT-BUREAUS-COVERAGE-REPORT-20261111.md) | **495개** | [32건](TRANSPORT-BUREAUS-TEST-VECTORS.csv) | S01-N085~N087 (132 U) |
-| **합계** | **8,780개** | **650건** | 기존 7,064 U 중 2,520개 U에 세부행 보유 |
+| [위원회·운영·비서지원·내각](EXECUTIVE-COVERAGE-REPORT-20261112.md) | **605개** | [40건](EXECUTIVE-TEST-VECTORS.csv) | S01-N002~N005 (145 U) |
+| **합계** | **9,385개** | **690건** | 기존 7,064 U 중 2,665개 U에 세부행 보유 |
 
-두 주민생활 법령의 [383개 문자구간 분할표](LIFE-RAW-CLAUSE-SEGMENTS.csv)는 **8,780개 수동 세부행과 별개**다. 기존 [수동판정 추적 6건](MANUAL-TRACE-SAMPLES.md), [생활사건 5건](LIFE-MANUAL-TRACES.md), [가족법 6건](FAMILY-MANUAL-TRACES.md), [민법 6건](CIVIL-MANUAL-TRACES.md), [여권 3건](PASSPORT-MANUAL-TRACES.md), [출입국·재외공민 4건](ENTRY-OVERSEAS-MANUAL-TRACES.md), [형사절차·집행·변호 5건](JUSTICE-MANUAL-TRACES.md), [개별 범죄·처우 5건](PENAL-CUSTODY-MANUAL-TRACES.md), [조직·권한 6건](INSTITUTIONS-MANUAL-TRACES.md), [행정·재정·규범·관보·날짜 6건](ADMINISTRATION-NORMS-MANUAL-TRACES.md), [보안성3건](STATE-SECURITY-MANUAL-TRACES.md), [소방3건](FIRE-SERVICE-MANUAL-TRACES.md), [교육6건](EDUCATION-MANUAL-TRACES.md), [사회조직·생활반·언론·예술6건](SOCIAL-MEDIA-MANUAL-TRACES.md), [경제·농장·기업6건](ECONOMY-FARMS-MANUAL-TRACES.md), [공업·에너지·발전소6건](INDUSTRY-POWER-MANUAL-TRACES.md), [항공·철도·항만6건](TRANSPORT-MANUAL-TRACES.md), [교통총국6건](TRANSPORT-BUREAUS-MANUAL-TRACES.md)을 합산한 수동 추적은 **94건**이다.
+두 주민생활 법령의 [383개 문자구간 분할표](LIFE-RAW-CLAUSE-SEGMENTS.csv)는 **9,385개 수동 세부행과 별개**다. 기존 [수동판정 추적 6건](MANUAL-TRACE-SAMPLES.md), [생활사건 5건](LIFE-MANUAL-TRACES.md), [가족법 6건](FAMILY-MANUAL-TRACES.md), [민법 6건](CIVIL-MANUAL-TRACES.md), [여권 3건](PASSPORT-MANUAL-TRACES.md), [출입국·재외공민 4건](ENTRY-OVERSEAS-MANUAL-TRACES.md), [형사절차·집행·변호 5건](JUSTICE-MANUAL-TRACES.md), [개별 범죄·처우 5건](PENAL-CUSTODY-MANUAL-TRACES.md), [조직·권한 6건](INSTITUTIONS-MANUAL-TRACES.md), [행정·재정·규범·관보·날짜 6건](ADMINISTRATION-NORMS-MANUAL-TRACES.md), [보안성3건](STATE-SECURITY-MANUAL-TRACES.md), [소방3건](FIRE-SERVICE-MANUAL-TRACES.md), [교육6건](EDUCATION-MANUAL-TRACES.md), [사회조직·생활반·언론·예술6건](SOCIAL-MEDIA-MANUAL-TRACES.md), [경제·농장·기업6건](ECONOMY-FARMS-MANUAL-TRACES.md), [공업·에너지·발전소6건](INDUSTRY-POWER-MANUAL-TRACES.md), [항공·철도·항만6건](TRANSPORT-MANUAL-TRACES.md), [교통총국6건](TRANSPORT-BUREAUS-MANUAL-TRACES.md), [위원회·지원·내각6건](EXECUTIVE-MANUAL-TRACES.md)을 합산한 수동 추적은 **100건**이다.
 
 ## 값의 의미
 
@@ -75,7 +78,7 @@
 - `exception_or_prohibition`: 자동 처리하면 안 되는 예외 또는 오독 방지.
 - `proof_or_register`: 대화 운영자가 해당 사건을 판정할 때 확인·기록할 문서와 장부 종류.
 - `verification_status`: **법문 대조를 바탕으로 수동 분기를 작성한 수준**만 표기한다. 독립 기계판정·PDF 시각정본·실제 사건 실행 검증을 뜻하지 않는다.
-- 수치 집계는 **U 작성 수 7,064에 더하지 않는다.** 현재 누적 8,780개는 이미 연결된 U 내부를 더 작게 나눈 것이며, 그 자체가 34,120개 문자구간의 전수해석 완료는 아니다.
+- 수치 집계는 **U 작성 수 7,064에 더하지 않는다.** 현재 누적 9,385개는 이미 연결된 U 내부를 더 작게 나눈 것이며, 그 자체가 34,120개 문자구간의 전수해석 완료는 아니다.
 
 ## 이번에 막은 대표적 혼동
 
@@ -88,11 +91,11 @@
 
 ## 지금 완성이라고 표시하지 않은 항목
 
-- 이 폴더에는 52개 원문의 세부행이 있다. 그중 여러 원문에서 **일부 항·호·단서**의 독립판정이 남아 있다. 나머지 부분을 누락 없는 독립분기로 변환하려면 추가 원문대조가 필요하다.
+- 이 폴더에는 56개 원문의 세부행이 있다. 그중 여러 원문에서 **일부 항·호·단서**의 독립판정이 남아 있다. 나머지 부분을 누락 없는 독립분기로 변환하려면 추가 원문대조가 필요하다.
 - 법원 관할 별표1~3의 **모든 행·셀과 원본 PDF 이미지**에 대한 전수 정본 검증은 보류. [SEM-071](../SOURCE-ISSUES.csv), [SEM-076](../SOURCE-ISSUES.csv) 참조.
 - 무비자 관광객의 여행증 면제와 비자·여권 휴대 문언의 관계는 [SEM-003](../SOURCE-ISSUES.csv)에 남긴다. 대체비자를 임의 발행하거나 특례를 지우지 않는다.
 - 실제 판사·공민·재외공관·여권·여행증·검사소·송달 기록은 **초기 국가 상태(7번)**가 없으므로 생성하지 않았다.
-- 650개 사례는 **검증용 고정입력과 기대 결과를 작성**한 것이지 프로그램 실행·모의국가 상태 전후 대조를 완료했다는 뜻이 아니다.
+- 690개 사례는 **검증용 고정입력과 기대 결과를 작성**한 것이지 프로그램 실행·모의국가 상태 전후 대조를 완료했다는 뜻이 아니다.
 
 
 - [법령 적용 6개 사건의 수동 추적 예시](MANUAL-TRACE-SAMPLES.md) — 실제 국가상태에 쓰지 않고, 사건의 근거·분기·효력·기록을 단계적으로 점검
