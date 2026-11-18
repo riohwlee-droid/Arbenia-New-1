@@ -42,7 +42,7 @@
 총 **53개 수동 조건분기·44개 가정사례 기대판정**. 수치 테스트의 실제 세계상태 반영·프로그램 실행 검증이 아니다.
 
 **상태 장부**
-- 기존 `state-templates/projects.csv`, `plans.csv`, `facilities.csv` 등과 연계; 실제 시설·사업·운영기관 초기행은 생성하지 않았다.
+- 기존 `state-templates/projects.csv`, `plans.csv`, `buildings.csv` 등과 연계; 실제 시설·사업·운영기관 초기행은 생성하지 않았다.
 - 신규 [서훈 추천·심사](../../../state-templates/award_nominations.csv), [국가훈장등록대장](../../../state-templates/awards.csv), [실물·증서·반환관리](../../../state-templates/award_items.csv): 모두 **헤더만** 작성하고 [양식 목록](../../../state-templates/CATALOG.csv)에 등재했다.
 
 **정합 집계**: [원문별 진행상황](ATOMIC-PROGRESS.csv) 10개 규범 갱신, [차수 최종 미도달 목록 3,159 U](REMAINING-DETAIL-UNITS-20261119-FINAL.csv). 원래 미도달 3,370개의 원문 ID 중 이번 211개를 개별 대조 후 제외했다. 기존 완료 규범의 자료는 변경하지 않았다.
