@@ -72,3 +72,6 @@ recurring_obligations,주·월·년 집회/보고/평가,recurring_obligations.c
 publication_issues,발행호별 승인·등급·배포,publication_issues.csv,헤더만/초기상태 없음
 passport_deposits,여권 임치·일시반환·재임치,passport_deposits.csv,헤더만/초기상태 없음
 special_warrants,국가안전사건 특별영장 사후통제,special_warrants.csv,헤더만/초기상태 없음
+award_nominations,국가훈장·영예칭호 추천 및 심사기록,award_nominations.csv,헤더만/초기상태 없음
+awards,국가훈장등록대장·박탈·취소·재교부,awards.csv,헤더만/초기상태 없음
+award_items,훈장실물·증서·분실·반환·제작,award_items.csv,헤더만/초기상태 없음
