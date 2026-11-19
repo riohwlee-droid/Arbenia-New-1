@@ -1,0 +1,1 @@
+event_id,bill_id,meeting_id,committee_id,stage_kind,initiating_body_id,actor_id,source_norm_ids,source_unit_ids,required_input_docs,received_doc_ids,decision_doc_id,transmitted_to,transmitted_at,recipient_ack_at,start_at,end_at,deadline_basis,deadline_at,access_class,predecessor_event_ids,successor_event_ids,legal_effect_status,handling_status,modified_at
