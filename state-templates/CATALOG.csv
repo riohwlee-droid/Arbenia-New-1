@@ -75,3 +75,7 @@ special_warrants,국가안전사건 특별영장 사후통제,special_warrants.c
 award_nominations,국가훈장·영예칭호 추천 및 심사기록,award_nominations.csv,헤더만/초기상태 없음
 awards,국가훈장등록대장·박탈·취소·재교부,awards.csv,헤더만/초기상태 없음
 award_items,훈장실물·증서·분실·반환·제작,award_items.csv,헤더만/초기상태 없음
+parliamentary_bills,법률안 발의·위원회심사·본회의가결·관보공포의 독립 상태,parliamentary_bills.csv,헤더만/초기상태 없음
+parliamentary_committee_seats,위원회 정원·당추천·선임·잔여임기·겸임제한,parliamentary_committee_seats.csv,헤더만/초기상태 없음
+parliamentary_votes,본회의·위원회·상임위 정족수·무기명·동수특칙,parliamentary_votes.csv,헤더만/초기상태 없음
+parliamentary_procedural_events,의안 접수·회부·심사·표결·공포 개별절차와 기산/인계,parliamentary_procedural_events.csv,헤더만/초기상태 없음
