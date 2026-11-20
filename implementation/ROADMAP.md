@@ -1,3 +1,5 @@
+> **2026-11-20 최신:** [14개 원문파일·512 U 상세처리 추가](semantic/atomic/REMAINING-DETAIL-REPORT-20261120.md). 전체 **7,064 U 중 4,669 U 조문별 처리정의 도달**, [2,395 U 미도달](semantic/atomic/REMAINING-DETAIL-UNITS-20261120.csv). 54건 가정판정·6건 문서상추적·빈 장부4종을 추가했다. **요청된 전수 상세이관은 아직 미완**이며 잔여는 자료내 내부작업이다. 항호 최종해석·정본·실제국가 실행은 별도이다. 아래 날짜별 수치는 과거 스냅샷이다.
+
 # 구현 작업 순서
 
 > **2026-11-19 최고인민의회 6개 규범 추가 상세화 — 최신.** [보고서](semantic/atomic/PARLIAMENT-CROSS-ROUTE-REPORT-20261119.md): 최고인민의회법·의사규칙·위원회구성규칙·사무처조직법·상임위원회법·상임위사무국규칙 **6규범 252 U**의 원문대조 조문별 처리정의, [교차분기 40개](semantic/atomic/PARLIAMENT-CORE-BRANCHES-20261119.csv)·[가정판정 40개](semantic/atomic/PARLIAMENT-CORE-TEST-VECTORS-20261119.csv) 및 빈 의회 상태장부 4개 추가. [원문별 진행표](semantic/atomic/ATOMIC-PROGRESS.csv)는 총 **7,064 U 중 4,157 U 상세정의 도달, [2,907 U 미도달](semantic/atomic/REMAINING-DETAIL-UNITS-20261119-PARLIAMENT.csv)**. 본 수치는 **U별 정의 도달**이고 **모든 항호 독립의미해석·PDF 정본대조·실제 국가 장부 실행검증 완료는 아님**. 2,907 U는 사용자가 임의의 초기설정을 채울 항목이 아니라 기존 자료내 상세이관 미완료 대상. 아래 종전 날짜별 숫자는 과거 스냅샷.

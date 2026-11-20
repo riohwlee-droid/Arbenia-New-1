@@ -1,0 +1,1 @@
+event_id,person_id,service_status_before,service_status_after,event_type,source_unit_id,decision_doc,authority_id,start_event_id,duration,calculation_basis,valid_from,valid_to,record_doc,status

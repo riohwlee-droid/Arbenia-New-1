@@ -1,3 +1,5 @@
+> **2026-11-20 최신:** [14개 원문파일·512 U 상세처리 추가](semantic/atomic/REMAINING-DETAIL-REPORT-20261120.md). 전체 **7,064 U 중 4,669 U 조문별 처리정의 도달**, [2,395 U 미도달](semantic/atomic/REMAINING-DETAIL-UNITS-20261120.csv). 54건 가정판정·6건 문서상추적·빈 장부4종을 추가했다. **요청된 전수 상세이관은 아직 미완**이며 잔여는 자료내 내부작업이다. 항호 최종해석·정본·실제국가 실행은 별도이다. 아래 날짜별 수치는 과거 스냅샷이다.
+
 # 전체 법령 구현 목록
 
 > **2026-11-19 최신 기록:** [최고인민의회 6규범 252 U 상세보완](semantic/atomic/PARLIAMENT-CROSS-ROUTE-REPORT-20261119.md), [원문별 진행현황](semantic/atomic/ATOMIC-PROGRESS.csv), [미도달 2,907 U](semantic/atomic/REMAINING-DETAIL-UNITS-20261119-PARLIAMENT.csv). 전체 7,064 U 중 **4,157 U가 조문별 처리정의에 도달**했다. 아래 과거 일괄 '미구현' 표는 당시 상태로 보존한 역사적 기본목록이다. 모든 항호 정밀해석·실제국가 운영검증은 별도 미완.

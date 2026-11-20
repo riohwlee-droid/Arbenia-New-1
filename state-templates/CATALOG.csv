@@ -1,81 +1,85 @@
-register_id,purpose,template,status
-persons,주민 원부,persons.csv,헤더만/초기상태 없음
-households,가구·부양,households.csv,헤더만/초기상태 없음
-residences,거주등록·실제위치,residences.csv,헤더만/초기상태 없음
-credentials,증명·자격증,credentials.csv,헤더만/초기상태 없음
-placements,노동·교육·직장 배치,placements.csv,헤더만/초기상태 없음
-housing,주거배정·공실,housing.csv,헤더만/초기상태 없음
-ration_entitlements,배급권·할당,ration_entitlements.csv,헤더만/초기상태 없음
-inventories,실물 재고,inventories.csv,헤더만/초기상태 없음
-deliveries,교부·수령·인계,deliveries.csv,헤더만/초기상태 없음
-enrolments,학적·출결·평가,enrolments.csv,헤더만/초기상태 없음
-qualifications,자격·검사·유효성,qualifications.csv,헤더만/초기상태 없음
-care_records,의료·전원·방역,care_records.csv,헤더만/초기상태 없음
-travel_permits,국내 여행증,travel_permits.csv,헤더만/초기상태 없음
-assets,재산·사용권·관리권,assets.csv,헤더만/초기상태 없음
-contracts,계약·채권·이행,contracts.csv,헤더만/초기상태 없음
-family_events,가족 신분변동,family_events.csv,헤더만/초기상태 없음
-claims,민사·가사·행정·노동 청구,claims.csv,헤더만/초기상태 없음
-memberships,당·사회조직·생활반 소속,memberships.csv,헤더만/초기상태 없음
-schedules,집회·일정·예약,schedules.csv,헤더만/초기상태 없음
-knowledge,기관·인물 인지,knowledge.csv,헤더만/초기상태 없음
-plans,국가·부문·단위 계획,plans.csv,헤더만/초기상태 없음
-budgets,예산·한도·집행,budgets.csv,헤더만/초기상태 없음
-accounts,금융·국고·결제,accounts.csv,헤더만/초기상태 없음
-standards,공식 표준·분류·코드,standards.csv,헤더만/초기상태 없음
-production_units,기업·농장·발전소,production_units.csv,헤더만/초기상태 없음
-utility_allocations,전기·가스·열·수도 공급,utility_allocations.csv,헤더만/초기상태 없음
-routes,노선·시설 경로,routes.csv,헤더만/초기상태 없음
-vehicles,항공·철도·도로·선박 장비,vehicles.csv,헤더만/초기상태 없음
-journeys,운행·여정·탑승,journeys.csv,헤더만/초기상태 없음
-cargo,화물·위험물·인도,cargo.csv,헤더만/초기상태 없음
-military_units,실제 군부대,military_units.csv,헤더만/초기상태 없음
-appointments,인사·보직·직급,appointments.csv,헤더만/초기상태 없음
-orders,명령·재량·집행,orders.csv,헤더만/초기상태 없음
-incidents,사고·신고·초동,incidents.csv,헤더만/초기상태 없음
-evidence,증거·진술·보존,evidence.csv,헤더만/초기상태 없음
-reports,보고·점검·시정,reports.csv,헤더만/초기상태 없음
-cases,모든 사건의 공통 장부,cases.csv,헤더만/초기상태 없음
-warrants,영장·긴급예외·심사,warrants.csv,헤더만/초기상태 없음
-judgments,판결·확정·상소,judgments.csv,헤더만/초기상태 없음
-custody,체포·구금·수용·호송,custody.csv,헤더만/초기상태 없음
-passports,여권·임치·반납,passports.csv,헤더만/초기상태 없음
-immigration,출입국·사증·체류,immigration.csv,헤더만/초기상태 없음
-overseas_groups,재외공민·공관·생활반,overseas_groups.csv,헤더만/초기상태 없음
-publications,언론·문화·공표,publications.csv,헤더만/초기상태 없음
-heritage,혁명사적 지정·보호,heritage.csv,헤더만/초기상태 없음
-elections,선거·후보·명부·결과,elections.csv,헤더만/초기상태 없음
-party_documents,당 문건·말씀·과업,party_documents.csv,헤더만/초기상태 없음
-projects,분야사업·중점건설,projects.csv,헤더만/초기상태 없음
-symbols,상징·기관기·휘장,symbols.csv,헤더만/초기상태 없음
-flag_movements,직책기·물품 반출입,flag_movements.csv,헤더만/초기상태 없음
-territory_details,4급 등 실제 추가구역,territory_details.csv,헤더만/초기상태 없음
-parcels,필지·토지번호,parcels.csv,헤더만/초기상태 없음
-buildings,실제 건물·단지,buildings.csv,헤더만/초기상태 없음
-rooms,층·방·용도,rooms.csv,헤더만/초기상태 없음
-occupancy,점유·사용·출입,occupancy.csv,헤더만/초기상태 없음
-adjacency,구역간 인접성,adjacency.csv,헤더만/초기상태 없음
-documents,정본·서식·송달·판본,documents.csv,헤더만/초기상태 없음
-delegations,실제 권한위임·대결,delegations.csv,헤더만/초기상태 없음
-deadlines,기한·예정처리,deadlines.csv,헤더만/초기상태 없음
-meetings,회의·출석·표결,meetings.csv,헤더만/초기상태 없음
-transactions,대장 일괄변경·복구,transactions.csv,헤더만/초기상태 없음
-attendance_events,집회별 출결과 연간 보고기준,attendance_events.csv,헤더만/초기상태 없음
-threshold_counters,누적횟수와 이미 생성한 보고사건,threshold_counters.csv,헤더만/초기상태 없음
-rank_adjustments,겸직 특별승급·기준직급·환원,rank_adjustments.csv,헤더만/초기상태 없음
-permit_conditions,허가별 목적·기간·장소·접촉 조건,permit_conditions.csv,헤더만/초기상태 없음
-official_notifications,개별 통지와 상대기관 접수확인,official_notifications.csv,헤더만/초기상태 없음
-inventory_movements,실물수량과 보관책임 변동,inventory_movements.csv,헤더만/초기상태 없음
-case_number_sequences,공식 재판사건번호 일련순번,case_number_sequences.csv,헤더만/초기상태 없음
-case_links,상소·이송·재고·후속사건의 대응,case_links.csv,헤더만/초기상태 없음
-recurring_obligations,주·월·년 집회/보고/평가,recurring_obligations.csv,헤더만/초기상태 없음
-publication_issues,발행호별 승인·등급·배포,publication_issues.csv,헤더만/초기상태 없음
-passport_deposits,여권 임치·일시반환·재임치,passport_deposits.csv,헤더만/초기상태 없음
-special_warrants,국가안전사건 특별영장 사후통제,special_warrants.csv,헤더만/초기상태 없음
-award_nominations,국가훈장·영예칭호 추천 및 심사기록,award_nominations.csv,헤더만/초기상태 없음
-awards,국가훈장등록대장·박탈·취소·재교부,awards.csv,헤더만/초기상태 없음
-award_items,훈장실물·증서·분실·반환·제작,award_items.csv,헤더만/초기상태 없음
-parliamentary_bills,법률안 발의·위원회심사·본회의가결·관보공포의 독립 상태,parliamentary_bills.csv,헤더만/초기상태 없음
-parliamentary_committee_seats,위원회 정원·당추천·선임·잔여임기·겸임제한,parliamentary_committee_seats.csv,헤더만/초기상태 없음
-parliamentary_votes,본회의·위원회·상임위 정족수·무기명·동수특칙,parliamentary_votes.csv,헤더만/초기상태 없음
-parliamentary_procedural_events,의안 접수·회부·심사·표결·공포 개별절차와 기산/인계,parliamentary_procedural_events.csv,헤더만/초기상태 없음
+"register_id","purpose","template","status"
+"persons","주민 원부","persons.csv","헤더만/초기상태 없음"
+"households","가구·부양","households.csv","헤더만/초기상태 없음"
+"residences","거주등록·실제위치","residences.csv","헤더만/초기상태 없음"
+"credentials","증명·자격증","credentials.csv","헤더만/초기상태 없음"
+"placements","노동·교육·직장 배치","placements.csv","헤더만/초기상태 없음"
+"housing","주거배정·공실","housing.csv","헤더만/초기상태 없음"
+"ration_entitlements","배급권·할당","ration_entitlements.csv","헤더만/초기상태 없음"
+"inventories","실물 재고","inventories.csv","헤더만/초기상태 없음"
+"deliveries","교부·수령·인계","deliveries.csv","헤더만/초기상태 없음"
+"enrolments","학적·출결·평가","enrolments.csv","헤더만/초기상태 없음"
+"qualifications","자격·검사·유효성","qualifications.csv","헤더만/초기상태 없음"
+"care_records","의료·전원·방역","care_records.csv","헤더만/초기상태 없음"
+"travel_permits","국내 여행증","travel_permits.csv","헤더만/초기상태 없음"
+"assets","재산·사용권·관리권","assets.csv","헤더만/초기상태 없음"
+"contracts","계약·채권·이행","contracts.csv","헤더만/초기상태 없음"
+"family_events","가족 신분변동","family_events.csv","헤더만/초기상태 없음"
+"claims","민사·가사·행정·노동 청구","claims.csv","헤더만/초기상태 없음"
+"memberships","당·사회조직·생활반 소속","memberships.csv","헤더만/초기상태 없음"
+"schedules","집회·일정·예약","schedules.csv","헤더만/초기상태 없음"
+"knowledge","기관·인물 인지","knowledge.csv","헤더만/초기상태 없음"
+"plans","국가·부문·단위 계획","plans.csv","헤더만/초기상태 없음"
+"budgets","예산·한도·집행","budgets.csv","헤더만/초기상태 없음"
+"accounts","금융·국고·결제","accounts.csv","헤더만/초기상태 없음"
+"standards","공식 표준·분류·코드","standards.csv","헤더만/초기상태 없음"
+"production_units","기업·농장·발전소","production_units.csv","헤더만/초기상태 없음"
+"utility_allocations","전기·가스·열·수도 공급","utility_allocations.csv","헤더만/초기상태 없음"
+"routes","노선·시설 경로","routes.csv","헤더만/초기상태 없음"
+"vehicles","항공·철도·도로·선박 장비","vehicles.csv","헤더만/초기상태 없음"
+"journeys","운행·여정·탑승","journeys.csv","헤더만/초기상태 없음"
+"cargo","화물·위험물·인도","cargo.csv","헤더만/초기상태 없음"
+"military_units","실제 군부대","military_units.csv","헤더만/초기상태 없음"
+"appointments","인사·보직·직급","appointments.csv","헤더만/초기상태 없음"
+"orders","명령·재량·집행","orders.csv","헤더만/초기상태 없음"
+"incidents","사고·신고·초동","incidents.csv","헤더만/초기상태 없음"
+"evidence","증거·진술·보존","evidence.csv","헤더만/초기상태 없음"
+"reports","보고·점검·시정","reports.csv","헤더만/초기상태 없음"
+"cases","모든 사건의 공통 장부","cases.csv","헤더만/초기상태 없음"
+"warrants","영장·긴급예외·심사","warrants.csv","헤더만/초기상태 없음"
+"judgments","판결·확정·상소","judgments.csv","헤더만/초기상태 없음"
+"custody","체포·구금·수용·호송","custody.csv","헤더만/초기상태 없음"
+"passports","여권·임치·반납","passports.csv","헤더만/초기상태 없음"
+"immigration","출입국·사증·체류","immigration.csv","헤더만/초기상태 없음"
+"overseas_groups","재외공민·공관·생활반","overseas_groups.csv","헤더만/초기상태 없음"
+"publications","언론·문화·공표","publications.csv","헤더만/초기상태 없음"
+"heritage","혁명사적 지정·보호","heritage.csv","헤더만/초기상태 없음"
+"elections","선거·후보·명부·결과","elections.csv","헤더만/초기상태 없음"
+"party_documents","당 문건·말씀·과업","party_documents.csv","헤더만/초기상태 없음"
+"projects","분야사업·중점건설","projects.csv","헤더만/초기상태 없음"
+"symbols","상징·기관기·휘장","symbols.csv","헤더만/초기상태 없음"
+"flag_movements","직책기·물품 반출입","flag_movements.csv","헤더만/초기상태 없음"
+"territory_details","4급 등 실제 추가구역","territory_details.csv","헤더만/초기상태 없음"
+"parcels","필지·토지번호","parcels.csv","헤더만/초기상태 없음"
+"buildings","실제 건물·단지","buildings.csv","헤더만/초기상태 없음"
+"rooms","층·방·용도","rooms.csv","헤더만/초기상태 없음"
+"occupancy","점유·사용·출입","occupancy.csv","헤더만/초기상태 없음"
+"adjacency","구역간 인접성","adjacency.csv","헤더만/초기상태 없음"
+"documents","정본·서식·송달·판본","documents.csv","헤더만/초기상태 없음"
+"delegations","실제 권한위임·대결","delegations.csv","헤더만/초기상태 없음"
+"deadlines","기한·예정처리","deadlines.csv","헤더만/초기상태 없음"
+"meetings","회의·출석·표결","meetings.csv","헤더만/초기상태 없음"
+"transactions","대장 일괄변경·복구","transactions.csv","헤더만/초기상태 없음"
+"attendance_events","집회별 출결과 연간 보고기준","attendance_events.csv","헤더만/초기상태 없음"
+"threshold_counters","누적횟수와 이미 생성한 보고사건","threshold_counters.csv","헤더만/초기상태 없음"
+"rank_adjustments","겸직 특별승급·기준직급·환원","rank_adjustments.csv","헤더만/초기상태 없음"
+"permit_conditions","허가별 목적·기간·장소·접촉 조건","permit_conditions.csv","헤더만/초기상태 없음"
+"official_notifications","개별 통지와 상대기관 접수확인","official_notifications.csv","헤더만/초기상태 없음"
+"inventory_movements","실물수량과 보관책임 변동","inventory_movements.csv","헤더만/초기상태 없음"
+"case_number_sequences","공식 재판사건번호 일련순번","case_number_sequences.csv","헤더만/초기상태 없음"
+"case_links","상소·이송·재고·후속사건의 대응","case_links.csv","헤더만/초기상태 없음"
+"recurring_obligations","주·월·년 집회/보고/평가","recurring_obligations.csv","헤더만/초기상태 없음"
+"publication_issues","발행호별 승인·등급·배포","publication_issues.csv","헤더만/초기상태 없음"
+"passport_deposits","여권 임치·일시반환·재임치","passport_deposits.csv","헤더만/초기상태 없음"
+"special_warrants","국가안전사건 특별영장 사후통제","special_warrants.csv","헤더만/초기상태 없음"
+"award_nominations","국가훈장·영예칭호 추천 및 심사기록","award_nominations.csv","헤더만/초기상태 없음"
+"awards","국가훈장등록대장·박탈·취소·재교부","awards.csv","헤더만/초기상태 없음"
+"award_items","훈장실물·증서·분실·반환·제작","award_items.csv","헤더만/초기상태 없음"
+"parliamentary_bills","법률안 발의·위원회심사·본회의가결·관보공포의 독립 상태","parliamentary_bills.csv","헤더만/초기상태 없음"
+"parliamentary_committee_seats","위원회 정원·당추천·선임·잔여임기·겸임제한","parliamentary_committee_seats.csv","헤더만/초기상태 없음"
+"parliamentary_votes","본회의·위원회·상임위 정족수·무기명·동수특칙","parliamentary_votes.csv","헤더만/초기상태 없음"
+"parliamentary_procedural_events","의안 접수·회부·심사·표결·공포 개별절차와 기산/인계","parliamentary_procedural_events.csv","헤더만/초기상태 없음"
+"legal_decisions","조문별 판단·보류효과·변경전후·통지의 증빙","legal_decisions.csv","헤더만/초기상태 없음"
+"military_unit_relationships","예속·배속·군정·작전·정치지휘 관계의 분리","military_unit_relationships.csv","헤더만/초기상태 없음"
+"military_service_events","임용·복무기간·유예·전환·전역·특례 인사이력","military_service_events.csv","헤더만/초기상태 없음"
+"standard_applications","강제/권고 및 법령·계약·인증에 따른 의무전환","standard_applications.csv","헤더만/초기상태 없음"
