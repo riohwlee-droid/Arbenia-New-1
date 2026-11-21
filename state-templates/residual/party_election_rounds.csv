@@ -1,0 +1,1 @@
+round_id,meeting_id,party_body_id,position_id,seats_to_elect,candidate_ids,total_members,present_members,candidate_count,votes_doc,secret_ballot_required,recusal_person_ids,quorum_source_unit,tie_handling_basis,recommending_body_id,recommendation_doc,result_doc,appointment_id,status

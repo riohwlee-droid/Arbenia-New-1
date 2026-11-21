@@ -1,0 +1,95 @@
+logical_register,storage_or_template,mapping_rule,state_status
+agencies,registry/core-institutions.csv;registry/central-departments.csv;registry/party-local-candidates.csv;registry/social-central-units.csv,정적 명시조직/후보와 실제설치결정은 구별; 부/과/계명은 원문고정,빈양식·정적근거 연결; 실제행 없음
+appointments,state-templates/appointments.csv,추천/선출/승인/임명·효력일/겸직/대행을 실제문서와 연결; 승계준비만으로 취임행 생성금지,빈양식·정적근거 연결; 실제행 없음
+approved_phrases,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+approved_publications,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+case_reports,state-templates/reports.csv,요구/제출/수신·기밀범위·보고서 원문·후속시정/직보통보를 별도증빙으로 연결,빈양식·정적근거 연결; 실제행 없음
+court_case_numbers,state-templates/cases.csv;state-templates/case_number_sequences.csv,공식번호는 사건 내부ID와 분리하여 결정/등록문서에 보존; 순번풀은 원문5분류기준을 문서로 연결,빈양식·정적근거 연결; 실제행 없음
+court_case_registers,state-templates/cases.csv;state-templates/case_number_sequences.csv,공식번호는 사건 내부ID와 분리하여 결정/등록문서에 보존; 순번풀은 원문5분류기준을 문서로 연결,빈양식·정적근거 연결; 실제행 없음
+court_number_corrections,state-templates/legal_decisions.csv;state-templates/documents.csv,정정허가·전후번호·통지·관련사건을 문서/판정서에 보존; 원번호삭제금지,빈양식·정적근거 연결; 실제행 없음
+criminal_cases,state-templates/cases.csv,각 권한/절차/인지/증거·현재단계·관계사건과 결과문서로 연결; 국가형사와 당규율은 다른사건,빈양식·정적근거 연결; 실제행 없음
+discipline_cases,state-templates/cases.csv,각 권한/절차/인지/증거·현재단계·관계사건과 결과문서로 연결; 국가형사와 당규율은 다른사건,빈양식·정적근거 연결; 실제행 없음
+education_events,state-templates/schedules.csv;state-templates/attendance_events.csv,교육/학습/암송·필수내용/출석·평가는 별도문서; 행사예정과 실제참여 분리,빈양식·정적근거 연결; 실제행 없음
+facilities,state-templates/buildings.csv;state-templates/rooms.csv;state-templates/occupancy.csv,설계별표/공간등록과 실제점유·가동·공석 분리; 수용수는 재적정수 아님,빈양식·정적근거 연결; 실제행 없음
+facility_access,state-templates/knowledge.csv;state-templates/permit_conditions.csv,실제접근허가·호출/잠금·문서열람과 개인인지 분리; 같은청사로 권한공유하지 않음,빈양식·정적근거 연결; 실제행 없음
+facility_allocations,state-templates/buildings.csv;state-templates/rooms.csv;state-templates/occupancy.csv,설계별표/공간등록과 실제점유·가동·공석 분리; 수용수는 재적정수 아님,빈양식·정적근거 연결; 실제행 없음
+facility_capacities,state-templates/buildings.csv;state-templates/rooms.csv;state-templates/occupancy.csv,설계별표/공간등록과 실제점유·가동·공석 분리; 수용수는 재적정수 아님,빈양식·정적근거 연결; 실제행 없음
+facility_spaces,state-templates/buildings.csv;state-templates/rooms.csv;state-templates/occupancy.csv,설계별표/공간등록과 실제점유·가동·공석 분리; 수용수는 재적정수 아님,빈양식·정적근거 연결; 실제행 없음
+functional_guidance,state-templates/residual/local_functional_guidance.csv,위원장단일집행·중앙기능지도·필수직위협의/동의·긴급직보/상급통보 분리,빈양식·정적근거 연결; 실제행 없음
+hearing_certificate_register,state-templates/residual/hearing_certificates.csv,증명종류·발급/교부·보안제한은 별개필드; 원문기재와 대장기재 구분,빈양식·정적근거 연결; 실제행 없음
+hearing_certificates,state-templates/residual/hearing_certificates.csv,증명종류·발급/교부·보안제한은 별개필드; 원문기재와 대장기재 구분,빈양식·정적근거 연결; 실제행 없음
+hearing_honors,state-templates/residual/hearing_honors.csv,발급문서와 선전선동국 예우판단을 별도문서로 연결,빈양식·정적근거 연결; 실제행 없음
+ideology_teaching_materials,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+leader_related_cases,state-templates/cases.csv,각 권한/절차/인지/증거·현재단계·관계사건과 결과문서로 연결; 국가형사와 당규율은 다른사건,빈양식·정적근거 연결; 실제행 없음
+leadership_succession,state-templates/appointments.csv,추천/선출/승인/임명·효력일/겸직/대행을 실제문서와 연결; 승계준비만으로 취임행 생성금지,빈양식·정적근거 연결; 실제행 없음
+lineage_records,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+local_organization_charts,registry/core-positions.csv;state-templates/documents.csv,법정보직/표준직제/승인정원과 실제임명/공석 구별; 직제표12항목은 문서에 원문대로 기록,빈양식·정적근거 연결; 실제행 없음
+local_personnel_consultations,state-templates/residual/local_functional_guidance.csv,위원장단일집행·중앙기능지도·필수직위협의/동의·긴급직보/상급통보 분리,빈양식·정적근거 연결; 실제행 없음
+local_sector_reports,state-templates/reports.csv,요구/제출/수신·기밀범위·보고서 원문·후속시정/직보통보를 별도증빙으로 연결,빈양식·정적근거 연결; 실제행 없음
+map_sources,implementation/semantic/atomic/RESIDUAL-NONARTICLE-PARAGRAPHS-20261121.csv;state-templates/adjacency.csv,직접접경·방면·연결·불확실서술을 구별하여 원문근거 보존; 미확정지도는 상태에 확정복사금지,빈양식·정적근거 연결; 실제행 없음
+nonmember_hearing_reports,state-templates/residual/hearing_reports.csv,신분/겸임/직접청취·경유전달·원기록상충/부속보완 구분,빈양식·정적근거 연결; 실제행 없음
+norm_revision_requests,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+office_flag_assets,state-templates/symbols.csv,법정형식/대상자와 실제개체·제작·보관·상태를 구별,빈양식·정적근거 연결; 실제행 없음
+office_flag_display,state-templates/flag_movements.csv,반출/게양/하강/반입·소지사유·이동조건/교통예외를 문서와 사건시각으로 연결,빈양식·정적근거 연결; 실제행 없음
+office_flag_entitlements,state-templates/appointments.csv;state-templates/residual/office_flag_layouts.csv,실제직책/회기/기관/대리허용문서에 따라 사용가능 여부판정,빈양식·정적근거 연결; 실제행 없음
+office_flag_inspections,state-templates/legal_decisions.csv;state-templates/documents.csv,검사·승인·시정의 실제권한/증빙/전후상태를 문서화; 법정기한과 담당자지정기한 구분,빈양식·정적근거 연결; 실제행 없음
+office_flag_layout,state-templates/residual/office_flag_layouts.csv,현재재직/사용제한·겸직선택·참석자관점·한배치군·협의·설치회수 구분,빈양식·정적근거 연결; 실제행 없음
+office_flag_movements,state-templates/flag_movements.csv,반출/게양/하강/반입·소지사유·이동조건/교통예외를 문서와 사건시각으로 연결,빈양식·정적근거 연결; 실제행 없음
+organizational_standards,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+organizational_units,registry/core-institutions.csv;registry/central-departments.csv;registry/party-local-candidates.csv;registry/social-central-units.csv,정적 명시조직/후보와 실제설치결정은 구별; 부/과/계명은 원문고정,빈양식·정적근거 연결; 실제행 없음
+party_admission,state-templates/memberships.csv,가입신청/심사/후보당원/정식전환·복수기층소속 유효기간 분리,빈양식·정적근거 연결; 실제행 없음
+party_appointments,state-templates/appointments.csv,추천/선출/승인/임명·효력일/겸직/대행을 실제문서와 연결; 승계준비만으로 취임행 생성금지,빈양식·정적근거 연결; 실제행 없음
+party_asset_transfers,state-templates/assets.csv;state-templates/inventory_movements.csv,실제인수인계·자산/재고·근거/수량단위·보안접근 회수를 기록; 요청만으로 이동처리금지,빈양식·정적근거 연결; 실제행 없음
+party_assets,state-templates/assets.csv;state-templates/inventory_movements.csv,실제인수인계·자산/재고·근거/수량단위·보안접근 회수를 기록; 요청만으로 이동처리금지,빈양식·정적근거 연결; 실제행 없음
+party_badges,state-templates/symbols.csv,법정형식/대상자와 실제개체·제작·보관·상태를 구별,빈양식·정적근거 연결; 실제행 없음
+party_cell_applications,state-templates/cases.csv,각 권한/절차/인지/증거·현재단계·관계사건과 결과문서로 연결; 국가형사와 당규율은 다른사건,빈양식·정적근거 연결; 실제행 없음
+party_cells,registry/core-institutions.csv;registry/central-departments.csv;registry/party-local-candidates.csv;registry/social-central-units.csv,정적 명시조직/후보와 실제설치결정은 구별; 부/과/계명은 원문고정,빈양식·정적근거 연결; 실제행 없음
+party_documents,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+party_duties,state-templates/plans.csv;state-templates/recurring_obligations.csv,원문과 실제결정이 정한 과업/주관/각기관책임/주기/기한/결과를 기록; 협의나 보고와 집행완료 분리,빈양식·정적근거 연결; 실제행 없음
+party_duty_assignments,state-templates/plans.csv;state-templates/recurring_obligations.csv,원문과 실제결정이 정한 과업/주관/각기관책임/주기/기한/결과를 기록; 협의나 보고와 집행완료 분리,빈양식·정적근거 연결; 실제행 없음
+party_implementation_plans,state-templates/plans.csv;state-templates/recurring_obligations.csv,원문과 실제결정이 정한 과업/주관/각기관책임/주기/기한/결과를 기록; 협의나 보고와 집행완료 분리,빈양식·정적근거 연결; 실제행 없음
+party_meetings,state-templates/meetings.csv,실제재적/출석/안건/표결/회피/회의록을 입력; 당직선출 세부는 residual/party_election_rounds.csv에 연결,빈양식·정적근거 연결; 실제행 없음
+party_memberships,state-templates/memberships.csv,가입신청/심사/후보당원/정식전환·복수기층소속 유효기간 분리,빈양식·정적근거 연결; 실제행 없음
+party_personnel_reviews,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+party_positions,registry/core-positions.csv;state-templates/documents.csv,법정보직/표준직제/승인정원과 실제임명/공석 구별; 직제표12항목은 문서에 원문대로 기록,빈양식·정적근거 연결; 실제행 없음
+party_program_tasks,state-templates/plans.csv;state-templates/recurring_obligations.csv,원문과 실제결정이 정한 과업/주관/각기관책임/주기/기한/결과를 기록; 협의나 보고와 집행완료 분리,빈양식·정적근거 연결; 실제행 없음
+party_reports,state-templates/reports.csv,요구/제출/수신·기밀범위·보고서 원문·후속시정/직보통보를 별도증빙으로 연결,빈양식·정적근거 연결; 실제행 없음
+party_units,registry/core-institutions.csv;registry/central-departments.csv;registry/party-local-candidates.csv;registry/social-central-units.csv,정적 명시조직/후보와 실제설치결정은 구별; 부/과/계명은 원문고정,빈양식·정적근거 연결; 실제행 없음
+positions,registry/core-positions.csv;state-templates/documents.csv,법정보직/표준직제/승인정원과 실제임명/공석 구별; 직제표12항목은 문서에 원문대로 기록,빈양식·정적근거 연결; 실제행 없음
+publication_reviews,state-templates/legal_decisions.csv;state-templates/documents.csv,검사·승인·시정의 실제권한/증빙/전후상태를 문서화; 법정기한과 담당자지정기한 구분,빈양식·정적근거 연결; 실제행 없음
+sector_cases,state-templates/cases.csv,각 권한/절차/인지/증거·현재단계·관계사건과 결과문서로 연결; 국가형사와 당규율은 다른사건,빈양식·정적근거 연결; 실제행 없음
+sector_documents,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+sector_inspections,state-templates/legal_decisions.csv;state-templates/documents.csv,검사·승인·시정의 실제권한/증빙/전후상태를 문서화; 법정기한과 담당자지정기한 구분,빈양식·정적근거 연결; 실제행 없음
+sector_reports,state-templates/reports.csv,요구/제출/수신·기밀범위·보고서 원문·후속시정/직보통보를 별도증빙으로 연결,빈양식·정적근거 연결; 실제행 없음
+sector_resources,state-templates/assets.csv;state-templates/inventory_movements.csv,실제인수인계·자산/재고·근거/수량단위·보안접근 회수를 기록; 요청만으로 이동처리금지,빈양식·정적근거 연결; 실제행 없음
+social_attendance,state-templates/attendance_events.csv;state-templates/threshold_counters.csv,일시·4이상6미만 시간·출석/지각/결석·동일연도누계·고발인계 분리,빈양식·정적근거 연결; 실제행 없음
+social_elections,state-templates/elections.csv,조직별 선거사건/후보/선출결정은 문서로 연결; 위원/집행위원 자격은 해당규범 확인,빈양식·정적근거 연결; 실제행 없음
+social_finance,state-templates/accounts.csv;state-templates/budgets.csv,회비/보조/기부/수익/합법재원 구분·승인/집행/정산·조직규약 회계기준 연결,빈양식·정적근거 연결; 실제행 없음
+social_meetings,state-templates/meetings.csv,실제재적/출석/안건/표결/회피/회의록을 입력; 당직선출 세부는 residual/party_election_rounds.csv에 연결,빈양식·정적근거 연결; 실제행 없음
+social_memberships,state-templates/memberships.csv,가입신청/심사/후보당원/정식전환·복수기층소속 유효기간 분리,빈양식·정적근거 연결; 실제행 없음
+social_reports,state-templates/reports.csv,요구/제출/수신·기밀범위·보고서 원문·후속시정/직보통보를 별도증빙으로 연결,빈양식·정적근거 연결; 실제행 없음
+social_units,registry/core-institutions.csv;registry/central-departments.csv;registry/party-local-candidates.csv;registry/social-central-units.csv,정적 명시조직/후보와 실제설치결정은 구별; 부/과/계명은 원문고정,빈양식·정적근거 연결; 실제행 없음
+special_duty_assignments,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+special_duty_candidates,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+special_duty_personnel,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+special_duty_security,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+special_duty_selection,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+special_duty_training,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+special_duty_transition,state-templates/residual/special_duty.csv,후보/정밀심사/최종승인/등록효력·교육예외·배치/근무/종료/사후관리 분리; 근거문서별 접근통제,빈양식·정적근거 연결; 실제행 없음
+speech_events,state-templates/residual/speech_records.csv,배제시 내용문서/불명확부분/녹음/서면화 원문을 보존하지 않음; 허용된 신원·시공간·배제지시존재 사실만 기록,빈양식·정적근거 연결; 실제행 없음
+speech_exclusions,state-templates/residual/speech_records.csv,배제시 내용문서/불명확부분/녹음/서면화 원문을 보존하지 않음; 허용된 신원·시공간·배제지시존재 사실만 기록,빈양식·정적근거 연결; 실제행 없음
+speech_record_supplements,state-templates/residual/hearing_reports.csv,신분/겸임/직접청취·경유전달·원기록상충/부속보완 구분,빈양식·정적근거 연결; 실제행 없음
+speech_records,state-templates/residual/speech_records.csv,배제시 내용문서/불명확부분/녹음/서면화 원문을 보존하지 않음; 허용된 신원·시공간·배제지시존재 사실만 기록,빈양식·정적근거 연결; 실제행 없음
+speech_reports,state-templates/reports.csv,요구/제출/수신·기밀범위·보고서 원문·후속시정/직보통보를 별도증빙으로 연결,빈양식·정적근거 연결; 실제행 없음
+speech_symbols,state-templates/residual/speech_symbols.csv,현장/관련·상시활동장소 예외·임시표상교체·승인문구·원출처 구분,빈양식·정적근거 연결; 실제행 없음
+speech_tasks,state-templates/plans.csv;state-templates/recurring_obligations.csv,원문과 실제결정이 정한 과업/주관/각기관책임/주기/기한/결과를 기록; 협의나 보고와 집행완료 분리,빈양식·정적근거 연결; 실제행 없음
+symbol_approvals,state-templates/documents.csv;state-templates/party_documents.csv,정본/승인/심사/정비안/교육자료·공개/배포/접근을 문서유형별 분리하고 원문근거/사건ID로 인계,빈양식·정적근거 연결; 실제행 없음
+symbol_assets,state-templates/symbols.csv,법정형식/대상자와 실제개체·제작·보관·상태를 구별,빈양식·정적근거 연결; 실제행 없음
+territories,registry/territories.csv;implementation/semantic/atomic/RESIDUAL-TERRITORY-MAPPINGS-20261121.csv,기존고유ID·정본명칭·부모관계 재사용; 별칭을 새구역으로 등록금지,빈양식·정적근거 연결; 실제행 없음
+territory_adjacency_evidence,implementation/semantic/atomic/RESIDUAL-NONARTICLE-PARAGRAPHS-20261121.csv;state-templates/adjacency.csv,직접접경·방면·연결·불확실서술을 구별하여 원문근거 보존; 미확정지도는 상태에 확정복사금지,빈양식·정적근거 연결; 실제행 없음
+territory_aliases,registry/territories.csv;implementation/semantic/atomic/RESIDUAL-TERRITORY-MAPPINGS-20261121.csv,기존고유ID·정본명칭·부모관계 재사용; 별칭을 새구역으로 등록금지,빈양식·정적근거 연결; 실제행 없음
+territory_boundaries,state-templates/territory_details.csv;state-templates/legal_decisions.csv,작성안/승인/코드등록·변경전후판본 별도; 실제좌표미입력은 미정,빈양식·정적근거 연결; 실제행 없음
+territory_changes,state-templates/territory_details.csv;state-templates/legal_decisions.csv,작성안/승인/코드등록·변경전후판본 별도; 실제좌표미입력은 미정,빈양식·정적근거 연결; 실제행 없음
+territory_descriptions,implementation/semantic/atomic/RESIDUAL-NONARTICLE-PARAGRAPHS-20261121.csv;state-templates/adjacency.csv,직접접경·방면·연결·불확실서술을 구별하여 원문근거 보존; 미확정지도는 상태에 확정복사금지,빈양식·정적근거 연결; 실제행 없음
+territory_directions,implementation/semantic/atomic/RESIDUAL-NONARTICLE-PARAGRAPHS-20261121.csv;state-templates/adjacency.csv,직접접경·방면·연결·불확실서술을 구별하여 원문근거 보존; 미확정지도는 상태에 확정복사금지,빈양식·정적근거 연결; 실제행 없음
+territory_statistics,implementation/semantic/atomic/RESIDUAL-AREA-FACTS-20261121.csv;state-templates/standard_applications.csv,면적/비율분모·근사인구·기준일/정밀도를 보존; 지역인구추계 금지,빈양식·정적근거 연결; 실제행 없음
