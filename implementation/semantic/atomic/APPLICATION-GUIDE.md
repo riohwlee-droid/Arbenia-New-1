@@ -154,3 +154,8 @@
 군 관계는 `military_units.upper_unit_id` 하나로 예속·배속·작전/정치지휘를 모두 표현하지 않고 `military_unit_relationships.csv`에 관계종류·근거·유효기간별로 연결한다. 군인 복무·전환·전역과 정비기한은 `military_service_events` 및 `deadlines`에서 기산사건을 분리한다. 표준은 `standard_applications`에 실제 적용대상·강제/권고·의무전환 근거문서를 기록한다.
 
 SEM-113~118과 종전 SEM-039/040/042 등에 의존하는 효과만 확인대기로 둔다. 요청·보고·추천·초안·접수·기관간협의가 최종승인이나 실제이행을 뜻하지 않는다. [54건 기대판정](REMAINING-TEST-VECTORS-20261120.csv)과 [6건 문서상추적](REMAINING-MANUAL-TRACES-20261120.md)은 실제 국가 운영검증을 대체하지 않는다.
+
+
+## 2026-11-21 쟁점119개와 후속 쟁점 적용
+
+[119개 정리](../issues/README.md)와 [사건 적용법](../issues/APPLYING-ISSUES.md)을 함께 조회한다. 해당 원문 U가 [정리원장](../issues/REGISTER.csv) 또는 [보충표](../issues/SUPPLEMENT.csv)에 있으면 현재 적용 기준·남은 확인·영향 효과를 사건판정에 연결한다. 새 구현문서라는 이유로 법령의 후법·공식해석으로 취급하지 않는다. 미확정 효과에 의존하는 판단만 확인대기로 남기며, 미확인을 법정 불허·위법·무효로 단정하지 않는다. 독립된 접수·완결 의무·기한은 각 근거대로 유지한다.
