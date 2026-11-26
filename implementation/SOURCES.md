@@ -1,3 +1,5 @@
+> **현행 판정 필수:** 2026-11-26 이후 개정된 단위의 종전 파생 규칙은 자동 적용하지 않는다. [현행 적용 게이트](https://github.com/riohwlee-droid/Arbenia-New-1/blob/main/implementation/revision-20261126/SYNC-GATE.md)와 현행 적용대장부터 조회한다.
+
 > **2026-11-26 첨부 개정 기준.** [최신 원문과 조문 대응](../implementation/revision-20261126/README.md) · [적용 기준](../implementation/revision-20261126/APPLICATION.md). 아래 해시와 추출본은 종전 판본의 기록이다.
 
 # 출처와 버전 고정
