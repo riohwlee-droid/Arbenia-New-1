@@ -7,6 +7,7 @@
 
 ## 무엇이 현재 존재하는가
 - **행정구역 정본**: `../registry/territories.csv` (1급 13, 2급 94, 3급 590). 이 구역에만 `T-` ID를 사용한다. 4급의 실명·경계는 **미정**.
+- **지도상 접경**: [현재 접경 대장](ADJACENCY.csv). 전국 1급 및 수도 내부의 확인 가능한 공유 경계선을 조회한다.
 - **기관과 지역**: `../registry/local-institutions.csv`, `judicial-courts.csv`, `judicial-territorial-jurisdiction.csv`를 참조한다. 법원의 **설치 지역(seat)** 과 **재판관할**을 혼동하지 않는다.
 - **확정 청사 6개**: `../registry/facilities.csv` (정본). 이 문서에는 법정 명칭·상위 위치·공동사용 관계만 있다.
 - **실내 공간**: [3개 핵심 청사의 층별 법정 공간](BUILDINGS-AND-FLOORS.md). 물리적 실과 현행 조직은 다를 수 있다.

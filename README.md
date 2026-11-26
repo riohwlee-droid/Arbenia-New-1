@@ -1,4 +1,4 @@
-> **현행 판정 필수:** 2026-11-26 이후 개정된 단위의 종전 파생 규칙은 자동 적용하지 않는다. [현행 적용 게이트](https://github.com/riohwlee-droid/Arbenia-New-1/blob/main/implementation/revision-20261126/SYNC-GATE.md)와 현행 적용대장부터 조회한다.
+> **개정 조문으로 사건을 판정할 때** [현행 적용 순서](implementation/revision-20261126/SYNC-GATE.md)와 [항·호별 연결](implementation/revision-20261126/CURRENT-CLAUSES.csv)을 먼저 조회한다.
 
 > **2026-11-26 첨부 개정 기준.** [최신 원문과 조문 대응](implementation/revision-20261126/README.md) · [적용 기준](implementation/revision-20261126/APPLICATION.md). 아래 날짜별 집계·원문연결은 해당 차수의 기록이다.
 

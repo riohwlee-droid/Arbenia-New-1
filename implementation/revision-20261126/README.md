@@ -1,6 +1,6 @@
 # 2026-11-26 첨부 개정본
 
-[현재 쟁점 대장](../semantic/issues/README.md) · [적용 기준](APPLICATION.md) · [원문 단위 변경표](SOURCE-UNIT-CHANGES.csv) · [독립 법령 이동표](MOVED-UNITS.csv) · [지도 판독](MAP-REFERENCE.md)
+[국가 운영 데이터 반영](SYSTEM-SYNC.md) · [현재 쟁점 대장](../semantic/issues/README.md) · [적용 기준](APPLICATION.md) · [원문 단위 변경표](SOURCE-UNIT-CHANGES.csv) · [독립 법령 이동표](MOVED-UNITS.csv) · [지도 판독](MAP-REFERENCE.md)
 
 첨부 PDF 8개를 기준으로 법령에 반영할 본문과 원문 단위의 현재 위치를 정리했다. 원문 단위 ID는 같은 조문에서 유지했다. 없어졌거나 새 부칙으로 바뀐 조문은 변경표에 기록했다.
 

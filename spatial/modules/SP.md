@@ -8,7 +8,7 @@
 
 원문: [S01-N018](../../implementation/norms/S01-N018.md) · [S01-N067](../../implementation/norms/S01-N067.md) · [S01-N068](../../implementation/norms/S01-N068.md) · [S01-N070](../../implementation/norms/S01-N070.md) · [S01-N090](../../implementation/norms/S01-N090.md) · [S01-N091](../../implementation/norms/S01-N091.md) · [S04-N001](../../implementation/norms/S04-N001.md) · [S04-N002](../../implementation/norms/S04-N002.md) · [S04-N003](../../implementation/norms/S04-N003.md) · [S04-N004](../../implementation/norms/S04-N004.md) · [S04-N013](../../implementation/norms/S04-N013.md)
 
-대장: [territory_details](../../state-templates/territory_details.csv) · [parcels](../../state-templates/parcels.csv) · [buildings](../../state-templates/buildings.csv) · [rooms](../../state-templates/rooms.csv) · [occupancy](../../state-templates/occupancy.csv) · [adjacency](../../state-templates/adjacency.csv)
+대장: [territory_details](../../state-templates/territory_details.csv) · [parcels](../../state-templates/parcels.csv) · [buildings](../../state-templates/buildings.csv) · [rooms](../../state-templates/rooms.csv) · [occupancy](../../state-templates/occupancy.csv) · [지도상 인접 대장](../ADJACENCY.csv) · [실제 상태 인접 기록 양식](../../state-templates/adjacency.csv)
 
 ## 처리 경로
 

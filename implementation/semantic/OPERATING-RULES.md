@@ -1,3 +1,5 @@
+> **개정 조문으로 사건을 판정할 때** [현행 적용 순서](../revision-20261126/SYNC-GATE.md)와 [항·호별 연결](../revision-20261126/CURRENT-CLAUSES.csv)을 먼저 조회한다.
+
 > **2026-11-26 첨부 개정 기준.** [최신 원문과 조문 대응](../../implementation/revision-20261126/README.md) · [적용 기준](../../implementation/revision-20261126/APPLICATION.md). 아래 날짜별 집계·원문연결은 해당 차수의 기록이다.
 
 # 조문별 처리규칙의 적용

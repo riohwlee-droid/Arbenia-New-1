@@ -7,12 +7,12 @@
 1. 법령 근거: [1단계 법령 원문 목록](../implementation/INDEX.md) 및 [원문 분할 정정](../implementation/ERRATA.md) → 관련 법령을 확인한다.
 2. 기관·부서: `core-institutions.csv`, `central-agencies.csv`, `central-departments.csv`, `other-national-institutions.csv` → 기관 고유 ID 및 설치 근거 확인.
 3. 영토: `territories.csv` → 상하구역, `local-institutions.csv` → 지방 인민회의·인민위원회와 법원·관할.
-4. 지방 부서·직책: `local-department-templates.csv`, `local-departments-grade1.csv`~`grade3.csv`, `local-secretariats.csv`, `local-leadership-positions.csv`.
+4. 지방 부서·직책: `local-department-templates.csv`, `local-departments-grade1.csv`~`grade3.csv` 및 [오르에스칼 2급 대응 기본편제](local-departments-oreskal.csv), `local-secretariats.csv`, `local-leadership-positions.csv`.
 5. 국가 권력: `core-relations.csv`, `core-positions.csv`, `institution-aliases.csv` → 지도·협의·겸임·기관 동체를 판별한다.
 6. 법원: `judicial-courts.csv`, `judicial-territorial-jurisdiction.csv`. **행정상 상급과 사법상 관할은 구별**한다.
 7. 당: `party-local-candidates.csv`의 설치가능 후보는 실제 설치완료가 **아니다**.
-8. 군종별 부대유형: `military-echelon-types.csv`는 실제 군부대 명부가 아닌 법정 편제 **유형**이다. 명칭 불일치는 `MILITARY-STRUCTURE-AUDIT.md`에서 보존한다.
-9. 기타: `local-election-commissions.csv`·`oreskal-election-review.csv`, `social-organizations.csv`·`social-central-units.csv`·`social-local-offices.csv`, `universities.csv`, `facilities.csv`.
+8. 군종별 부대유형: `military-echelon-types.csv`는 실제 군부대 명부가 아닌 법정 편제 **유형**이다. 현행과 종전 편제의 근거는 [군 편제 대조](MILITARY-STRUCTURE-AUDIT.md)에서 확인한다.
+9. 기타: `local-election-commissions.csv`, `social-organizations.csv`·`social-central-units.csv`·`social-local-offices.csv`, `universities.csv`, `facilities.csv`.
 10. 제한·미정 사항: `PHASE2-VALIDATION.md`, `OPEN-ITEMS.md`, 각 `*-AUDIT.md` 문서.
 
 ## 법령의 사실·템플릿·실제 상태의 구분
@@ -35,16 +35,16 @@
 | 지방 인민회의·인민위원회 | 1,394 법정 기본 기관 |
 | 중앙 집행 직제 규정과 조직단위 | 26 규정 / 실·국 등 4,487 계층 단위 |
 | 중앙 최고권력·당·군 기본조직 | 72개 조직 레코드와 27개 직위 유형 |
-| 지방 인민위원회 분야별 표준부서 | 35종의 표준직제 / 5,962건의 **기본편제 투영** |
+| 지방 인민위원회 분야별 표준부서 | 35종의 표준직제 / 6,031건의 **기본편제 투영** |
 | 지방 사무국·사무과 | 1,394 |
 | 지방 의장단·위원장단 | 2,788 직위유형 |
 | 각급 인민법원 | 263개 / 3급 전 지역 590곳에 고유 사법관할 연결 |
-| 지방선거위원회 | 674개 명시 설치, 직속 오르에스칼 23곳은 해석보류 |
+| 지방선거위원회 | 697개 법정 설치(오르에스칼 23개 포함) |
 | 사회조직 | 7개 기본조직, 35개 중앙 구성기관, 4,879개 지방 편제 |
 | 당 지방위원회 | 697개 **설치 후보만 등록** |
 | 국립종합대학 | 13개 설치 원칙, 비수도 12곳의 공식 교명 확인대기 |
 | 주요 청사 | 6곳의 명칭과 확인된 위치·규모 |
-| 인민군 법정 편제유형 | 20개 유형 레코드 (공군 명칭 충돌 별도 표시) |
+| 인민군 법정 편제유형 | 20개 유형 레코드 (공군여단 명칭 반영) |
 
 위 합계를 **모두 독립된 실존 기관 수**로 더해서는 안 된다. 부서·별칭·유형·후보·표준편제가 혼재하며, 중복기관을 별도 통제한다.
 
