@@ -73,7 +73,7 @@ S03-N004-U006,제5조(대의원 정수와 배정 원칙),S03 PDF 8–8쪽; 본�
 S03-N004-U007,제6조(대의원 자격),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N004-U008,제7조(대의원 선출의 기본방식),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N004-U009,제8조(보궐 및 교체),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N004-U010,제9조(대의원자격심사위원회),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
+"S03-N004-U010","제9조(대의원자격심사위원회)","S03 PDF 9–9쪽; 본문","EX12","implementation/norms/S03-N004.md#s03-n004-u010;implementation/semantic/rules/S03-N004.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
 S03-N004-U011,제10조(정기 당대회),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N004-U012,제11조(임시 당대회),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
 S03-N004-U013,제12조(소집권자와 공고),S03 PDF 9–9쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,7
@@ -92,7 +92,7 @@ S03-N004-U025,제24조(삭제) <삭제>,S03 PDF 10–10쪽; 본문,EX12,speciali
 S03-N004-U026,제25조(결의의 형식),S03 PDF 10–10쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N004-U027,제26조(결의의 효력과 집행),S03 PDF 10–10쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N004-U028,제27조(회의록과 기록관리),S03 PDF 11–11쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N004-U029,제28조(해석과 보충),S03 PDF 11–11쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
+"S03-N004-U029","제28조(해석과 보충)","S03 PDF 11–11쪽; 본문","EX12","implementation/norms/S03-N004.md#s03-n004-u029;implementation/semantic/rules/S03-N004.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
 S03-N004-U030,제1조(시행),S03 PDF 11–11쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N005-U001,표제·전문·발령정보,S03 PDF 11–11쪽; 머리말,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N005-U002,제1조(목적),S03 PDF 11–11쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
@@ -108,10 +108,10 @@ S03-N005-U011,제10조(전원회의의 종류),S03 PDF 12–12쪽; 본문,EX12,s
 S03-N005-U012,제11조(소집권자),S03 PDF 12–12쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
 S03-N005-U013,제12조(임시 전원회의의 소집사유),S03 PDF 12–12쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N005-U014,제13조(소집통지 및 안건통지),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N005-U015,제14조(정족수),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
+"S03-N005-U015","제14조(정족수)","S03 PDF 13–13쪽; 본문","EX12","implementation/norms/S03-N005.md#s03-n005-u015;implementation/semantic/rules/S03-N005.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
 S03-N005-U016,제15조(의장),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N005-U017,제16조(회의질서 및 토론),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N005-U018,제17조(의결정족수),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
+"S03-N005-U018","제17조(의결정족수)","S03 PDF 13–13쪽; 본문","EX12","implementation/norms/S03-N005.md#s03-n005-u018;implementation/semantic/rules/S03-N005.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
 S03-N005-U019,제18조(표결방식),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,7
 S03-N005-U020,제19조(회의록),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,7
 S03-N005-U021,제20조(결정문 형식),S03 PDF 13–13쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
@@ -174,7 +174,7 @@ S03-N006-U029,제28조(기록관리),S03 PDF 20–20쪽; 본문,EX12,specialist/
 S03-N006-U030,제29조(이해충돌의 회피),S03 PDF 20–20쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N006-U031,제30조(다른 규율과의 관계),S03 PDF 20–20쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N006-U032,제31조(해석),S03 PDF 20–20쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
-S03-N006-U033,제1조(시행일),S03 PDF 20–20쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
+"S03-N006-U033","제1조(시행일)","S03 PDF 20–21쪽; 부칙1","EX12","implementation/norms/S03-N006.md#s03-n006-u033;implementation/semantic/rules/S03-N006.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
 S03-N006-U034,제2조(경과조치),S03 PDF 20–21쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N006-U035,제3조(연동정비),S03 PDF 21–21쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N007-U001,표제·전문·발령정보,S03 PDF 21–21쪽; 머리말,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
@@ -211,10 +211,10 @@ S03-N007-U031,제25조(선출 및 임기),S03 PDF 24–24쪽; 본문,EX12,specia
 S03-N007-U032,제26조(독립성과 회피),S03 PDF 24–24쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N007-U033,제27조(조사·심사 사항),S03 PDF 24–24쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,4
 S03-N007-U034,제28조(자료제출 요구 및 점검),S03 PDF 24–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
-S03-N007-U035,제29조(잠정조치 건의),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
+"S03-N007-U035","제29조(잠정조치 건의)","S03 PDF 25–25쪽; 본문","EX12","implementation/norms/S03-N007.md#s03-n007-u035;implementation/semantic/rules/S03-N007.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
 S03-N007-U036,제30조(절차의 기본),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N007-U037,제31조(통지 및 소명권),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
-S03-N007-U038,제32조(의결),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
+"S03-N007-U038","제32조(의결)","S03 PDF 25–25쪽; 본문","EX12","implementation/norms/S03-N007.md#s03-n007-u038;implementation/semantic/rules/S03-N007.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
 S03-N007-U039,제33조(결과통보 및 건의),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N007-U040,제34조(불복 및 재심사 요청),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N007-U041,제35조(정기감찰),S03 PDF 25–25쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
@@ -236,8 +236,8 @@ S03-N008-U010,제7조(명칭),S03 PDF 27–27쪽; 본문,EX12,specialist/modules
 S03-N008-U011,제8조(구성),S03 PDF 27–27쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,8
 S03-N008-U012,제8조의2(당 조직 및 당원의 소속),S03 PDF 27–27쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N008-U013,제9조(지방당대회),S03 PDF 27–27쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N008-U014,제10조(지방당대회 대의원의 구성),S03 PDF 27–27쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
-S03-N008-U015,제11조(지방당대회의 회의),S03 PDF 27–28쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,14
+"S03-N008-U014","제10조(지방당대회 대의원의 구성)","S03 PDF 27–27쪽; 본문","EX12","implementation/norms/S03-N008.md#s03-n008-u014;implementation/semantic/rules/S03-N008.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","5"
+"S03-N008-U015","제11조(지방당대회의 회의)","S03 PDF 27–28쪽; 본문","EX12","implementation/norms/S03-N008.md#s03-n008-u015;implementation/semantic/rules/S03-N008.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","14"
 S03-N008-U016,제12조(전원회의의 성격과 인원),S03 PDF 28–28쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
 S03-N008-U017,제13조(위원의 구성),S03 PDF 28–28쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
 S03-N008-U018,제14조(전원회의 위원의 임면 및 임기),S03 PDF 28–28쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
@@ -307,14 +307,14 @@ S03-N009-U029,제26조(규율위반 및 조치),S03 PDF 36–36쪽; 본문,LI07,
 S03-N009-U030,제27조(해석),S03 PDF 36–36쪽; 본문,LI07,life/modules/LI07.md,,원문경로연결/개별판정은 사건별,0
 S03-N009-U031,제1조(시행),S03 PDF 36–36쪽; 부칙1,LI07,life/modules/LI07.md,,원문경로연결/개별판정은 사건별,0
 S03-N010-U001,표제·전문·발령정보,S03 PDF 36–36쪽; 머리말,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
-S03-N010-U002,제1조(목적),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
-S03-N010-U003,제2조(기본원칙),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,4
-S03-N010-U004,제3조(정의),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,7
+"S03-N010-U002","제1조(목적)","S03 PDF 37–37쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u002;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S03-N010-U003","제2조(기본원칙)","S03 PDF 37–37쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u003;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
+"S03-N010-U004","제3조(정의)","S03 PDF 37–37쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u004;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","6"
 S03-N010-U005,제4조(적용범위),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N010-U006,제5조(당 규율 위계),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
 S03-N010-U007,제6조(당 행정지침),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,8
-S03-N010-U008,제7조(상위규율 우선 및 무효),S03 PDF 37–37쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
-S03-N010-U009,제8조(시간적 효력과 경과규정),S03 PDF 37–38쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
+"S03-N010-U008","제7조(상위규율 우선 및 무효)","S03 PDF 38–38쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u008;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
+"S03-N010-U009","제8조(시간적 효력과 경과규정)","S03 PDF 38–38쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u009;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
 S03-N010-U010,제9조(대상적 효력),S03 PDF 38–38쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N010-U011,제10조(당 규약),S03 PDF 38–38쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N010-U012,제11조(당 강령),S03 PDF 38–38쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
@@ -330,7 +330,7 @@ S03-N010-U021,제20조(중앙군사위원회 규정 및 지침),S03 PDF 39–39�
 S03-N010-U022,제21조(중앙검열·감찰위원회 규정 및 지침),S03 PDF 39–39쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N010-U023,제22조(당 중앙 실무부서 규정 및 지침),S03 PDF 39–39쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N010-U024,제23조(지방당위원회 규정 및 지침),S03 PDF 39–39쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,8
-S03-N010-U025,제24조(문서명·형식의 통일),S03 PDF 39–39쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
+"S03-N010-U025","제24조(문서명·형식의 통일)","S03 PDF 39–39쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u025;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
 S03-N010-U026,제25조(제정권자),S03 PDF 39–39쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
 S03-N010-U027,제26조(위임 및 한계),S03 PDF 39–39쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N010-U028,제27조(규범제정 계획),S03 PDF 39–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
@@ -338,10 +338,10 @@ S03-N010-U029,제28조(입안 주체),S03 PDF 40–40쪽; 본문,EX12,specialist
 S03-N010-U030,제29조(사전검토 및 법규합치 심사),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N010-U031,제30조(협의 및 의견수렴),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N010-U032,제31조(심의 및 의결),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,4
-S03-N010-U033,제32조(문서번호 및 정본 확정),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N010-U034,제33조(공포의 원칙),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
+"S03-N010-U033","제32조(문서번호 및 정본 확정)","S03 PDF 40–40쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u033;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
+"S03-N010-U034","제33조(효력발생 및 공고)","S03 PDF 40–40쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u034;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
 S03-N010-U035,제34조(게재 및 공지),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
-S03-N010-U036,제35조(시행일 및 공포일의 표시),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
+"S03-N010-U036","제35조(시행일의 표시)","S03 PDF 41–41쪽; 본문","EX12","implementation/norms/S03-N010.md#s03-n010-u036;implementation/semantic/rules/S03-N010.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
 S03-N010-U037,제36조(배포와 열람),S03 PDF 40–40쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,2
 S03-N010-U038,제37조(당 규범집),S03 PDF 41–41쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N010-U039,제38조(해석의 권한),S03 PDF 41–41쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
@@ -535,7 +535,7 @@ S03-N018-U005,제4조(적용대상),S03 PDF 67–67쪽; 본문,LI07;EX12,life/mo
 S03-N018-U006,제5조(말씀의 범위),S03 PDF 67–67쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,4
 S03-N018-U007,제6조(기록의무),S03 PDF 67–68쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,12
 S03-N018-U008,제7조(공보비서의 기록),S03 PDF 68–68쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,4
-S03-N018-U009,제8조(공보비서 부재 시 기록),S03 PDF 68–68쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,5
+"S03-N018-U009","제8조(공보비서 부재 시 기록)","S03 PDF 68–68쪽; 본문","LI07;EX12","implementation/norms/S03-N018.md#s03-n018-u009;implementation/semantic/rules/S03-N018.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
 S03-N018-U010,제9조(직접 수명자의 기록),S03 PDF 68–68쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N018-U011,제10조(직무상 동석자의 기록),S03 PDF 68–68쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N018-U012,제11조(전달명령의 기록),S03 PDF 68–68쪽; 본문,LI07;EX12,life/modules/LI07.md;specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,8
@@ -664,7 +664,7 @@ S03-N024-U007,제6조(보고 및 통보),S03 PDF 96–96쪽; 본문,EX12,special
 S03-N024-U008,제7조(책임자의 연대책임),S03 PDF 96–96쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N024-U009,제8조(법령 및 규율 정비),S03 PDF 96–96쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,3
 S03-N024-U010,제9조(해석),S03 PDF 97–97쪽; 본문,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
-S03-N024-U011,제1조(시행일),S03 PDF 97–97쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
+"S03-N024-U011","제1조(시행일)","S03 PDF 97–97쪽; 부칙1","EX12","implementation/norms/S03-N024.md#s03-n024-u011;implementation/semantic/rules/S03-N024.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
 S03-N024-U012,제2조(적용례),S03 PDF 97–97쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N024-U013,제3조(하위문서 정비),S03 PDF 97–97쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0
 S03-N024-U014,제4조(국가기관에 대한 통보),S03 PDF 97–97쪽; 부칙1,EX12,specialist/modules/EX12.md,,원문경로연결/개별판정은 사건별,0

@@ -132,14 +132,14 @@ S04-N008-U012,<별표 3> 공무원 직급의 중앙행정기관 대응보직,S04
 S04-N008-U013,<별표 4> 공무원 직급의 지방행정기관 대응보직,S04 PDF 27–28쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
 S04-N008-U014,<별표 5> 담당·실무자인 공무원에 대한 직급별 호칭,S04 PDF 28–28쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
 S04-N008-U015,<별표 6> 인민경찰의 직급에 대한 명칭·세분·대응보직,S04 PDF 28–28쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,19
-S04-N008-U016,<별표 7> 교정공무원의 직급에 대한 명칭·세분·대응보직,S04 PDF 28–29쪽; 별표,EX11,specialist/modules/EX11.md,경계혼재:BND-07;별표원문대조,원문경로연결/개별판정은 사건별,19
-S04-N008-U017,제1조(목적),S04 PDF 29–29쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-07,원문경로연결/개별판정은 사건별,0
-S04-N008-U018,제2조(국가사무위원회의 지위와 그 직급),S04 PDF 29–29쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-07,원문경로연결/개별판정은 사건별,2
-S04-N008-U019,"제3조(국가사무위원회의 위원장, 부위원장 및 위원의 직급 대응)",S04 PDF 29–29쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-07,원문경로연결/개별판정은 사건별,3
-S04-N008-U020,제4조(국가사무위원회의 소속 공무원의 직급 대응),S04 PDF 29–29쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-07,원문경로연결/개별판정은 사건별,0
-S04-N008-U021,제5조(국가사무위원회의 자문을 위한 전문가의 직급 대응),S04 PDF 29–30쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-07,원문경로연결/개별판정은 사건별,0
-S04-N008-U022,제1조(시행일),S04 PDF 30–30쪽; 부칙2,EX11,specialist/modules/EX11.md,별개규범:BND-07,원문경로연결/개별판정은 사건별,0
-S04-N008-U023,<별표 1> 국가사무위원회 소속 공무원의 직급 대응,S04 PDF 30–30쪽; 별표,EX11,specialist/modules/EX11.md,별개규범:BND-07;별표원문대조,원문경로연결/개별판정은 사건별,6
+"S04-N008-U016","<별표 7> 교정공무원의 직급에 대한 명칭·세분·대응보직","S04 PDF 28–29쪽; 별표","EX11","implementation/norms/S04-N008.md#s04-n008-u016;implementation/semantic/rules/S04-N008.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","19"
+"S04-N008-U017","제1조(목적)","S04 PDF 29–29쪽; 독립 규범","EX11","implementation/norms/S04-X001.md#s04-n008-u017;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N008-U018","제2조(국가사무위원회의 지위와 그 직급)","S04 PDF 29–29쪽; 독립 규범","EX11","implementation/norms/S04-X001.md#s04-n008-u018;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
+"S04-N008-U019","제3조(국가사무위원회의 위원장, 부위원장 및 위원의 직급 대응)","S04 PDF 29–29쪽; 독립 규범","EX11","implementation/norms/S04-X001.md#s04-n008-u019;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
+"S04-N008-U020","제4조(국가사무위원회의 소속 공무원의 직급 대응)","S04 PDF 29–29쪽; 독립 규범","EX11","implementation/norms/S04-X001.md#s04-n008-u020;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N008-U021","제5조(국가사무위원회의 자문을 위한 전문가의 직급 대응)","S04 PDF 29–30쪽; 독립 규범","EX11","implementation/norms/S04-X001.md#s04-n008-u021;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N008-U022","제1조(시행일)","S04 PDF 30–30쪽; 부칙2","EX11","implementation/norms/S04-X001.md#s04-n008-u022;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N008-U023","<별표 1> 국가사무위원회 소속 공무원의 직급 대응","S04 PDF 30–30쪽; 별표","EX11","implementation/norms/S04-X001.md#s04-n008-u023;implementation/semantic/rules/S04-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","6"
 S04-N009-U001,표제·전문·발령정보,S04 PDF 30–30쪽; 머리말,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
 S04-N009-U002,제1조(목적),S04 PDF 30–30쪽; 본문,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
 S04-N009-U003,제2조(최고인민의회의 지위와 그 직급),S04 PDF 30–31쪽; 본문,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,2
@@ -165,21 +165,21 @@ S04-N011-U005,제4조(최고검찰소 및 각급 검찰소 검찰관의 직급 �
 S04-N011-U006,제5조(최고검찰소 및 각급 검찰소 소속 공무원의 직급 대응),S04 PDF 34–34쪽; 본문,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,2
 S04-N011-U007,제1조(시행일),S04 PDF 34–34쪽; 부칙1,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
 S04-N011-U008,<별표 1> 각급 검찰소 검찰관의 직급 대응,S04 PDF 34–35쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
-S04-N011-U009,<별표 2> 최고검찰소 및 각급 검찰소 소속 공무원의 직급 대응,S04 PDF 35–36쪽; 별표,EX11,specialist/modules/EX11.md,경계혼재:BND-08;별표원문대조,원문경로연결/개별판정은 사건별,6
-S04-N011-U010,제1조(목적),S04 PDF 36–36쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-08,원문경로연결/개별판정은 사건별,0
-S04-N011-U011,제2조(인민회의의 지위와 그 직급),S04 PDF 36–36쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-08,원문경로연결/개별판정은 사건별,2
-S04-N011-U012,제3조(인민회의 의장단과 대의원의 직급 대응),S04 PDF 36–36쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-08,원문경로연결/개별판정은 사건별,0
-S04-N011-U013,제4조(인민회의 소속 공무원의 직급 대응),S04 PDF 36–36쪽; 부칙1,EX11,specialist/modules/EX11.md,별개규범:BND-08,원문경로연결/개별판정은 사건별,0
-S04-N011-U014,제1조(시행일),S04 PDF 36–36쪽; 부칙2,EX11,specialist/modules/EX11.md,별개규범:BND-08,원문경로연결/개별판정은 사건별,0
-S04-N011-U015,<별표 1> 인민회의 의장단 및 대의원의 직급 대응,S04 PDF 36–37쪽; 별표,EX11,specialist/modules/EX11.md,별개규범:BND-08;별표원문대조,원문경로연결/개별판정은 사건별,6
-S04-N011-U016,<별표 2> 인민회의 소속 공무원의 직급,S04 PDF 37–37쪽; 별표,EX11;EX06,specialist/modules/EX11.md;specialist/modules/EX06.md,별개규범:BND-08;경계혼재:BND-09;별표원문대조,원문경로연결/개별판정은 사건별,6
-S04-N011-U017,제1조(목적),S04 PDF 37–37쪽; 부칙2,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09,원문경로연결/개별판정은 사건별,0
-S04-N011-U018,제2조(아르베니아 인민군과 중앙행정기관 공무원의 관계),S04 PDF 37–37쪽; 부칙2,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09,원문경로연결/개별판정은 사건별,0
-S04-N011-U019,제3조(아르베니아 원수 및 병과원수의 중앙행정기관 공무원 직급의 대응),S04 PDF 37–38쪽; 부칙2,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09,원문경로연결/개별판정은 사건별,2
-S04-N011-U020,제4조(인민군 장병의 호칭),S04 PDF 38–38쪽; 부칙2,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09,원문경로연결/개별판정은 사건별,0
-S04-N011-U021,제5조(인민군 계급과 중앙행정기관 공무원 직급의 대응),S04 PDF 38–38쪽; 부칙2,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09,원문경로연결/개별판정은 사건별,0
-S04-N011-U022,제1조(시행일),S04 PDF 38–38쪽; 부칙3,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09,원문경로연결/개별판정은 사건별,0
-S04-N011-U023,<별표 1> 아르베니아 인민군의 계급과 중앙행정기관 공무원 직급의 대응 관계,S04 PDF 38–38쪽; 별표,EX06,specialist/modules/EX06.md,별개규범:BND-08;별개규범:BND-09;별표원문대조,원문경로연결/개별판정은 사건별,21
+"S04-N011-U009","<별표 2> 최고검찰소 및 각급 검찰소 소속 공무원의 직급 대응","S04 PDF 35–36쪽; 별표","EX11","implementation/norms/S04-N011.md#s04-n011-u009;implementation/semantic/rules/S04-N011.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","6"
+"S04-N011-U010","제1조(목적)","S04 PDF 36–36쪽; 독립 규범","EX11","implementation/norms/S04-X002.md#s04-n011-u010;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U011","제2조(인민회의의 지위와 그 직급)","S04 PDF 36–36쪽; 독립 규범","EX11","implementation/norms/S04-X002.md#s04-n011-u011;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
+"S04-N011-U012","제3조(인민회의 의장단과 대의원의 직급 대응)","S04 PDF 36–36쪽; 독립 규범","EX11","implementation/norms/S04-X002.md#s04-n011-u012;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U013","제4조(인민회의 소속 공무원의 직급 대응)","S04 PDF 36–36쪽; 독립 규범","EX11","implementation/norms/S04-X002.md#s04-n011-u013;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U014","제1조(시행일)","S04 PDF 36–36쪽; 부칙2","EX11","implementation/norms/S04-X002.md#s04-n011-u014;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U015","<별표 1> 인민회의 의장단 및 대의원의 직급 대응","S04 PDF 36–37쪽; 별표","EX11","implementation/norms/S04-X002.md#s04-n011-u015;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","6"
+"S04-N011-U016","<별표 2> 인민회의 소속 공무원의 직급","S04 PDF 37–37쪽; 별표","EX11","implementation/norms/S04-X002.md#s04-n011-u016;implementation/semantic/rules/S04-X002.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","6"
+"S04-N011-U017","제1조(목적)","S04 PDF 37–37쪽; 부칙2","EX06","implementation/norms/S04-X003.md#s04-n011-u017;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U018","제2조(아르베니아 인민군과 중앙행정기관 공무원의 관계)","S04 PDF 37–37쪽; 부칙2","EX06","implementation/norms/S04-X003.md#s04-n011-u018;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U019","제3조(아르베니아 원수 및 병과원수의 중앙행정기관 공무원 직급의 대응)","S04 PDF 37–38쪽; 부칙2","EX06","implementation/norms/S04-X003.md#s04-n011-u019;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
+"S04-N011-U020","제4조(인민군 장병의 호칭)","S04 PDF 38–38쪽; 부칙2","EX06","implementation/norms/S04-X003.md#s04-n011-u020;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U021","제5조(인민군 계급과 중앙행정기관 공무원 직급의 대응)","S04 PDF 38–38쪽; 부칙2","EX06","implementation/norms/S04-X003.md#s04-n011-u021;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U022","제1조(시행일)","S04 PDF 38–38쪽; 부칙3","EX06","implementation/norms/S04-X003.md#s04-n011-u022;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+"S04-N011-U023","<별표 1> 아르베니아 인민군의 계급과 중앙행정기관 공무원 직급의 대응 관계","S04 PDF 38–38쪽; 별표","EX06","implementation/norms/S04-X003.md#s04-n011-u023;implementation/semantic/rules/S04-X003.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","21"
 S04-N012-U001,표제·전문·발령정보,S04 PDF 38–38쪽; 머리말,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
 S04-N012-U002,제1조(목적),S04 PDF 38–38쪽; 본문,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
 S04-N012-U003,제2조(당 직급의 명칭),S04 PDF 38–38쪽; 본문,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
@@ -190,7 +190,7 @@ S04-N012-U007,제6조(겸직),S04 PDF 39–39쪽; 본문,EX11,specialist/modules
 S04-N012-U008,제7조(당 직급과 공무원 직급과의 관계),S04 PDF 39–39쪽; 본문,EX11,specialist/modules/EX11.md,,원문경로연결/개별판정은 사건별,0
 S04-N012-U009,<별표 1> 당 직급의 명칭,S04 PDF 39–39쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
 S04-N012-U010,<별표 2> 당 직급의 세분,S04 PDF 39–40쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
-S04-N012-U011,<별표 3> 당 중앙기관에 대한 당 직급의 대응보직,S04 PDF 40–40쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
+"S04-N012-U011","<별표 3> 당 중앙기관에 대한 당 직급의 대응보직","S04 PDF 40–40쪽; 별표","EX11","implementation/norms/S04-N012.md#s04-n012-u011;implementation/semantic/rules/S04-N012.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","6"
 S04-N012-U012,<별표 4> 지방당위원회 및 기층조직에 대한 당 직급의 대응보직,S04 PDF 40–41쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
 S04-N012-U013,<별표 5> 담당·실무자 보직을 가진 당원의 호칭,S04 PDF 41–41쪽; 별표,EX11,specialist/modules/EX11.md,별표원문대조,원문경로연결/개별판정은 사건별,6
 S04-N013-U001,문서 전체(비조문형),S04 PDF 41–47쪽; 전체,SP,spatial/modules/SP.md,,원문경로연결/개별판정은 사건별,31
