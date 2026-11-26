@@ -18,6 +18,6 @@ check,calculated,expected,result
 여권18시간후12시간내,False,False,일치
 재외신고18시간후24시간상한내,True,True,일치
 귀국0일 신고2일 신고3일내,True,True,일치
-신고2일 여권반납4일 신고후3일내,True,True,일치
+귀국 D+4일 여권반납 귀국후3일내,False,False,일치
 화물30t중10t발송 남은재고,20,20,일치
 발송후창고20+운송중10 보존,30,30,일치
