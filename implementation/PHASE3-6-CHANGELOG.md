@@ -1,3 +1,5 @@
+> **2026-11-26 첨부 개정 기준.** [최신 원문과 조문 대응](../implementation/revision-20261126/README.md) · [적용 기준](../implementation/revision-20261126/APPLICATION.md). 아래 날짜별 집계·원문연결은 해당 차수의 기록이다.
+
 ## 2026-11-21 기존 쟁점119개 정리
 
 - [분야별 상세](semantic/issues/README.md): SEM-001~119 전부에 현재 적용기준·잔여확인·영향효과·관련항목을 작성. K29/R6/T30/L52/D2 분류는 대표 작업이며 법적 해소 건수가 아니다.
