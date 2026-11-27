@@ -57,3 +57,5 @@
 
 ## 공간 장면 입력 시 확인표
 `facility_id → location tier → floor → room label → actor authorization → attendance/location state → documents held → access decision`. 미등록된 보안 인가·경호 경계선을 상상으로 즉시 확정하지 않는다. 건물·방 레코드를 변경할 때 기존 별표에 저촉되면 정적 법령수정 절차가 먼저 필요하다.
+
+의사당 5층의 실명·배정은 개정 별표 1의 5층 정본을 받은 뒤 판정한다. [개정 문언 대기표](../implementation/semantic/issues/OPEN-QUESTIONS-20261127.md)

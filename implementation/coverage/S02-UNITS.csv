@@ -412,7 +412,7 @@ S02-N022-U009,제8조(부위원장),S02 PDF 78–78쪽; 본문,EX01,specialist/m
 S02-N022-U010,제9조(위원),S02 PDF 78–78쪽; 본문,EX01,specialist/modules/EX01.md,,원문경로연결/개별판정은 사건별,5
 S02-N022-U011,제10조(회의의 종류),S02 PDF 78–78쪽; 본문,EX01,specialist/modules/EX01.md,,원문경로연결/개별판정은 사건별,7
 S02-N022-U012,제11조(안건의 상정),S02 PDF 78–78쪽; 본문,EX01,specialist/modules/EX01.md,,원문경로연결/개별판정은 사건별,4
-"S02-N022-U013","제12조(의결)","S02 PDF 78–78쪽; 본문","EX01","implementation/norms/S02-N022.md#s02-n022-u013;implementation/semantic/rules/S02-N022.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","5"
+S02-N022-U013,제12조(의결),S02 PDF 78–78쪽; 본문,EX01,implementation/norms/S02-N022.md#s02-n022-u013;implementation/semantic/rules/S02-N022.csv,,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,5
 S02-N022-U014,제13조(전문위원회),S02 PDF 78–78쪽; 본문,EX01,specialist/modules/EX01.md,,원문경로연결/개별판정은 사건별,12
 S02-N022-U015,제14조(회의록 및 결정문),S02 PDF 78–79쪽; 본문,EX01,specialist/modules/EX01.md,,원문경로연결/개별판정은 사건별,4
 S02-N022-U016,제15조(사무처),S02 PDF 79–79쪽; 본문,EX01,specialist/modules/EX01.md,,원문경로연결/개별판정은 사건별,4
@@ -1550,46 +1550,46 @@ S02-N040-U063,제62조(세부운영규정),S02 PDF 279–279쪽; 본문,EX05;EX1
 S02-N040-U064,제1조(시행일),S02 PDF 279–279쪽; 부칙1,EX05;EX13,specialist/modules/EX05.md;specialist/modules/EX13.md,,원문경로연결/개별판정은 사건별,0
 S02-N040-U065,제2조(조직정비),S02 PDF 279–279쪽; 부칙1,EX05;EX13,specialist/modules/EX05.md;specialist/modules/EX13.md,,원문경로연결/개별판정은 사건별,0
 S02-N040-U066,제3조(사무승계),S02 PDF 279–279쪽; 부칙1,EX05;EX13,specialist/modules/EX05.md;specialist/modules/EX13.md,,원문경로연결/개별판정은 사건별,0
-S02-N040-U067,제4조(다른 규정과의 관계),S02 PDF 279–279쪽; 부칙1,EX05;EX13,specialist/modules/EX05.md;specialist/modules/EX13.md,경계혼재:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U068,제1조(목적),S02 PDF 279–279쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U069,제2조(기본원칙),S02 PDF 279–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,4
-S02-N040-U070,제3조(적용범위),S02 PDF 280–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,3
-S02-N040-U071,제4조(하부조직의 구분),S02 PDF 280–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,4
-S02-N040-U072,제5조(조직단위의 장),S02 PDF 280–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,7
-S02-N040-U073,제6조(철도총국 부국장),S02 PDF 280–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,2
-S02-N040-U074,제7조(총국장 직속조직),S02 PDF 280–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,7
-S02-N040-U075,제8조(행정관리실),S02 PDF 280–280쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U076,제9조(철도정책실),S02 PDF 281–281쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,10
-S02-N040-U077,제10조(법제·감찰실),S02 PDF 281–281쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,10
-S02-N040-U078,제11조(철도보안실),S02 PDF 281–281쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,8
-S02-N040-U079,제12조(본부국의 설치),S02 PDF 281–281쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,6
-S02-N040-U080,제13조(철도운송본부국),S02 PDF 281–281쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,2
-S02-N040-U081,제14조(수송계획국),S02 PDF 281–282쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,10
-S02-N040-U082,제15조(여객운송국),S02 PDF 282–282쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U083,제16조(화물운송국),S02 PDF 282–282쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U084,제17조(운행·역무국),S02 PDF 282–282쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U085,제18조(철도시설·차량본부국),S02 PDF 282–282쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,2
-S02-N040-U086,제19조(시설보전국),S02 PDF 282–283쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U087,제20조(차량·동력국),S02 PDF 283–283쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U088,제21조(신호·통신·전력국),S02 PDF 283–283쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U089,제22조(기술·표준국),S02 PDF 283–283쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U090,제23조(철도안전·지원본부국),S02 PDF 283–283쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,2
-S02-N040-U091,제24조(안전감독국),S02 PDF 283–283쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U092,제25조(비상수송국),S02 PDF 283–284쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U093,제26조(지방철도지도국),S02 PDF 284–284쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,9
-S02-N040-U094,제27조(운영지원국),S02 PDF 284–284쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,10
-S02-N040-U095,제28조(철도교육원),S02 PDF 284–284쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,5
-S02-N040-U096,제29조(철도기술연구원),S02 PDF 284–284쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,5
-S02-N040-U097,제30조(철도자료정보원),S02 PDF 284–285쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,4
-S02-N040-U098,제31조(철도총국장 지침),S02 PDF 285–285쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,4
-S02-N040-U099,제32조(세부운영규정),S02 PDF 285–285쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,8
-S02-N040-U100,제33조(관계기관 협조),S02 PDF 285–285쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,3
-S02-N040-U101,제34조(다른 규정과의 관계),S02 PDF 285–285쪽; 부칙1,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U102,제1조(시행일),S02 PDF 285–285쪽; 부칙2,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U103,제2조(조직정비),S02 PDF 285–285쪽; 부칙2,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U104,제3조(사무승계),S02 PDF 285–285쪽; 부칙2,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U105,제4조(기존 조직의 경과조치),S02 PDF 285–285쪽; 부칙2,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
-S02-N040-U106,제5조(기존 지침의 효력),S02 PDF 286–286쪽; 부칙2,EX05,specialist/modules/EX05.md,별개규범:BND-03,원문경로연결/개별판정은 사건별,0
+S02-N040-U067,제4조(다른 규정과의 관계),S02 PDF 279–279쪽; 부칙1,EX13,specialist/modules/EX13.md,경계분리:BND-03,원문경로연결/개별판정은 사건별,0
+S02-N040-U068,제1조(목적),S02 PDF 279–279쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u068;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N040-U069,제2조(기본원칙),S02 PDF 279–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u069;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N040-U070,제3조(적용범위),S02 PDF 280–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u070;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N040-U071,제4조(하부조직의 구분),S02 PDF 280–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u071;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N040-U072,제5조(조직단위의 장),S02 PDF 280–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u072;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,7
+S02-N040-U073,제6조(철도총국 부국장),S02 PDF 280–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u073;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,2
+S02-N040-U074,제7조(총국장 직속조직),S02 PDF 280–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u074;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,7
+S02-N040-U075,제8조(행정관리실),S02 PDF 280–280쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u075;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U076,제9조(철도정책실),S02 PDF 281–281쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u076;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N040-U077,제10조(법제·감찰실),S02 PDF 281–281쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u077;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N040-U078,제11조(철도보안실),S02 PDF 281–281쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u078;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,8
+S02-N040-U079,제12조(본부국의 설치),S02 PDF 281–281쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u079;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,6
+S02-N040-U080,제13조(철도운송본부국),S02 PDF 281–281쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u080;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,2
+S02-N040-U081,제14조(수송계획국),S02 PDF 281–282쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u081;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N040-U082,제15조(여객운송국),S02 PDF 282–282쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u082;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U083,제16조(화물운송국),S02 PDF 282–282쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u083;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U084,제17조(운행·역무국),S02 PDF 282–282쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u084;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U085,제18조(철도시설·차량본부국),S02 PDF 282–282쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u085;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,2
+S02-N040-U086,제19조(시설보전국),S02 PDF 282–283쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u086;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U087,제20조(차량·동력국),S02 PDF 283–283쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u087;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U088,제21조(신호·통신·전력국),S02 PDF 283–283쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u088;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U089,제22조(기술·표준국),S02 PDF 283–283쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u089;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U090,제23조(철도안전·지원본부국),S02 PDF 283–283쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u090;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,2
+S02-N040-U091,제24조(안전감독국),S02 PDF 283–283쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u091;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U092,제25조(비상수송국),S02 PDF 283–284쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u092;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U093,제26조(지방철도지도국),S02 PDF 284–284쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u093;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,9
+S02-N040-U094,제27조(운영지원국),S02 PDF 284–284쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u094;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N040-U095,제28조(철도교육원),S02 PDF 284–284쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u095;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,5
+S02-N040-U096,제29조(철도기술연구원),S02 PDF 284–284쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u096;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,5
+S02-N040-U097,제30조(철도자료정보원),S02 PDF 284–285쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u097;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N040-U098,제31조(철도총국장 지침),S02 PDF 285–285쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u098;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N040-U099,제32조(세부운영규정),S02 PDF 285–285쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u099;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,8
+S02-N040-U100,제33조(관계기관 협조),S02 PDF 285–285쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u100;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N040-U101,제34조(다른 규정과의 관계),S02 PDF 285–285쪽; 본문,EX05,implementation/norms/S02-X002.md#s02-n040-u101;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N040-U102,제1조(시행일),S02 PDF 285–285쪽; 부칙,EX05,implementation/norms/S02-X002.md#s02-n040-u102;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N040-U103,제2조(조직정비),S02 PDF 285–285쪽; 부칙,EX05,implementation/norms/S02-X002.md#s02-n040-u103;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N040-U104,제3조(사무승계),S02 PDF 285–285쪽; 부칙,EX05,implementation/norms/S02-X002.md#s02-n040-u104;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N040-U105,제4조(기존 조직의 경과조치),S02 PDF 285–285쪽; 부칙,EX05,implementation/norms/S02-X002.md#s02-n040-u105;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N040-U106,제5조(기존 지침의 효력),S02 PDF 286–286쪽; 부칙,EX05,implementation/norms/S02-X002.md#s02-n040-u106;implementation/semantic/rules/S02-X002.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
 S02-N041-U001,표제·전문·발령정보,S02 PDF 286–286쪽; 머리말,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
 S02-N041-U002,제1조(목적),S02 PDF 286–286쪽; 본문,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
 S02-N041-U003,제2조(법률 제정안 서식),S02 PDF 286–286쪽; 본문,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
@@ -1605,21 +1605,21 @@ S02-N041-U012,제1조(시행일),S02 PDF 287–287쪽; 부칙1,GV,procedures/mod
 S02-N041-U013,<별표 2> 법률 개정안 서식,S02 PDF 287–288쪽; 별표,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수;별표원문대조,원문경로연결/개별판정은 사건별,5
 S02-N041-U014,제1조(시행일),S02 PDF 288–288쪽; 부칙1,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
 S02-N041-U015,<별표 3> 법률 폐지안 서식,S02 PDF 288–288쪽; 별표,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수;별표원문대조,원문경로연결/개별판정은 사건별,4
-S02-N041-U016,제1조(시행일),S02 PDF 288–288쪽; 부칙1,GV,procedures/modules/GV.md,경계혼재:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U017,제1조(목적),S02 PDF 288–288쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U018,제2조(국가사무위원장령 제정안 서식),S02 PDF 288–288쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U019,제3조(국가사무위원장령 개정안 서식),S02 PDF 288–288쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U020,제4조(국가사무위원장령 폐지안 서식),S02 PDF 288–288쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U021,제1조(시행일),S02 PDF 289–289쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U022,<별표 1> 국가사무위원장령 제정안 서식,S02 PDF 289–289쪽; 별표,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수;별표원문대조,원문경로연결/개별판정은 사건별,3
-S02-N041-U023,제1조(목적) ⋯,S02 PDF 289–289쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U024,제2조(⋯) ⋯,S02 PDF 289–289쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U025,제3조(⋯) ⋯,S02 PDF 289–289쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,1
-S02-N041-U026,제1조(시행일),S02 PDF 289–289쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U027,<별표 2> 국가사무위원장령 개정안 서식,S02 PDF 290–290쪽; 별표,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수;별표원문대조,원문경로연결/개별판정은 사건별,5
-S02-N041-U028,제1조(시행일),S02 PDF 290–290쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
-S02-N041-U029,<별표 3> 국가사무위원장령 폐지안 서식,S02 PDF 290–291쪽; 별표,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수;별표원문대조,원문경로연결/개별판정은 사건별,4
-S02-N041-U030,제1조(시행일),S02 PDF 291–291쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
+S02-N041-U016,제1조(시행일),S02 PDF 288–288쪽; 별표 예시,GV,procedures/modules/GV.md,경계분리:BND-04;서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
+S02-N041-U017,제1조(목적),S02 PDF 288–288쪽; 본문,GV,implementation/norms/S02-X003.md#s02-n041-u017;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N041-U018,제2조(국가사무위원장령 제정안 서식),S02 PDF 288–288쪽; 본문,GV,implementation/norms/S02-X003.md#s02-n041-u018;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N041-U019,제3조(국가사무위원장령 개정안 서식),S02 PDF 288–288쪽; 본문,GV,implementation/norms/S02-X003.md#s02-n041-u019;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N041-U020,제4조(국가사무위원장령 폐지안 서식),S02 PDF 288–288쪽; 본문,GV,implementation/norms/S02-X003.md#s02-n041-u020;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N041-U021,제1조(시행일),S02 PDF 289–289쪽; 부칙,GV,implementation/norms/S02-X003.md#s02-n041-u021;implementation/semantic/rules/S02-X003.csv,현행 독립 법령의 시행 부칙,원문경로연결/개별판정은 사건별,0
+S02-N041-U022,<별표 1> 국가사무위원장령 제정안 서식,S02 PDF 289–289쪽; 별표,GV,implementation/norms/S02-X003.md#s02-n041-u022;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N041-U023,제1조(목적) ⋯,S02 PDF 289–289쪽; 별표 예시,GV,implementation/norms/S02-X003.md#s02-n041-u023;implementation/semantic/rules/S02-X003.csv,별표·서식 예시의 조문 번호는 예시,원문경로연결/개별판정은 사건별,0
+S02-N041-U024,제2조(⋯) ⋯,S02 PDF 289–289쪽; 별표 예시,GV,implementation/norms/S02-X003.md#s02-n041-u024;implementation/semantic/rules/S02-X003.csv,별표·서식 예시의 조문 번호는 예시,원문경로연결/개별판정은 사건별,0
+S02-N041-U025,제3조(⋯) ⋯,S02 PDF 289–289쪽; 별표 예시,GV,implementation/norms/S02-X003.md#s02-n041-u025;implementation/semantic/rules/S02-X003.csv,별표·서식 예시의 조문 번호는 예시,원문경로연결/개별판정은 사건별,1
+S02-N041-U026,제1조(시행일),S02 PDF 289–289쪽; 별표 예시,GV,implementation/norms/S02-X003.md#s02-n041-u026;implementation/semantic/rules/S02-X003.csv,별표·서식 예시의 조문 번호는 예시,원문경로연결/개별판정은 사건별,0
+S02-N041-U027,<별표 2> 국가사무위원장령 개정안 서식,S02 PDF 290–290쪽; 별표,GV,implementation/norms/S02-X003.md#s02-n041-u027;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,5
+S02-N041-U028,제1조(시행일),S02 PDF 290–290쪽; 별표 예시,GV,implementation/norms/S02-X003.md#s02-n041-u028;implementation/semantic/rules/S02-X003.csv,별표·서식 예시의 조문 번호는 예시,원문경로연결/개별판정은 사건별,0
+S02-N041-U029,<별표 3> 국가사무위원장령 폐지안 서식,S02 PDF 290–291쪽; 별표,GV,implementation/norms/S02-X003.md#s02-n041-u029;implementation/semantic/rules/S02-X003.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N041-U030,제1조(시행일),S02 PDF 291–291쪽; 별표 예시,GV,implementation/norms/S02-X003.md#s02-n041-u030;implementation/semantic/rules/S02-X003.csv,별표·서식 예시의 조문 번호는 예시,원문경로연결/개별판정은 사건별,0
 S02-N042-U001,표제·전문·발령정보,S02 PDF 291–291쪽; 머리말,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
 S02-N042-U002,제1조(목적),S02 PDF 291–291쪽; 본문,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
 S02-N042-U003,제2조(국가사무위원회 결정 서식),S02 PDF 291–291쪽; 본문,GV,procedures/modules/GV.md,서식/예시와 제정조항 구분필수,원문경로연결/개별판정은 사건별,0
@@ -1753,7 +1753,7 @@ S02-N049-U007,제6조(접수연도),S02 PDF 310–310쪽; 본문,EX08,specialist
 S02-N049-U008,제7조(법원관할부호),S02 PDF 310–310쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,11
 S02-N049-U009,제8조(지역약호),S02 PDF 310–310쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,2
 S02-N049-U010,제9조(사건종류부호),S02 PDF 311–311쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,17
-"S02-N049-U011","제10조(절차부호)","S02 PDF 311–311쪽; 본문","EX08","implementation/norms/S02-N049.md#s02-n049-u011;implementation/semantic/S02-N049-REVIEW.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","13"
+S02-N049-U011,제10조(절차부호),S02 PDF 311–311쪽; 본문,EX08,implementation/norms/S02-N049.md#s02-n049-u011;implementation/semantic/S02-N049-REVIEW.csv,,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,13
 S02-N049-U012,제11조(일련번호),S02 PDF 311–311쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,4
 S02-N049-U013,제12조(민사사건의 세부분류),S02 PDF 311–312쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,13
 S02-N049-U014,제13조(형사사건의 세부분류),S02 PDF 312–312쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,10
@@ -1766,7 +1766,7 @@ S02-N049-U020,제19조(사건등록부),S02 PDF 313–313쪽; 본문,EX08,specia
 S02-N049-U021,제20조(사건번호의 통지),S02 PDF 313–313쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,4
 S02-N049-U022,제21조(상소사건),S02 PDF 313–313쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,3
 S02-N049-U023,제22조(재심사건),S02 PDF 313–313쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,3
-"S02-N049-U024","제23조(최고재판소 재고사건)","S02 PDF 313–313쪽; 본문","EX08","implementation/norms/S02-N049.md#s02-n049-u024;implementation/semantic/S02-N049-REVIEW.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","5"
+S02-N049-U024,제23조(최고재판소 재고사건),S02 PDF 313–313쪽; 본문,EX08,implementation/norms/S02-N049.md#s02-n049-u024;implementation/semantic/S02-N049-REVIEW.csv,,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,5
 S02-N049-U025,제24조(이송사건),S02 PDF 313–314쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,3
 S02-N049-U026,제25조(환송사건),S02 PDF 314–314쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,3
 S02-N049-U027,제26조(병합사건),S02 PDF 314–314쪽; 본문,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,4
@@ -1787,62 +1787,62 @@ S02-N049-U041,제1조(시행일),S02 PDF 315–315쪽; 부칙1,EX08,specialist/m
 S02-N049-U042,제2조(경과조치),S02 PDF 315–315쪽; 부칙1,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,2
 S02-N049-U043,제3조(지역부호의 최초 고시),S02 PDF 315–315쪽; 부칙1,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,0
 S02-N049-U044,제4조(사건등록부 정비),S02 PDF 315–316쪽; 부칙1,EX08,specialist/modules/EX08.md,,원문경로연결/개별판정은 사건별,0
-"S02-N049-U045","제5조(다른 규칙과의 관계)","S02 PDF 316–316쪽; 부칙1","EX08;GV","implementation/norms/S02-N049.md#s02-n049-u045;implementation/semantic/S02-N049-REVIEW.csv","","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U046","제1조(목적)","S02 PDF 316–316쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u046;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U047","제2조(정의)","S02 PDF 316–316쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u047;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U048","제3조(기본원칙)","S02 PDF 316–316쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u048;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U049","제4조(적용범위)","S02 PDF 316–316쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u049;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U050","제5조(국가공용문 및 명칭기준)","S02 PDF 316–317쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u050;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","7"
-"S02-N049-U051","제6조(1급 인민위원회의 분야별 부서)","S02 PDF 317–317쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u051;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","20"
-"S02-N049-U052","제7조(2급 인민위원회의 분야별 부서)","S02 PDF 317–317쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u052;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","15"
-"S02-N049-U053","제8조(3급 인민위원회의 분야별 부서)","S02 PDF 317–318쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u053;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","12"
-"S02-N049-U054","제9조(사무국 및 사무과와의 관계)","S02 PDF 318–318쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u054;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U055","제10조(직제의 세부단위)","S02 PDF 318–318쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u055;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U056","제11조(계획부서)","S02 PDF 318–318쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u056;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U057","제12조(재정부서)","S02 PDF 318–318쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u057;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U058","제13조(내무행정부서)","S02 PDF 318–319쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u058;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","9"
-"S02-N049-U059","제14조(산업부서)","S02 PDF 319–319쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u059;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U060","제15조(농업부서)","S02 PDF 319–319쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u060;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U061","제16조(건설부서)","S02 PDF 319–319쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u061;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U062","제17조(교통부서)","S02 PDF 319–319쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u062;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U063","제18조(통신부서)","S02 PDF 319–319쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u063;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U064","제19조(보건부서)","S02 PDF 319–320쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u064;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U065","제20조(교육부서)","S02 PDF 320–320쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u065;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U066","제21조(문화부서)","S02 PDF 320–320쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u066;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U067","제22조(노동·사회보장부서)","S02 PDF 320–320쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u067;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U068","제23조(관광부서)","S02 PDF 320–320쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u068;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U069","제24조(체육부서)","S02 PDF 320–321쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u069;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U070","제25조(환경·자연보호부서)","S02 PDF 321–321쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u070;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U071","제26조(통계·표준부서)","S02 PDF 321–321쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u071;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U072","제27조(통합부서의 설치사유)","S02 PDF 321–321쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u072;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","7"
-"S02-N049-U073","제28조(통합부서의 명칭 및 사무분리)","S02 PDF 321–321쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u073;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U074","제29조(통합부서의 승인 및 보고)","S02 PDF 321–321쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u074;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U075","제30조(기능별 지도의 일반원칙)","S02 PDF 322–322쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u075;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U076","제31조(지도문서의 형식)","S02 PDF 322–322쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u076;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","9"
-"S02-N049-U077","제32조(보고체계)","S02 PDF 322–322쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u077;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U078","제33조(정기보고)","S02 PDF 322–322쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u078;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","10"
-"S02-N049-U079","제34조(특별보고 및 긴급보고)","S02 PDF 322–322쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u079;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","8"
-"S02-N049-U080","제35조(자료제출 및 출석요구)","S02 PDF 322–323쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u080;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U081","제36조(직제표의 작성)","S02 PDF 323–323쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u081;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","10"
-"S02-N049-U082","제37조(직제 변경)","S02 PDF 323–323쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u082;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U083","제38조(정원관리)","S02 PDF 323–323쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u083;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","4"
-"S02-N049-U084","제39조(필수 직위에 관한 협의)","S02 PDF 323–323쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u084;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","11"
-"S02-N049-U085","제40조(직무대행)","S02 PDF 323–323쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u085;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U086","제41조(내무성의 총괄관리)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u086;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U087","제42조(상급 인민위원회의 감독)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u087;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U088","제43조(대응 중앙행정기관의 점검)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u088;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U089","제44조(시정요구 및 이행보고)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u089;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U090","제45조(문서 및 기록관리)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u090;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U091","제46조(표준직제의 적용)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u091;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U092","제47조(세부사무분장)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u092;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","3"
-"S02-N049-U093","제48조(다른 부령과의 관계)","S02 PDF 324–324쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u093;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","2"
-"S02-N049-U094","제49조(시행세칙)","S02 PDF 325–325쪽; 독립 규범","GV","implementation/norms/S02-X001.md#s02-n049-u094;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U095","제1조(시행일)","S02 PDF 325–325쪽; 부칙2","GV","implementation/norms/S02-X001.md#s02-n049-u095;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U096","제2조(경과조치)","S02 PDF 325–325쪽; 부칙2","GV","implementation/norms/S02-X001.md#s02-n049-u096;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U097","<별표 1> 지방 인민위원회 분야별 부서 직제표 표준서식","S02 PDF 325–325쪽; 별표","GV","implementation/norms/S02-X001.md#s02-n049-u097;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U098","<별표 2> 1급 인민위원회 분야별 부서 표준직제","S02 PDF 325–326쪽; 별표","GV","implementation/norms/S02-X001.md#s02-n049-u098;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U099","<별표 3> 2급 인민위원회 분야별 부서 표준직제","S02 PDF 326–326쪽; 별표","GV","implementation/norms/S02-X001.md#s02-n049-u099;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
-"S02-N049-U100","<별표 4> 3급 인민위원회 분야별 부서 표준직제","S02 PDF 326–326쪽; 별표","GV","implementation/norms/S02-X001.md#s02-n049-u100;implementation/semantic/rules/S02-X001.csv","현행 독립 법령","현행 원문 경로 및 문자표 갱신; 항호별 검증 별도","0"
+S02-N049-U045,제5조(다른 규칙과의 관계),S02 PDF 316–316쪽; 부칙1,EX08;GV,implementation/norms/S02-N049.md#s02-n049-u045;implementation/semantic/S02-N049-REVIEW.csv,,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U046,제1조(목적),S02 PDF 316–316쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u046;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U047,제2조(정의),S02 PDF 316–316쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u047;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U048,제3조(기본원칙),S02 PDF 316–316쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u048;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U049,제4조(적용범위),S02 PDF 316–316쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u049;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U050,제5조(국가공용문 및 명칭기준),S02 PDF 316–317쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u050;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,7
+S02-N049-U051,제6조(1급 인민위원회의 분야별 부서),S02 PDF 317–317쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u051;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,20
+S02-N049-U052,제7조(2급 인민위원회의 분야별 부서),S02 PDF 317–317쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u052;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,15
+S02-N049-U053,제8조(3급 인민위원회의 분야별 부서),S02 PDF 317–318쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u053;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,12
+S02-N049-U054,제9조(사무국 및 사무과와의 관계),S02 PDF 318–318쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u054;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U055,제10조(직제의 세부단위),S02 PDF 318–318쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u055;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U056,제11조(계획부서),S02 PDF 318–318쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u056;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U057,제12조(재정부서),S02 PDF 318–318쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u057;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U058,제13조(내무행정부서),S02 PDF 318–319쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u058;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,9
+S02-N049-U059,제14조(산업부서),S02 PDF 319–319쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u059;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U060,제15조(농업부서),S02 PDF 319–319쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u060;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U061,제16조(건설부서),S02 PDF 319–319쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u061;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U062,제17조(교통부서),S02 PDF 319–319쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u062;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U063,제18조(통신부서),S02 PDF 319–319쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u063;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U064,제19조(보건부서),S02 PDF 319–320쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u064;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U065,제20조(교육부서),S02 PDF 320–320쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u065;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U066,제21조(문화부서),S02 PDF 320–320쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u066;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U067,제22조(노동·사회보장부서),S02 PDF 320–320쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u067;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U068,제23조(관광부서),S02 PDF 320–320쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u068;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U069,제24조(체육부서),S02 PDF 320–321쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u069;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U070,제25조(환경·자연보호부서),S02 PDF 321–321쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u070;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U071,제26조(통계·표준부서),S02 PDF 321–321쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u071;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U072,제27조(통합부서의 설치사유),S02 PDF 321–321쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u072;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,7
+S02-N049-U073,제28조(통합부서의 명칭 및 사무분리),S02 PDF 321–321쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u073;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U074,제29조(통합부서의 승인 및 보고),S02 PDF 321–321쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u074;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U075,제30조(기능별 지도의 일반원칙),S02 PDF 322–322쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u075;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U076,제31조(지도문서의 형식),S02 PDF 322–322쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u076;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,9
+S02-N049-U077,제32조(보고체계),S02 PDF 322–322쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u077;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U078,제33조(정기보고),S02 PDF 322–322쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u078;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,10
+S02-N049-U079,제34조(특별보고 및 긴급보고),S02 PDF 322–322쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u079;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,8
+S02-N049-U080,제35조(자료제출 및 출석요구),S02 PDF 322–323쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u080;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U081,제36조(직제표의 작성),S02 PDF 323–323쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u081;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,10
+S02-N049-U082,제37조(직제 변경),S02 PDF 323–323쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u082;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U083,제38조(정원관리),S02 PDF 323–323쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u083;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,4
+S02-N049-U084,제39조(필수 직위에 관한 협의),S02 PDF 323–323쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u084;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,11
+S02-N049-U085,제40조(직무대행),S02 PDF 323–323쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u085;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U086,제41조(내무성의 총괄관리),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u086;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U087,제42조(상급 인민위원회의 감독),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u087;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U088,제43조(대응 중앙행정기관의 점검),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u088;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U089,제44조(시정요구 및 이행보고),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u089;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U090,제45조(문서 및 기록관리),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u090;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U091,제46조(표준직제의 적용),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u091;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U092,제47조(세부사무분장),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u092;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,3
+S02-N049-U093,제48조(다른 부령과의 관계),S02 PDF 324–324쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u093;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,2
+S02-N049-U094,제49조(시행세칙),S02 PDF 325–325쪽; 독립 규범,GV,implementation/norms/S02-X001.md#s02-n049-u094;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U095,제1조(시행일),S02 PDF 325–325쪽; 부칙2,GV,implementation/norms/S02-X001.md#s02-n049-u095;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U096,제2조(경과조치),S02 PDF 325–325쪽; 부칙2,GV,implementation/norms/S02-X001.md#s02-n049-u096;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U097,<별표 1> 지방 인민위원회 분야별 부서 직제표 표준서식,S02 PDF 325–325쪽; 별표,GV,implementation/norms/S02-X001.md#s02-n049-u097;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U098,<별표 2> 1급 인민위원회 분야별 부서 표준직제,S02 PDF 325–326쪽; 별표,GV,implementation/norms/S02-X001.md#s02-n049-u098;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U099,<별표 3> 2급 인민위원회 분야별 부서 표준직제,S02 PDF 326–326쪽; 별표,GV,implementation/norms/S02-X001.md#s02-n049-u099;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
+S02-N049-U100,<별표 4> 3급 인민위원회 분야별 부서 표준직제,S02 PDF 326–326쪽; 별표,GV,implementation/norms/S02-X001.md#s02-n049-u100;implementation/semantic/rules/S02-X001.csv,현행 독립 법령,현행 원문 경로 및 문자표 갱신; 항호별 검증 별도,0
 S02-N050-U001,표제·전문·발령정보,S02 PDF 326–327쪽; 머리말,GV,procedures/modules/GV.md,,원문경로연결/개별판정은 사건별,0
 S02-N050-U002,제1조(목적),S02 PDF 327–327쪽; 본문,GV,procedures/modules/GV.md,,원문경로연결/개별판정은 사건별,0
 S02-N050-U003,제2조(적용범위),S02 PDF 327–327쪽; 본문,GV,procedures/modules/GV.md,,원문경로연결/개별판정은 사건별,3
@@ -1949,42 +1949,42 @@ S02-N052-U032,제31조(세부기준),S02 PDF 346–346쪽; 본문,GV,procedures/
 S02-N052-U033,제1조(시행일),S02 PDF 346–346쪽; 부칙1,GV,procedures/modules/GV.md,,원문경로연결/개별판정은 사건별,0
 S02-N052-U034,제2조(기관별 전결규정의 정비),S02 PDF 346–346쪽; 부칙1,GV,procedures/modules/GV.md,,원문경로연결/개별판정은 사건별,2
 S02-N052-U035,제3조(경과조치),S02 PDF 346–346쪽; 부칙1,GV,procedures/modules/GV.md,,원문경로연결/개별판정은 사건별,0
-S02-N052-U036,<별표 1> 중앙행정기관 표준 사무처리 전결표,S02 PDF 346–348쪽; 별표,GV,procedures/modules/GV.md,경계혼재:BND-06;별표원문대조,원문경로연결/개별판정은 사건별,0
-S02-N052-U037,제1조(목적),S02 PDF 348–348쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U038,제2조(기본원칙),S02 PDF 348–348쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,5
-S02-N052-U039,제3조(정의),S02 PDF 349–349쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,6
-S02-N052-U040,제4조(기관 내부 분쟁의 자체조정 원칙),S02 PDF 349–349쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,6
-S02-N052-U041,제5조(각료평의회 내부 분쟁의 우선조정),S02 PDF 349–349쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,5
-S02-N052-U042,제6조(중앙행정기관과 지방행정기관 사이의 분쟁),S02 PDF 349–349쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,3
-S02-N052-U043,제7조(국가사무위원회의 직접 조정대상),S02 PDF 349–350쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,12
-S02-N052-U044,제8조(국가사무위원회의 보충적 조정대상),S02 PDF 350–350쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,14
-S02-N052-U045,제9조(직접 조정하지 아니하는 사안의 이송),S02 PDF 350–350쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,4
-S02-N052-U046,제10조(조정신청),S02 PDF 350–351쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,11
-S02-N052-U047,제11조(사무국의 예비검토),S02 PDF 351–351쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,10
-S02-N052-U048,제12조(국가사무위원장 인정),S02 PDF 351–351쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,10
-S02-N052-U049,제13조(위원회 의결에 의한 직접 조정),S02 PDF 351–351쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,3
-S02-N052-U050,제14조(자료제출 및 출석요구),S02 PDF 351–351쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,4
-S02-N052-U051,제15조(조정방식),S02 PDF 351–352쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,11
-S02-N052-U052,제16조(조정결과의 형식),S02 PDF 352–352쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,6
-S02-N052-U053,제17조(핵심 조정기관의 1차 조정),S02 PDF 352–352쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,10
-S02-N052-U054,제18조(각료평의회의 2차 및 최종 조정),S02 PDF 352–352쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,4
-S02-N052-U055,제19조(국가사무위원회 상정요청),S02 PDF 352–352쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,3
-S02-N052-U056,제20조(기관별 분쟁조정규정의 정비),S02 PDF 352–352쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,3
-S02-N052-U057,제21조(내각시행규정의 정비),S02 PDF 352–353쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,8
-S02-N052-U058,제22조(국가사무위원회 사무국의 접수기준 정비),S02 PDF 353–353쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,8
-S02-N052-U059,제23조(조정결과의 이행),S02 PDF 353–353쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,3
-S02-N052-U060,제24조(이행점검),S02 PDF 353–353쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,3
-S02-N052-U061,제25조(책임조치),S02 PDF 353–353쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,10
-S02-N052-U062,제26조(비밀 및 보안),S02 PDF 353–353쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,4
-S02-N052-U063,제27조(다른 규범과의 관계),S02 PDF 354–354쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,4
-S02-N052-U064,제28조(세부지침),S02 PDF 354–354쪽; 부칙1,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U065,제1조(시행일),S02 PDF 354–354쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U066,제2조(계속 중인 분쟁의 처리),S02 PDF 354–354쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U067,제3조(내각시행규정의 정비명령),S02 PDF 354–354쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U068,제4조(기관별 내부규범의 정비명령),S02 PDF 354–354쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U069,제5조(서식 정비),S02 PDF 354–354쪽; 부칙2,GV,procedures/modules/GV.md,별개규범:BND-06,원문경로연결/개별판정은 사건별,0
-S02-N052-U070,<별표 1> 분쟁조정 단계표,S02 PDF 354–355쪽; 별표,GV,procedures/modules/GV.md,별개규범:BND-06;별표원문대조,원문경로연결/개별판정은 사건별,0
-S02-N052-U071,<별표 2> 핵심 조정기관별 1차 조정대상,S02 PDF 355–355쪽; 별표,GV,procedures/modules/GV.md,별개규범:BND-06;별표원문대조,원문경로연결/개별판정은 사건별,0
+S02-N052-U036,<별표 1> 중앙행정기관 표준 사무처리 전결표,S02 PDF 346–348쪽; 별표,GV,procedures/modules/GV.md,경계분리:BND-06;별표원문대조,원문경로연결/개별판정은 사건별,0
+S02-N052-U037,제1조(목적),S02 PDF 348–348쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u037;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U038,제2조(기본원칙),S02 PDF 348–348쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u038;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,5
+S02-N052-U039,제3조(정의),S02 PDF 349–349쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u039;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,6
+S02-N052-U040,제4조(기관 내부 분쟁의 자체조정 원칙),S02 PDF 349–349쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u040;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,6
+S02-N052-U041,제5조(각료평의회 내부 분쟁의 우선조정),S02 PDF 349–349쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u041;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,5
+S02-N052-U042,제6조(중앙행정기관과 지방행정기관 사이의 분쟁),S02 PDF 349–349쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u042;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N052-U043,제7조(국가사무위원회의 직접 조정대상),S02 PDF 349–350쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u043;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,12
+S02-N052-U044,제8조(국가사무위원회의 보충적 조정대상),S02 PDF 350–350쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u044;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,14
+S02-N052-U045,제9조(직접 조정하지 아니하는 사안의 이송),S02 PDF 350–350쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u045;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N052-U046,제10조(조정신청),S02 PDF 350–351쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u046;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,11
+S02-N052-U047,제11조(사무국의 예비검토),S02 PDF 351–351쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u047;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N052-U048,제12조(국가사무위원장 인정),S02 PDF 351–351쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u048;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N052-U049,제13조(위원회 의결에 의한 직접 조정),S02 PDF 351–351쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u049;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N052-U050,제14조(자료제출 및 출석요구),S02 PDF 351–351쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u050;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N052-U051,제15조(조정방식),S02 PDF 351–352쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u051;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,11
+S02-N052-U052,제16조(조정결과의 형식),S02 PDF 352–352쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u052;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,6
+S02-N052-U053,제17조(핵심 조정기관의 1차 조정),S02 PDF 352–352쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u053;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N052-U054,제18조(각료평의회의 2차 및 최종 조정),S02 PDF 352–352쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u054;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N052-U055,제19조(국가사무위원회 상정요청),S02 PDF 352–352쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u055;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N052-U056,제20조(기관별 분쟁조정규정의 정비),S02 PDF 352–352쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u056;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N052-U057,제21조(내각시행규정의 정비),S02 PDF 352–353쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u057;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,8
+S02-N052-U058,제22조(국가사무위원회 사무국의 접수기준 정비),S02 PDF 353–353쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u058;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,8
+S02-N052-U059,제23조(조정결과의 이행),S02 PDF 353–353쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u059;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N052-U060,제24조(이행점검),S02 PDF 353–353쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u060;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,3
+S02-N052-U061,제25조(책임조치),S02 PDF 353–353쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u061;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,10
+S02-N052-U062,제26조(비밀 및 보안),S02 PDF 353–353쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u062;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N052-U063,제27조(다른 규범과의 관계),S02 PDF 354–354쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u063;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,4
+S02-N052-U064,제28조(세부지침),S02 PDF 354–354쪽; 본문,GV,implementation/norms/S02-X004.md#s02-n052-u064;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U065,제1조(시행일),S02 PDF 354–354쪽; 부칙,GV,implementation/norms/S02-X004.md#s02-n052-u065;implementation/semantic/rules/S02-X004.csv,현행 독립 법령의 시행 부칙,원문경로연결/개별판정은 사건별,0
+S02-N052-U066,제2조(계속 중인 분쟁의 처리),S02 PDF 354–354쪽; 부칙,GV,implementation/norms/S02-X004.md#s02-n052-u066;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U067,제3조(내각시행규정의 정비명령),S02 PDF 354–354쪽; 부칙,GV,implementation/norms/S02-X004.md#s02-n052-u067;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U068,제4조(기관별 내부규범의 정비명령),S02 PDF 354–354쪽; 부칙,GV,implementation/norms/S02-X004.md#s02-n052-u068;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U069,제5조(서식 정비),S02 PDF 354–354쪽; 부칙,GV,implementation/norms/S02-X004.md#s02-n052-u069;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U070,<별표 1> 분쟁조정 단계표,S02 PDF 354–355쪽; 별표,GV,implementation/norms/S02-X004.md#s02-n052-u070;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
+S02-N052-U071,<별표 2> 핵심 조정기관별 1차 조정대상,S02 PDF 355–355쪽; 별표,GV,implementation/norms/S02-X004.md#s02-n052-u071;implementation/semantic/rules/S02-X004.csv,현행 독립 법령,원문경로연결/개별판정은 사건별,0
 S02-N053-U001,표제·전문·발령정보,S02 PDF 355–355쪽; 머리말,LI07,life/modules/LI07.md,,원문경로연결/개별판정은 사건별,0
 S02-N053-U002,제1조(목적),S02 PDF 355–355쪽; 본문,LI07,life/modules/LI07.md,,원문경로연결/개별판정은 사건별,0
 S02-N053-U003,제2조(기본원칙),S02 PDF 355–356쪽; 본문,LI07,life/modules/LI07.md,,원문경로연결/개별판정은 사건별,4

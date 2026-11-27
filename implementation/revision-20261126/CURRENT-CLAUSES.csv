@@ -1,17 +1,4 @@
 clause_id,source_unit_id,parent_clause_id,marker,current_norm,canonical_link,rule_id,rule_path,review_status
-S01-N003-U011-C001,S01-N003-U011,,전체시작,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C002,S01-N003-U011,,①,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C003,S01-N003-U011,S01-N003-U011-C002,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C004,S01-N003-U011,S01-N003-U011-C002,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C005,S01-N003-U011,S01-N003-U011-C002,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C006,S01-N003-U011,,②,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C007,S01-N003-U011,S01-N003-U011-C006,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C008,S01-N003-U011,S01-N003-U011-C006,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C009,S01-N003-U011,S01-N003-U011-C006,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C010,S01-N003-U011,,③,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C011,S01-N003-U011,S01-N003-U011-C010,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C012,S01-N003-U011,S01-N003-U011-C010,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
-S01-N003-U011-C013,S01-N003-U011,S01-N003-U011-C010,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
 S01-N003-U030-C001,S01-N003-U030,,전체시작,S01-N003,implementation/norms/S01-N003.md#s01-n003-u030,SEM-S01-N003-U030,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
 S01-N003-U030-C002,S01-N003-U030,,①,S01-N003,implementation/norms/S01-N003.md#s01-n003-u030,SEM-S01-N003-U030,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
 S01-N003-U030-C003,S01-N003-U030,,②,S01-N003,implementation/norms/S01-N003.md#s01-n003-u030,SEM-S01-N003-U030,implementation/semantic/rules/S01-N003.csv,현행 처리 정의 연결
@@ -57,27 +44,6 @@ S01-N017-U003-C003,S01-N017-U003,,②,S01-N017,implementation/norms/S01-N017.md#
 S01-N017-U003-C004,S01-N017-U003,,③,S01-N017,implementation/norms/S01-N017.md#s01-n017-u003,SEM-S01-N017-U003,implementation/semantic/rules/S01-N017.csv,현행 처리 정의 연결
 S01-N017-U020-C001,S01-N017-U020,,전체시작,S01-N017,implementation/norms/S01-N017.md#s01-n017-u020,SEM-S01-N017-U020,implementation/semantic/rules/S01-N017.csv,현행 처리 정의 연결
 S01-N017-U022-C001,S01-N017-U022,,전체시작,S01-N017,implementation/norms/S01-N017.md#s01-n017-u022,SEM-S01-N017-U022,implementation/semantic/rules/S01-N017.csv,현행 처리 정의 연결
-S01-N019-U011-C001,S01-N019-U011,,전체시작,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C002,S01-N019-U011,,①,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C003,S01-N019-U011,S01-N019-U011-C002,1.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C004,S01-N019-U011,S01-N019-U011-C002,2.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C005,S01-N019-U011,S01-N019-U011-C002,3.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C006,S01-N019-U011,,②,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C007,S01-N019-U011,S01-N019-U011-C006,1.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C008,S01-N019-U011,S01-N019-U011-C006,2.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C009,S01-N019-U011,S01-N019-U011-C006,3.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C010,S01-N019-U011,,③,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N019-U011-C011,S01-N019-U011,,④,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,현행 처리 정의 연결
-S01-N020-U008-C001,S01-N020-U008,,전체시작,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C002,S01-N020-U008,,①,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C003,S01-N020-U008,,②,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C004,S01-N020-U008,S01-N020-U008-C003,1.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C005,S01-N020-U008,S01-N020-U008-C003,2.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C006,S01-N020-U008,S01-N020-U008-C003,3.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C007,S01-N020-U008,S01-N020-U008-C003,4.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C008,S01-N020-U008,S01-N020-U008-C003,5.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C009,S01-N020-U008,S01-N020-U008-C003,6.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
-S01-N020-U008-C010,S01-N020-U008,,③,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 처리 정의 연결
 S01-N021-U023-C001,S01-N021-U023,,전체시작,S01-N021,implementation/norms/S01-N021.md#s01-n021-u023,SEM-S01-N021-U023,implementation/semantic/rules/S01-N021.csv,현행 처리 정의 연결
 S01-N021-U023-C002,S01-N021-U023,,①,S01-N021,implementation/norms/S01-N021.md#s01-n021-u023,SEM-S01-N021-U023,implementation/semantic/rules/S01-N021.csv,현행 처리 정의 연결
 S01-N021-U023-C003,S01-N021-U023,,②,S01-N021,implementation/norms/S01-N021.md#s01-n021-u023,SEM-S01-N021-U023,implementation/semantic/rules/S01-N021.csv,현행 처리 정의 연결
@@ -395,25 +361,6 @@ S01-N056-U029-C004,S01-N056-U029,S01-N056-U029-C003,1.,S01-X001,implementation/n
 S01-N056-U029-C005,S01-N056-U029,S01-N056-U029-C003,2.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u029,SEM-S01-N056-U029,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U029-C006,S01-N056-U029,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u029,SEM-S01-N056-U029,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U029-C007,S01-N056-U029,,④,S01-X001,implementation/norms/S01-X001.md#s01-n056-u029,SEM-S01-N056-U029,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U030-C001,S01-N056-U030,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C002,S01-N056-U030,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C003,S01-N056-U030,S01-N056-U030-C002,1.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C004,S01-N056-U030,S01-N056-U030-C002,2.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C005,S01-N056-U030,S01-N056-U030-C002,3.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C006,S01-N056-U030,S01-N056-U030-C002,4.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C007,S01-N056-U030,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C008,S01-N056-U030,S01-N056-U030-C007,1.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C009,S01-N056-U030,S01-N056-U030-C007,2.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C010,S01-N056-U030,S01-N056-U030-C007,3.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C011,S01-N056-U030,S01-N056-U030-C007,4.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C012,S01-N056-U030,S01-N056-U030-C007,5.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C013,S01-N056-U030,S01-N056-U030-C007,6.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C014,S01-N056-U030,S01-N056-U030-C007,7.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C015,S01-N056-U030,S01-N056-U030-C007,8.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C016,S01-N056-U030,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C017,S01-N056-U030,,④,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C018,S01-N056-U030,,⑤,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U030-C019,S01-N056-U030,,⑥,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U031-C001,S01-N056-U031,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u031,SEM-S01-N056-U031,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U031-C002,S01-N056-U031,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u031,SEM-S01-N056-U031,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U031-C003,S01-N056-U031,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u031,SEM-S01-N056-U031,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
@@ -471,10 +418,6 @@ S01-N056-U039-C001,S01-N056-U039,,전체시작,S01-X001,implementation/norms/S01
 S01-N056-U039-C002,S01-N056-U039,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u039,SEM-S01-N056-U039,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U039-C003,S01-N056-U039,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u039,SEM-S01-N056-U039,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U040-C001,S01-N056-U040,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u040,SEM-S01-N056-U040,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U041-C001,S01-N056-U041,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U041-C002,S01-N056-U041,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U041-C003,S01-N056-U041,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U041-C004,S01-N056-U041,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U042-C001,S01-N056-U042,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u042,SEM-S01-N056-U042,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U042-C002,S01-N056-U042,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u042,SEM-S01-N056-U042,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U042-C003,S01-N056-U042,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u042,SEM-S01-N056-U042,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
@@ -483,14 +426,6 @@ S01-N056-U043-C001,S01-N056-U043,,전체시작,S01-X001,implementation/norms/S01
 S01-N056-U043-C002,S01-N056-U043,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u043,SEM-S01-N056-U043,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U043-C003,S01-N056-U043,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u043,SEM-S01-N056-U043,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U043-C004,S01-N056-U043,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u043,SEM-S01-N056-U043,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U044-C001,S01-N056-U044,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U044-C002,S01-N056-U044,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U044-C003,S01-N056-U044,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U044-C004,S01-N056-U044,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U045-C001,S01-N056-U045,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U045-C002,S01-N056-U045,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U045-C003,S01-N056-U045,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
-S01-N056-U045-C004,S01-N056-U045,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U046-C001,S01-N056-U046,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u046,SEM-S01-N056-U046,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U046-C002,S01-N056-U046,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u046,SEM-S01-N056-U046,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U046-C003,S01-N056-U046,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u046,SEM-S01-N056-U046,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
@@ -505,11 +440,6 @@ S01-N056-U049-C001,S01-N056-U049,,전체시작,S01-X001,implementation/norms/S01
 S01-N056-U049-C002,S01-N056-U049,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u049,SEM-S01-N056-U049,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U049-C003,S01-N056-U049,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u049,SEM-S01-N056-U049,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U050-C001,S01-N056-U050,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u050,SEM-S01-N056-U050,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U051-C001,S01-N056-U051,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U051-C002,S01-N056-U051,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U051-C003,S01-N056-U051,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U051-C004,S01-N056-U051,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N056-U051-C005,S01-N056-U051,,④,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S01-N056-U052-C001,S01-N056-U052,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u052,SEM-S01-N056-U052,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U052-C002,S01-N056-U052,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u052,SEM-S01-N056-U052,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
 S01-N056-U052-C003,S01-N056-U052,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u052,SEM-S01-N056-U052,implementation/semantic/rules/S01-X001.csv,현행 처리 정의 연결
@@ -661,11 +591,6 @@ S01-N072-U017-C004,S01-N072-U017,,③,S01-N072,implementation/norms/S01-N072.md#
 S01-N072-U018-C001,S01-N072-U018,,전체시작,S01-N072,implementation/norms/S01-N072.md#s01-n072-u018,SEM-S01-N072-U018,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
 S01-N072-U018-C002,S01-N072-U018,,①,S01-N072,implementation/norms/S01-N072.md#s01-n072-u018,SEM-S01-N072-U018,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
 S01-N072-U018-C003,S01-N072-U018,,②,S01-N072,implementation/norms/S01-N072.md#s01-n072-u018,SEM-S01-N072-U018,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
-S01-N072-U019-C001,S01-N072-U019,,전체시작,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
-S01-N072-U019-C002,S01-N072-U019,,①,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
-S01-N072-U019-C003,S01-N072-U019,,②,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
-S01-N072-U019-C004,S01-N072-U019,,③,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
-S01-N072-U019-C005,S01-N072-U019,,④,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,현행 처리 정의 연결
 S01-N075-U013-C001,S01-N075-U013,,전체시작,S01-N075,implementation/norms/S01-N075.md#s01-n075-u013,SEM-S01-N075-U013,implementation/semantic/rules/S01-N075.csv,현행 처리 정의 연결
 S01-N075-U013-C002,S01-N075-U013,,①,S01-N075,implementation/norms/S01-N075.md#s01-n075-u013,SEM-S01-N075-U013,implementation/semantic/rules/S01-N075.csv,현행 처리 정의 연결
 S01-N075-U013-C003,S01-N075-U013,,②,S01-N075,implementation/norms/S01-N075.md#s01-n075-u013,SEM-S01-N075-U013,implementation/semantic/rules/S01-N075.csv,현행 처리 정의 연결
@@ -774,13 +699,6 @@ S01-N089-U047-C001,S01-N089-U047,,전체시작,S01-X002,implementation/norms/S01
 S01-N089-U047-C002,S01-N089-U047,,①,S01-X002,implementation/norms/S01-X002.md#s01-n089-u047,SEM-S01-N089-U047,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
 S01-N089-U047-C003,S01-N089-U047,,②,S01-X002,implementation/norms/S01-X002.md#s01-n089-u047,SEM-S01-N089-U047,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
 S01-N089-U047-C004,S01-N089-U047,,③,S01-X002,implementation/norms/S01-X002.md#s01-n089-u047,SEM-S01-N089-U047,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
-S01-N089-U048-C001,S01-N089-U048,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u048,SEM-S01-N089-U048,implementation/semantic/rules/S01-X002.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S01-N089-U049-C001,S01-N089-U049,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u049,SEM-S01-N089-U049,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
-S01-N089-U049-C002,S01-N089-U049,,①,S01-X002,implementation/norms/S01-X002.md#s01-n089-u049,SEM-S01-N089-U049,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
-S01-N089-U049-C003,S01-N089-U049,,②,S01-X002,implementation/norms/S01-X002.md#s01-n089-u049,SEM-S01-N089-U049,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
-S01-N089-U050-C001,S01-N089-U050,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u050,SEM-S01-N089-U050,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
-S01-N089-U050-C002,S01-N089-U050,,①,S01-X002,implementation/norms/S01-X002.md#s01-n089-u050,SEM-S01-N089-U050,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
-S01-N089-U050-C003,S01-N089-U050,,②,S01-X002,implementation/norms/S01-X002.md#s01-n089-u050,SEM-S01-N089-U050,implementation/semantic/rules/S01-X002.csv,현행 처리 정의 연결
 S01-N089-U051-C001,S01-N089-U051,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u051,SEM-S01-N089-U051,implementation/semantic/rules/S01-X002.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S02-N022-U013-C001,S02-N022-U013,,전체시작,S02-N022,implementation/norms/S02-N022.md#s02-n022-u013,SEM-S02-N022-U013,implementation/semantic/rules/S02-N022.csv,현행 처리 정의 연결
 S02-N022-U013-C002,S02-N022-U013,,①,S02-N022,implementation/norms/S02-N022.md#s02-n022-u013,SEM-S02-N022-U013,implementation/semantic/rules/S02-N022.csv,현행 처리 정의 연결
@@ -1177,11 +1095,6 @@ S02-N049-U097-C001,S02-N049-U097,,전체시작,S02-X001,implementation/norms/S02
 S02-N049-U098-C001,S02-N049-U098,,전체시작,S02-X001,implementation/norms/S02-X001.md#s02-n049-u098,SEM-S02-N049-U098,implementation/semantic/rules/S02-X001.csv,현행 처리 정의 연결
 S02-N049-U099-C001,S02-N049-U099,,전체시작,S02-X001,implementation/norms/S02-X001.md#s02-n049-u099,SEM-S02-N049-U099,implementation/semantic/rules/S02-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
 S02-N049-U100-C001,S02-N049-U100,,전체시작,S02-X001,implementation/norms/S02-X001.md#s02-n049-u100,SEM-S02-N049-U100,implementation/semantic/rules/S02-X001.csv,문자·상위항·현행 위치 검증; 독립 판단은 원문 대조
-S03-N004-U010-C001,S03-N004-U010,,전체시작,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
-S03-N004-U010-C002,S03-N004-U010,,①,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
-S03-N004-U010-C003,S03-N004-U010,,②,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
-S03-N004-U010-C004,S03-N004-U010,,③,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
-S03-N004-U010-C005,S03-N004-U010,,④,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
 S03-N004-U029-C001,S03-N004-U029,,전체시작,S03-N004,implementation/norms/S03-N004.md#s03-n004-u029,SEM-S03-N004-U029,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
 S03-N004-U029-C002,S03-N004-U029,,①,S03-N004,implementation/norms/S03-N004.md#s03-n004-u029,SEM-S03-N004-U029,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
 S03-N004-U029-C003,S03-N004-U029,,②,S03-N004,implementation/norms/S03-N004.md#s03-n004-u029,SEM-S03-N004-U029,implementation/semantic/rules/S03-N004.csv,현행 처리 정의 연결
@@ -1364,3 +1277,704 @@ S04-N012-U011-C004,S04-N012-U011,,3.,S04-N012,implementation/norms/S04-N012.md#s
 S04-N012-U011-C005,S04-N012-U011,,4.,S04-N012,implementation/norms/S04-N012.md#s04-n012-u011,SEM-S04-N012-U011,implementation/semantic/rules/S04-N012.csv,현행 처리 정의 연결
 S04-N012-U011-C006,S04-N012-U011,,5.,S04-N012,implementation/norms/S04-N012.md#s04-n012-u011,SEM-S04-N012-U011,implementation/semantic/rules/S04-N012.csv,현행 처리 정의 연결
 S04-N012-U011-C007,S04-N012-U011,,6.,S04-N012,implementation/norms/S04-N012.md#s04-n012-u011,SEM-S04-N012-U011,implementation/semantic/rules/S04-N012.csv,현행 처리 정의 연결
+S02-N040-U067-C001,S02-N040-U067,,전체시작,S02-N040,implementation/norms/S02-N040.md#s02-n040-u067,SEM-S02-N040-U067,implementation/semantic/rules/S02-N040.csv,현행 독립 문서 및 처리 정의
+S02-N040-U068-C001,S02-N040-U068,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u068,SEM-S02-N040-U068,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U069-C001,S02-N040-U069,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u069,SEM-S02-N040-U069,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U069-C002,S02-N040-U069,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u069,SEM-S02-N040-U069,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U069-C003,S02-N040-U069,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u069,SEM-S02-N040-U069,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U069-C004,S02-N040-U069,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u069,SEM-S02-N040-U069,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U069-C005,S02-N040-U069,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u069,SEM-S02-N040-U069,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U070-C001,S02-N040-U070,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u070,SEM-S02-N040-U070,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U070-C002,S02-N040-U070,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u070,SEM-S02-N040-U070,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U070-C003,S02-N040-U070,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u070,SEM-S02-N040-U070,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U070-C004,S02-N040-U070,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u070,SEM-S02-N040-U070,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U071-C001,S02-N040-U071,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u071,SEM-S02-N040-U071,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U071-C002,S02-N040-U071,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u071,SEM-S02-N040-U071,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U071-C003,S02-N040-U071,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u071,SEM-S02-N040-U071,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U071-C004,S02-N040-U071,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u071,SEM-S02-N040-U071,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U071-C005,S02-N040-U071,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u071,SEM-S02-N040-U071,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C001,S02-N040-U072,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C002,S02-N040-U072,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C003,S02-N040-U072,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C004,S02-N040-U072,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C005,S02-N040-U072,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C006,S02-N040-U072,,⑤,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C007,S02-N040-U072,,⑥,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U072-C008,S02-N040-U072,,⑦,S02-X002,implementation/norms/S02-X002.md#s02-n040-u072,SEM-S02-N040-U072,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U073-C001,S02-N040-U073,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u073,SEM-S02-N040-U073,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U073-C002,S02-N040-U073,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u073,SEM-S02-N040-U073,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U073-C003,S02-N040-U073,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u073,SEM-S02-N040-U073,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C001,S02-N040-U074,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C002,S02-N040-U074,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C003,S02-N040-U074,S02-N040-U074-C002,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C004,S02-N040-U074,S02-N040-U074-C002,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C005,S02-N040-U074,S02-N040-U074-C002,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C006,S02-N040-U074,S02-N040-U074-C002,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C007,S02-N040-U074,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U074-C008,S02-N040-U074,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u074,SEM-S02-N040-U074,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C001,S02-N040-U075,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C002,S02-N040-U075,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C003,S02-N040-U075,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C004,S02-N040-U075,S02-N040-U075-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C005,S02-N040-U075,S02-N040-U075-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C006,S02-N040-U075,S02-N040-U075-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C007,S02-N040-U075,S02-N040-U075-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C008,S02-N040-U075,S02-N040-U075-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C009,S02-N040-U075,S02-N040-U075-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U075-C010,S02-N040-U075,S02-N040-U075-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u075,SEM-S02-N040-U075,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C001,S02-N040-U076,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C002,S02-N040-U076,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C003,S02-N040-U076,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C004,S02-N040-U076,S02-N040-U076-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C005,S02-N040-U076,S02-N040-U076-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C006,S02-N040-U076,S02-N040-U076-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C007,S02-N040-U076,S02-N040-U076-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C008,S02-N040-U076,S02-N040-U076-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C009,S02-N040-U076,S02-N040-U076-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C010,S02-N040-U076,S02-N040-U076-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U076-C011,S02-N040-U076,S02-N040-U076-C003,8.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u076,SEM-S02-N040-U076,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C001,S02-N040-U077,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C002,S02-N040-U077,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C003,S02-N040-U077,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C004,S02-N040-U077,S02-N040-U077-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C005,S02-N040-U077,S02-N040-U077-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C006,S02-N040-U077,S02-N040-U077-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C007,S02-N040-U077,S02-N040-U077-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C008,S02-N040-U077,S02-N040-U077-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C009,S02-N040-U077,S02-N040-U077-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C010,S02-N040-U077,S02-N040-U077-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U077-C011,S02-N040-U077,S02-N040-U077-C003,8.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u077,SEM-S02-N040-U077,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C001,S02-N040-U078,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C002,S02-N040-U078,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C003,S02-N040-U078,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C004,S02-N040-U078,S02-N040-U078-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C005,S02-N040-U078,S02-N040-U078-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C006,S02-N040-U078,S02-N040-U078-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C007,S02-N040-U078,S02-N040-U078-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C008,S02-N040-U078,S02-N040-U078-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U078-C009,S02-N040-U078,S02-N040-U078-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u078,SEM-S02-N040-U078,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C001,S02-N040-U079,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C002,S02-N040-U079,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C003,S02-N040-U079,S02-N040-U079-C002,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C004,S02-N040-U079,S02-N040-U079-C002,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C005,S02-N040-U079,S02-N040-U079-C002,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C006,S02-N040-U079,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U079-C007,S02-N040-U079,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u079,SEM-S02-N040-U079,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U080-C001,S02-N040-U080,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u080,SEM-S02-N040-U080,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U080-C002,S02-N040-U080,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u080,SEM-S02-N040-U080,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U080-C003,S02-N040-U080,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u080,SEM-S02-N040-U080,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C001,S02-N040-U081,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C002,S02-N040-U081,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C003,S02-N040-U081,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C004,S02-N040-U081,S02-N040-U081-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C005,S02-N040-U081,S02-N040-U081-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C006,S02-N040-U081,S02-N040-U081-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C007,S02-N040-U081,S02-N040-U081-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C008,S02-N040-U081,S02-N040-U081-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C009,S02-N040-U081,S02-N040-U081-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C010,S02-N040-U081,S02-N040-U081-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U081-C011,S02-N040-U081,S02-N040-U081-C003,8.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u081,SEM-S02-N040-U081,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C001,S02-N040-U082,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C002,S02-N040-U082,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C003,S02-N040-U082,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C004,S02-N040-U082,S02-N040-U082-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C005,S02-N040-U082,S02-N040-U082-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C006,S02-N040-U082,S02-N040-U082-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C007,S02-N040-U082,S02-N040-U082-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C008,S02-N040-U082,S02-N040-U082-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C009,S02-N040-U082,S02-N040-U082-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U082-C010,S02-N040-U082,S02-N040-U082-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u082,SEM-S02-N040-U082,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C001,S02-N040-U083,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C002,S02-N040-U083,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C003,S02-N040-U083,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C004,S02-N040-U083,S02-N040-U083-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C005,S02-N040-U083,S02-N040-U083-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C006,S02-N040-U083,S02-N040-U083-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C007,S02-N040-U083,S02-N040-U083-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C008,S02-N040-U083,S02-N040-U083-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C009,S02-N040-U083,S02-N040-U083-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U083-C010,S02-N040-U083,S02-N040-U083-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u083,SEM-S02-N040-U083,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C001,S02-N040-U084,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C002,S02-N040-U084,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C003,S02-N040-U084,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C004,S02-N040-U084,S02-N040-U084-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C005,S02-N040-U084,S02-N040-U084-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C006,S02-N040-U084,S02-N040-U084-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C007,S02-N040-U084,S02-N040-U084-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C008,S02-N040-U084,S02-N040-U084-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C009,S02-N040-U084,S02-N040-U084-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U084-C010,S02-N040-U084,S02-N040-U084-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u084,SEM-S02-N040-U084,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U085-C001,S02-N040-U085,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u085,SEM-S02-N040-U085,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U085-C002,S02-N040-U085,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u085,SEM-S02-N040-U085,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U085-C003,S02-N040-U085,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u085,SEM-S02-N040-U085,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C001,S02-N040-U086,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C002,S02-N040-U086,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C003,S02-N040-U086,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C004,S02-N040-U086,S02-N040-U086-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C005,S02-N040-U086,S02-N040-U086-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C006,S02-N040-U086,S02-N040-U086-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C007,S02-N040-U086,S02-N040-U086-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C008,S02-N040-U086,S02-N040-U086-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C009,S02-N040-U086,S02-N040-U086-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U086-C010,S02-N040-U086,S02-N040-U086-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u086,SEM-S02-N040-U086,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C001,S02-N040-U087,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C002,S02-N040-U087,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C003,S02-N040-U087,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C004,S02-N040-U087,S02-N040-U087-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C005,S02-N040-U087,S02-N040-U087-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C006,S02-N040-U087,S02-N040-U087-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C007,S02-N040-U087,S02-N040-U087-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C008,S02-N040-U087,S02-N040-U087-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C009,S02-N040-U087,S02-N040-U087-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U087-C010,S02-N040-U087,S02-N040-U087-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u087,SEM-S02-N040-U087,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C001,S02-N040-U088,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C002,S02-N040-U088,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C003,S02-N040-U088,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C004,S02-N040-U088,S02-N040-U088-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C005,S02-N040-U088,S02-N040-U088-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C006,S02-N040-U088,S02-N040-U088-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C007,S02-N040-U088,S02-N040-U088-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C008,S02-N040-U088,S02-N040-U088-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C009,S02-N040-U088,S02-N040-U088-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U088-C010,S02-N040-U088,S02-N040-U088-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u088,SEM-S02-N040-U088,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C001,S02-N040-U089,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C002,S02-N040-U089,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C003,S02-N040-U089,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C004,S02-N040-U089,S02-N040-U089-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C005,S02-N040-U089,S02-N040-U089-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C006,S02-N040-U089,S02-N040-U089-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C007,S02-N040-U089,S02-N040-U089-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C008,S02-N040-U089,S02-N040-U089-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C009,S02-N040-U089,S02-N040-U089-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U089-C010,S02-N040-U089,S02-N040-U089-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u089,SEM-S02-N040-U089,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U090-C001,S02-N040-U090,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u090,SEM-S02-N040-U090,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U090-C002,S02-N040-U090,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u090,SEM-S02-N040-U090,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U090-C003,S02-N040-U090,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u090,SEM-S02-N040-U090,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C001,S02-N040-U091,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C002,S02-N040-U091,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C003,S02-N040-U091,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C004,S02-N040-U091,S02-N040-U091-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C005,S02-N040-U091,S02-N040-U091-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C006,S02-N040-U091,S02-N040-U091-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C007,S02-N040-U091,S02-N040-U091-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C008,S02-N040-U091,S02-N040-U091-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C009,S02-N040-U091,S02-N040-U091-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U091-C010,S02-N040-U091,S02-N040-U091-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u091,SEM-S02-N040-U091,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C001,S02-N040-U092,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C002,S02-N040-U092,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C003,S02-N040-U092,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C004,S02-N040-U092,S02-N040-U092-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C005,S02-N040-U092,S02-N040-U092-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C006,S02-N040-U092,S02-N040-U092-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C007,S02-N040-U092,S02-N040-U092-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C008,S02-N040-U092,S02-N040-U092-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C009,S02-N040-U092,S02-N040-U092-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U092-C010,S02-N040-U092,S02-N040-U092-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u092,SEM-S02-N040-U092,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C001,S02-N040-U093,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C002,S02-N040-U093,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C003,S02-N040-U093,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C004,S02-N040-U093,S02-N040-U093-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C005,S02-N040-U093,S02-N040-U093-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C006,S02-N040-U093,S02-N040-U093-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C007,S02-N040-U093,S02-N040-U093-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C008,S02-N040-U093,S02-N040-U093-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C009,S02-N040-U093,S02-N040-U093-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U093-C010,S02-N040-U093,S02-N040-U093-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u093,SEM-S02-N040-U093,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C001,S02-N040-U094,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C002,S02-N040-U094,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C003,S02-N040-U094,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C004,S02-N040-U094,S02-N040-U094-C003,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C005,S02-N040-U094,S02-N040-U094-C003,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C006,S02-N040-U094,S02-N040-U094-C003,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C007,S02-N040-U094,S02-N040-U094-C003,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C008,S02-N040-U094,S02-N040-U094-C003,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C009,S02-N040-U094,S02-N040-U094-C003,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C010,S02-N040-U094,S02-N040-U094-C003,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U094-C011,S02-N040-U094,S02-N040-U094-C003,8.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u094,SEM-S02-N040-U094,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U095-C001,S02-N040-U095,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u095,SEM-S02-N040-U095,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U095-C002,S02-N040-U095,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u095,SEM-S02-N040-U095,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U095-C003,S02-N040-U095,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u095,SEM-S02-N040-U095,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U095-C004,S02-N040-U095,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u095,SEM-S02-N040-U095,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U095-C005,S02-N040-U095,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u095,SEM-S02-N040-U095,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U096-C001,S02-N040-U096,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u096,SEM-S02-N040-U096,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U096-C002,S02-N040-U096,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u096,SEM-S02-N040-U096,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U096-C003,S02-N040-U096,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u096,SEM-S02-N040-U096,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U096-C004,S02-N040-U096,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u096,SEM-S02-N040-U096,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U096-C005,S02-N040-U096,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u096,SEM-S02-N040-U096,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U097-C001,S02-N040-U097,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u097,SEM-S02-N040-U097,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U097-C002,S02-N040-U097,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u097,SEM-S02-N040-U097,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U097-C003,S02-N040-U097,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u097,SEM-S02-N040-U097,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U097-C004,S02-N040-U097,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u097,SEM-S02-N040-U097,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U097-C005,S02-N040-U097,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u097,SEM-S02-N040-U097,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U098-C001,S02-N040-U098,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u098,SEM-S02-N040-U098,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U098-C002,S02-N040-U098,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u098,SEM-S02-N040-U098,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U098-C003,S02-N040-U098,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u098,SEM-S02-N040-U098,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U098-C004,S02-N040-U098,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u098,SEM-S02-N040-U098,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U098-C005,S02-N040-U098,,④,S02-X002,implementation/norms/S02-X002.md#s02-n040-u098,SEM-S02-N040-U098,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C001,S02-N040-U099,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C002,S02-N040-U099,,1.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C003,S02-N040-U099,,2.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C004,S02-N040-U099,,3.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C005,S02-N040-U099,,4.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C006,S02-N040-U099,,5.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C007,S02-N040-U099,,6.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C008,S02-N040-U099,,7.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U099-C009,S02-N040-U099,,8.,S02-X002,implementation/norms/S02-X002.md#s02-n040-u099,SEM-S02-N040-U099,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U100-C001,S02-N040-U100,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u100,SEM-S02-N040-U100,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U100-C002,S02-N040-U100,,①,S02-X002,implementation/norms/S02-X002.md#s02-n040-u100,SEM-S02-N040-U100,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U100-C003,S02-N040-U100,,②,S02-X002,implementation/norms/S02-X002.md#s02-n040-u100,SEM-S02-N040-U100,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U100-C004,S02-N040-U100,,③,S02-X002,implementation/norms/S02-X002.md#s02-n040-u100,SEM-S02-N040-U100,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U101-C001,S02-N040-U101,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u101,SEM-S02-N040-U101,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U102-C001,S02-N040-U102,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u102,SEM-S02-N040-U102,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U103-C001,S02-N040-U103,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u103,SEM-S02-N040-U103,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U104-C001,S02-N040-U104,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u104,SEM-S02-N040-U104,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U105-C001,S02-N040-U105,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u105,SEM-S02-N040-U105,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N040-U106-C001,S02-N040-U106,,전체시작,S02-X002,implementation/norms/S02-X002.md#s02-n040-u106,SEM-S02-N040-U106,implementation/semantic/rules/S02-X002.csv,현행 독립 문서 및 처리 정의
+S02-N041-U016-C001,S02-N041-U016,,전체시작,S02-N041,implementation/norms/S02-N041.md#s02-n041-u016,SEM-S02-N041-U016,implementation/semantic/rules/S02-N041.csv,현행 독립 문서 및 처리 정의
+S02-N041-U017-C001,S02-N041-U017,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u017,SEM-S02-N041-U017,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U018-C001,S02-N041-U018,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u018,SEM-S02-N041-U018,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U019-C001,S02-N041-U019,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u019,SEM-S02-N041-U019,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U020-C001,S02-N041-U020,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u020,SEM-S02-N041-U020,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U021-C001,S02-N041-U021,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u021,SEM-S02-N041-U021,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U022-C001,S02-N041-U022,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u022,SEM-S02-N041-U022,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U022-C002,S02-N041-U022,,1.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u022,SEM-S02-N041-U022,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U022-C003,S02-N041-U022,,2.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u022,SEM-S02-N041-U022,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U022-C004,S02-N041-U022,,3.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u022,SEM-S02-N041-U022,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U023-C001,S02-N041-U023,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u023,SEM-S02-N041-U023,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U024-C001,S02-N041-U024,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u024,SEM-S02-N041-U024,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U025-C001,S02-N041-U025,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u025,SEM-S02-N041-U025,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U025-C002,S02-N041-U025,,4.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u025,SEM-S02-N041-U025,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U026-C001,S02-N041-U026,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u026,SEM-S02-N041-U026,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U027-C001,S02-N041-U027,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u027,SEM-S02-N041-U027,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U027-C002,S02-N041-U027,,1.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u027,SEM-S02-N041-U027,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U027-C003,S02-N041-U027,,2.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u027,SEM-S02-N041-U027,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U027-C004,S02-N041-U027,,3.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u027,SEM-S02-N041-U027,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U027-C005,S02-N041-U027,,4.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u027,SEM-S02-N041-U027,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U027-C006,S02-N041-U027,,5.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u027,SEM-S02-N041-U027,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U028-C001,S02-N041-U028,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u028,SEM-S02-N041-U028,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U029-C001,S02-N041-U029,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u029,SEM-S02-N041-U029,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U029-C002,S02-N041-U029,,1.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u029,SEM-S02-N041-U029,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U029-C003,S02-N041-U029,,2.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u029,SEM-S02-N041-U029,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U029-C004,S02-N041-U029,,3.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u029,SEM-S02-N041-U029,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U029-C005,S02-N041-U029,,4.,S02-X003,implementation/norms/S02-X003.md#s02-n041-u029,SEM-S02-N041-U029,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N041-U030-C001,S02-N041-U030,,전체시작,S02-X003,implementation/norms/S02-X003.md#s02-n041-u030,SEM-S02-N041-U030,implementation/semantic/rules/S02-X003.csv,현행 독립 문서 및 처리 정의
+S02-N052-U036-C001,S02-N052-U036,,전체시작,S02-N052,implementation/norms/S02-N052.md#s02-n052-u036,SEM-S02-N052-U036,implementation/semantic/rules/S02-N052.csv,현행 독립 문서 및 처리 정의
+S02-N052-U037-C001,S02-N052-U037,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u037,SEM-S02-N052-U037,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U038-C001,S02-N052-U038,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u038,SEM-S02-N052-U038,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U038-C002,S02-N052-U038,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u038,SEM-S02-N052-U038,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U038-C003,S02-N052-U038,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u038,SEM-S02-N052-U038,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U038-C004,S02-N052-U038,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u038,SEM-S02-N052-U038,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U038-C005,S02-N052-U038,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u038,SEM-S02-N052-U038,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U038-C006,S02-N052-U038,,⑤,S02-X004,implementation/norms/S02-X004.md#s02-n052-u038,SEM-S02-N052-U038,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C001,S02-N052-U039,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C002,S02-N052-U039,,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C003,S02-N052-U039,,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C004,S02-N052-U039,,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C005,S02-N052-U039,,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C006,S02-N052-U039,,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U039-C007,S02-N052-U039,,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u039,SEM-S02-N052-U039,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C001,S02-N052-U040,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C002,S02-N052-U040,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C003,S02-N052-U040,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C004,S02-N052-U040,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C005,S02-N052-U040,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C006,S02-N052-U040,,⑤,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U040-C007,S02-N052-U040,,⑥,S02-X004,implementation/norms/S02-X004.md#s02-n052-u040,SEM-S02-N052-U040,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U041-C001,S02-N052-U041,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u041,SEM-S02-N052-U041,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U041-C002,S02-N052-U041,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u041,SEM-S02-N052-U041,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U041-C003,S02-N052-U041,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u041,SEM-S02-N052-U041,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U041-C004,S02-N052-U041,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u041,SEM-S02-N052-U041,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U041-C005,S02-N052-U041,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u041,SEM-S02-N052-U041,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U041-C006,S02-N052-U041,,⑤,S02-X004,implementation/norms/S02-X004.md#s02-n052-u041,SEM-S02-N052-U041,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U042-C001,S02-N052-U042,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u042,SEM-S02-N052-U042,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U042-C002,S02-N052-U042,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u042,SEM-S02-N052-U042,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U042-C003,S02-N052-U042,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u042,SEM-S02-N052-U042,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U042-C004,S02-N052-U042,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u042,SEM-S02-N052-U042,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C001,S02-N052-U043,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C002,S02-N052-U043,,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C003,S02-N052-U043,,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C004,S02-N052-U043,,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C005,S02-N052-U043,,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C006,S02-N052-U043,,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C007,S02-N052-U043,,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C008,S02-N052-U043,,7.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C009,S02-N052-U043,,8.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C010,S02-N052-U043,,9.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C011,S02-N052-U043,,10.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C012,S02-N052-U043,,11.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U043-C013,S02-N052-U043,,12.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u043,SEM-S02-N052-U043,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C001,S02-N052-U044,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C002,S02-N052-U044,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C003,S02-N052-U044,S02-N052-U044-C002,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C004,S02-N052-U044,S02-N052-U044-C002,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C005,S02-N052-U044,S02-N052-U044-C002,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C006,S02-N052-U044,S02-N052-U044-C002,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C007,S02-N052-U044,S02-N052-U044-C002,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C008,S02-N052-U044,S02-N052-U044-C002,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C009,S02-N052-U044,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C010,S02-N052-U044,S02-N052-U044-C009,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C011,S02-N052-U044,S02-N052-U044-C009,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C012,S02-N052-U044,S02-N052-U044-C009,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C013,S02-N052-U044,S02-N052-U044-C009,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C014,S02-N052-U044,S02-N052-U044-C009,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U044-C015,S02-N052-U044,S02-N052-U044-C009,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u044,SEM-S02-N052-U044,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U045-C001,S02-N052-U045,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u045,SEM-S02-N052-U045,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U045-C002,S02-N052-U045,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u045,SEM-S02-N052-U045,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U045-C003,S02-N052-U045,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u045,SEM-S02-N052-U045,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U045-C004,S02-N052-U045,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u045,SEM-S02-N052-U045,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U045-C005,S02-N052-U045,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u045,SEM-S02-N052-U045,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C001,S02-N052-U046,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C002,S02-N052-U046,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C003,S02-N052-U046,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C004,S02-N052-U046,S02-N052-U046-C003,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C005,S02-N052-U046,S02-N052-U046-C003,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C006,S02-N052-U046,S02-N052-U046-C003,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C007,S02-N052-U046,S02-N052-U046-C003,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C008,S02-N052-U046,S02-N052-U046-C003,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C009,S02-N052-U046,S02-N052-U046-C003,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C010,S02-N052-U046,S02-N052-U046-C003,7.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C011,S02-N052-U046,S02-N052-U046-C003,8.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U046-C012,S02-N052-U046,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u046,SEM-S02-N052-U046,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C001,S02-N052-U047,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C002,S02-N052-U047,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C003,S02-N052-U047,S02-N052-U047-C002,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C004,S02-N052-U047,S02-N052-U047-C002,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C005,S02-N052-U047,S02-N052-U047-C002,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C006,S02-N052-U047,S02-N052-U047-C002,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C007,S02-N052-U047,S02-N052-U047-C002,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C008,S02-N052-U047,S02-N052-U047-C002,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C009,S02-N052-U047,S02-N052-U047-C002,7.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C010,S02-N052-U047,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U047-C011,S02-N052-U047,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u047,SEM-S02-N052-U047,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C001,S02-N052-U048,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C002,S02-N052-U048,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C003,S02-N052-U048,S02-N052-U048-C002,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C004,S02-N052-U048,S02-N052-U048-C002,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C005,S02-N052-U048,S02-N052-U048-C002,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C006,S02-N052-U048,S02-N052-U048-C002,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C007,S02-N052-U048,S02-N052-U048-C002,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C008,S02-N052-U048,S02-N052-U048-C002,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C009,S02-N052-U048,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C010,S02-N052-U048,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U048-C011,S02-N052-U048,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u048,SEM-S02-N052-U048,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U049-C001,S02-N052-U049,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u049,SEM-S02-N052-U049,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U049-C002,S02-N052-U049,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u049,SEM-S02-N052-U049,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U049-C003,S02-N052-U049,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u049,SEM-S02-N052-U049,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U049-C004,S02-N052-U049,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u049,SEM-S02-N052-U049,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U050-C001,S02-N052-U050,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u050,SEM-S02-N052-U050,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U050-C002,S02-N052-U050,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u050,SEM-S02-N052-U050,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U050-C003,S02-N052-U050,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u050,SEM-S02-N052-U050,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U050-C004,S02-N052-U050,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u050,SEM-S02-N052-U050,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U050-C005,S02-N052-U050,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u050,SEM-S02-N052-U050,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C001,S02-N052-U051,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C002,S02-N052-U051,,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C003,S02-N052-U051,,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C004,S02-N052-U051,,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C005,S02-N052-U051,,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C006,S02-N052-U051,,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C007,S02-N052-U051,,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C008,S02-N052-U051,,7.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C009,S02-N052-U051,,8.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C010,S02-N052-U051,,9.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C011,S02-N052-U051,,10.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U051-C012,S02-N052-U051,,11.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u051,SEM-S02-N052-U051,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C001,S02-N052-U052,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C002,S02-N052-U052,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C003,S02-N052-U052,S02-N052-U052-C002,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C004,S02-N052-U052,S02-N052-U052-C002,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C005,S02-N052-U052,S02-N052-U052-C002,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C006,S02-N052-U052,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U052-C007,S02-N052-U052,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u052,SEM-S02-N052-U052,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C001,S02-N052-U053,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C002,S02-N052-U053,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C003,S02-N052-U053,S02-N052-U053-C002,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C004,S02-N052-U053,S02-N052-U053-C002,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C005,S02-N052-U053,S02-N052-U053-C002,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C006,S02-N052-U053,S02-N052-U053-C002,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C007,S02-N052-U053,S02-N052-U053-C002,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C008,S02-N052-U053,S02-N052-U053-C002,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C009,S02-N052-U053,S02-N052-U053-C002,7.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C010,S02-N052-U053,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U053-C011,S02-N052-U053,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u053,SEM-S02-N052-U053,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U054-C001,S02-N052-U054,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u054,SEM-S02-N052-U054,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U054-C002,S02-N052-U054,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u054,SEM-S02-N052-U054,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U054-C003,S02-N052-U054,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u054,SEM-S02-N052-U054,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U054-C004,S02-N052-U054,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u054,SEM-S02-N052-U054,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U054-C005,S02-N052-U054,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u054,SEM-S02-N052-U054,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U055-C001,S02-N052-U055,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u055,SEM-S02-N052-U055,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U055-C002,S02-N052-U055,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u055,SEM-S02-N052-U055,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U055-C003,S02-N052-U055,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u055,SEM-S02-N052-U055,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U055-C004,S02-N052-U055,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u055,SEM-S02-N052-U055,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U056-C001,S02-N052-U056,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u056,SEM-S02-N052-U056,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U056-C002,S02-N052-U056,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u056,SEM-S02-N052-U056,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U056-C003,S02-N052-U056,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u056,SEM-S02-N052-U056,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U056-C004,S02-N052-U056,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u056,SEM-S02-N052-U056,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C001,S02-N052-U057,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C002,S02-N052-U057,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C003,S02-N052-U057,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C004,S02-N052-U057,S02-N052-U057-C003,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C005,S02-N052-U057,S02-N052-U057-C003,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C006,S02-N052-U057,S02-N052-U057-C003,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C007,S02-N052-U057,S02-N052-U057-C003,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C008,S02-N052-U057,S02-N052-U057-C003,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U057-C009,S02-N052-U057,S02-N052-U057-C003,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u057,SEM-S02-N052-U057,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C001,S02-N052-U058,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C002,S02-N052-U058,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C003,S02-N052-U058,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C004,S02-N052-U058,S02-N052-U058-C003,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C005,S02-N052-U058,S02-N052-U058-C003,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C006,S02-N052-U058,S02-N052-U058-C003,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C007,S02-N052-U058,S02-N052-U058-C003,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C008,S02-N052-U058,S02-N052-U058-C003,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U058-C009,S02-N052-U058,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u058,SEM-S02-N052-U058,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U059-C001,S02-N052-U059,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u059,SEM-S02-N052-U059,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U059-C002,S02-N052-U059,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u059,SEM-S02-N052-U059,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U059-C003,S02-N052-U059,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u059,SEM-S02-N052-U059,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U059-C004,S02-N052-U059,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u059,SEM-S02-N052-U059,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U060-C001,S02-N052-U060,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u060,SEM-S02-N052-U060,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U060-C002,S02-N052-U060,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u060,SEM-S02-N052-U060,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U060-C003,S02-N052-U060,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u060,SEM-S02-N052-U060,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U060-C004,S02-N052-U060,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u060,SEM-S02-N052-U060,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C001,S02-N052-U061,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C002,S02-N052-U061,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C003,S02-N052-U061,S02-N052-U061-C002,1.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C004,S02-N052-U061,S02-N052-U061-C002,2.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C005,S02-N052-U061,S02-N052-U061-C002,3.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C006,S02-N052-U061,S02-N052-U061-C002,4.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C007,S02-N052-U061,S02-N052-U061-C002,5.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C008,S02-N052-U061,S02-N052-U061-C002,6.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C009,S02-N052-U061,S02-N052-U061-C002,7.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C010,S02-N052-U061,S02-N052-U061-C002,8.,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U061-C011,S02-N052-U061,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u061,SEM-S02-N052-U061,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U062-C001,S02-N052-U062,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u062,SEM-S02-N052-U062,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U062-C002,S02-N052-U062,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u062,SEM-S02-N052-U062,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U062-C003,S02-N052-U062,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u062,SEM-S02-N052-U062,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U062-C004,S02-N052-U062,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u062,SEM-S02-N052-U062,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U063-C001,S02-N052-U063,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u063,SEM-S02-N052-U063,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U063-C002,S02-N052-U063,,①,S02-X004,implementation/norms/S02-X004.md#s02-n052-u063,SEM-S02-N052-U063,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U063-C003,S02-N052-U063,,②,S02-X004,implementation/norms/S02-X004.md#s02-n052-u063,SEM-S02-N052-U063,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U063-C004,S02-N052-U063,,③,S02-X004,implementation/norms/S02-X004.md#s02-n052-u063,SEM-S02-N052-U063,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U063-C005,S02-N052-U063,,④,S02-X004,implementation/norms/S02-X004.md#s02-n052-u063,SEM-S02-N052-U063,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U064-C001,S02-N052-U064,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u064,SEM-S02-N052-U064,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U065-C001,S02-N052-U065,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u065,SEM-S02-N052-U065,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U066-C001,S02-N052-U066,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u066,SEM-S02-N052-U066,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U067-C001,S02-N052-U067,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u067,SEM-S02-N052-U067,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U068-C001,S02-N052-U068,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u068,SEM-S02-N052-U068,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U069-C001,S02-N052-U069,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u069,SEM-S02-N052-U069,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U070-C001,S02-N052-U070,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u070,SEM-S02-N052-U070,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S02-N052-U071-C001,S02-N052-U071,,전체시작,S02-X004,implementation/norms/S02-X004.md#s02-n052-u071,SEM-S02-N052-U071,implementation/semantic/rules/S02-X004.csv,현행 독립 문서 및 처리 정의
+S01-N002-U029-C001,S01-N002-U029,,전체시작,S01-N002,implementation/norms/S01-N002.md#s01-n002-u029,SEM-S01-N002-U029,implementation/semantic/rules/S01-N002.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N002-U029-C002,S01-N002-U029,,①,S01-N002,implementation/norms/S01-N002.md#s01-n002-u029,SEM-S01-N002-U029,implementation/semantic/rules/S01-N002.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N002-U029-C003,S01-N002-U029,,②,S01-N002,implementation/norms/S01-N002.md#s01-n002-u029,SEM-S01-N002-U029,implementation/semantic/rules/S01-N002.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N002-U029-C004,S01-N002-U029,,③,S01-N002,implementation/norms/S01-N002.md#s01-n002-u029,SEM-S01-N002-U029,implementation/semantic/rules/S01-N002.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N002-U029-C005,S01-N002-U029,,④,S01-N002,implementation/norms/S01-N002.md#s01-n002-u029,SEM-S01-N002-U029,implementation/semantic/rules/S01-N002.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C001,S01-N003-U011,,전체시작,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C002,S01-N003-U011,,①,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C003,S01-N003-U011,S01-N003-U011-C002,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C004,S01-N003-U011,S01-N003-U011-C002,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C005,S01-N003-U011,S01-N003-U011-C002,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C006,S01-N003-U011,,②,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C007,S01-N003-U011,S01-N003-U011-C006,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C008,S01-N003-U011,S01-N003-U011-C006,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C009,S01-N003-U011,S01-N003-U011-C006,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C010,S01-N003-U011,,③,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C011,S01-N003-U011,S01-N003-U011-C010,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C012,S01-N003-U011,S01-N003-U011-C010,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N003-U011-C013,S01-N003-U011,S01-N003-U011-C010,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u011,SEM-S01-N003-U011,implementation/semantic/rules/S01-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N012-U049-C001,S01-N012-U049,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u049,SEM-S01-N012-U049,implementation/semantic/rules/S01-N012.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N012-U049-C002,S01-N012-U049,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u049,SEM-S01-N012-U049,implementation/semantic/rules/S01-N012.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N012-U049-C003,S01-N012-U049,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u049,SEM-S01-N012-U049,implementation/semantic/rules/S01-N012.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C001,S01-N019-U011,,전체시작,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C002,S01-N019-U011,,①,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C003,S01-N019-U011,S01-N019-U011-C002,1.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C004,S01-N019-U011,S01-N019-U011-C002,2.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C005,S01-N019-U011,S01-N019-U011-C002,3.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C006,S01-N019-U011,,②,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,사용자 확정 자구 · 아니 된다
+S01-N019-U011-C007,S01-N019-U011,S01-N019-U011-C006,1.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C008,S01-N019-U011,S01-N019-U011-C006,2.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C009,S01-N019-U011,S01-N019-U011-C006,3.,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N019-U011-C010,S01-N019-U011,,③,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,사용자 확정 자구 · 아니 된다
+S01-N019-U011-C011,S01-N019-U011,,④,S01-N019,implementation/norms/S01-N019.md#s01-n019-u011,SEM-S01-N019-U011,implementation/semantic/rules/S01-N019.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N020-U033-C001,S01-N020-U033,,전체시작,S01-N020,implementation/norms/S01-N020.md#s01-n020-u033,SEM-S01-N020-U033,implementation/semantic/rules/S01-N020.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N020-U033-C002,S01-N020-U033,,①,S01-N020,implementation/norms/S01-N020.md#s01-n020-u033,SEM-S01-N020-U033,implementation/semantic/rules/S01-N020.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N020-U033-C003,S01-N020-U033,,②,S01-N020,implementation/norms/S01-N020.md#s01-n020-u033,SEM-S01-N020-U033,implementation/semantic/rules/S01-N020.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N020-U033-C004,S01-N020-U033,,③,S01-N020,implementation/norms/S01-N020.md#s01-n020-u033,SEM-S01-N020-U033,implementation/semantic/rules/S01-N020.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N089-U048-C001,S01-N089-U048,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u048,SEM-S01-N089-U048,implementation/semantic/rules/S01-X002.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C001,S01-N056-U030,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C002,S01-N056-U030,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C003,S01-N056-U030,S01-N056-U030-C002,1.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C004,S01-N056-U030,S01-N056-U030-C002,2.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C005,S01-N056-U030,S01-N056-U030-C002,3.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C006,S01-N056-U030,S01-N056-U030-C002,4.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C007,S01-N056-U030,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C008,S01-N056-U030,S01-N056-U030-C007,1.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C009,S01-N056-U030,S01-N056-U030-C007,2.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C010,S01-N056-U030,S01-N056-U030-C007,3.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C011,S01-N056-U030,S01-N056-U030-C007,4.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C012,S01-N056-U030,S01-N056-U030-C007,5.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C013,S01-N056-U030,S01-N056-U030-C007,6.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C014,S01-N056-U030,S01-N056-U030-C007,7.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C015,S01-N056-U030,S01-N056-U030-C007,8.,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C016,S01-N056-U030,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C017,S01-N056-U030,,④,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C018,S01-N056-U030,,⑤,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U030-C019,S01-N056-U030,,⑥,S01-X001,implementation/norms/S01-X001.md#s01-n056-u030,SEM-S01-N056-U030,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U041-C001,S01-N056-U041,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U041-C002,S01-N056-U041,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U041-C003,S01-N056-U041,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U041-C004,S01-N056-U041,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u041,SEM-S01-N056-U041,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U044-C001,S01-N056-U044,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U044-C002,S01-N056-U044,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U044-C003,S01-N056-U044,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U044-C004,S01-N056-U044,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u044,SEM-S01-N056-U044,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U045-C001,S01-N056-U045,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U045-C002,S01-N056-U045,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U045-C003,S01-N056-U045,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U045-C004,S01-N056-U045,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u045,SEM-S01-N056-U045,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U051-C001,S01-N056-U051,,전체시작,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U051-C002,S01-N056-U051,,①,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U051-C003,S01-N056-U051,,②,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U051-C004,S01-N056-U051,,③,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N056-U051-C005,S01-N056-U051,,④,S01-X001,implementation/norms/S01-X001.md#s01-n056-u051,SEM-S01-N056-U051,implementation/semantic/rules/S01-X001.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N072-U019-C001,S01-N072-U019,,전체시작,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N072-U019-C002,S01-N072-U019,,①,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N072-U019-C003,S01-N072-U019,,②,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N072-U019-C004,S01-N072-U019,,③,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N072-U019-C005,S01-N072-U019,,④,S01-N072,implementation/norms/S01-N072.md#s01-n072-u019,SEM-S01-N072-U019,implementation/semantic/rules/S01-N072.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C001,S01-N080-U050,,전체시작,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C002,S01-N080-U050,,①,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C003,S01-N080-U050,S01-N080-U050-C002,1.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C004,S01-N080-U050,S01-N080-U050-C002,2.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C005,S01-N080-U050,S01-N080-U050-C002,3.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C006,S01-N080-U050,S01-N080-U050-C002,4.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C007,S01-N080-U050,S01-N080-U050-C002,5.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C008,S01-N080-U050,S01-N080-U050-C002,6.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C009,S01-N080-U050,S01-N080-U050-C002,7.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C010,S01-N080-U050,S01-N080-U050-C002,8.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C011,S01-N080-U050,S01-N080-U050-C002,9.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C012,S01-N080-U050,S01-N080-U050-C002,10.,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C013,S01-N080-U050,,②,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N080-U050-C014,S01-N080-U050,,③,S01-N080,implementation/norms/S01-N080.md#s01-n080-u050,SEM-S01-N080-U050,implementation/semantic/rules/S01-N080.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N004-U010-C001,S03-N004-U010,,전체시작,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N004-U010-C002,S03-N004-U010,,①,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N004-U010-C003,S03-N004-U010,,②,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N004-U010-C004,S03-N004-U010,,③,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N004-U010-C005,S03-N004-U010,,④,S03-N004,implementation/norms/S03-N004.md#s03-n004-u010,SEM-S03-N004-U010,implementation/semantic/rules/S03-N004.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C001,S03-N010-U024,,전체시작,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C002,S03-N010-U024,,①,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C003,S03-N010-U024,,②,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C004,S03-N010-U024,,③,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C005,S03-N010-U024,,④,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C006,S03-N010-U024,S03-N010-U024-C005,1.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C007,S03-N010-U024,S03-N010-U024-C005,2.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C008,S03-N010-U024,S03-N010-U024-C005,3.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S03-N010-U024-C009,S03-N010-U024,,⑤,S03-N010,implementation/norms/S03-N010.md#s03-n010-u024,SEM-S03-N010-U024,implementation/semantic/rules/S03-N010.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C001,S04-N003-U004,,전체시작,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C002,S04-N003-U004,,1.,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C003,S04-N003-U004,,①,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C004,S04-N003-U004,,②,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C005,S04-N003-U004,,③,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C006,S04-N003-U004,,④,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C007,S04-N003-U004,,⑤,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C008,S04-N003-U004,S04-N003-U004-C007,2.,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C009,S04-N003-U004,,①,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C010,S04-N003-U004,,②,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C011,S04-N003-U004,,③,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C012,S04-N003-U004,,④,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C013,S04-N003-U004,,⑤,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S04-N003-U004-C014,S04-N003-U004,,⑥,S04-N003,implementation/norms/S04-N003.md#s04-n003-u004,SEM-S04-N003-U004,implementation/semantic/rules/S04-N003.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U010-C001,S01-N014-U010,,전체시작,S01-N014,implementation/norms/S01-N014.md#s01-n014-u010,SEM-S01-N014-U010,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U010-C002,S01-N014-U010,,①,S01-N014,implementation/norms/S01-N014.md#s01-n014-u010,SEM-S01-N014-U010,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U010-C003,S01-N014-U010,,②,S01-N014,implementation/norms/S01-N014.md#s01-n014-u010,SEM-S01-N014-U010,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U010-C004,S01-N014-U010,,③,S01-N014,implementation/norms/S01-N014.md#s01-n014-u010,SEM-S01-N014-U010,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U010-C005,S01-N014-U010,,④,S01-N014,implementation/norms/S01-N014.md#s01-n014-u010,SEM-S01-N014-U010,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U011-C001,S01-N014-U011,,전체시작,S01-N014,implementation/norms/S01-N014.md#s01-n014-u011,SEM-S01-N014-U011,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U011-C002,S01-N014-U011,,①,S01-N014,implementation/norms/S01-N014.md#s01-n014-u011,SEM-S01-N014-U011,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U011-C003,S01-N014-U011,,②,S01-N014,implementation/norms/S01-N014.md#s01-n014-u011,SEM-S01-N014-U011,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U011-C004,S01-N014-U011,,③,S01-N014,implementation/norms/S01-N014.md#s01-n014-u011,SEM-S01-N014-U011,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U011-C005,S01-N014-U011,S01-N014-U011-C004,1.,S01-N014,implementation/norms/S01-N014.md#s01-n014-u011,SEM-S01-N014-U011,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U011-C006,S01-N014-U011,S01-N014-U011-C004,2.,S01-N014,implementation/norms/S01-N014.md#s01-n014-u011,SEM-S01-N014-U011,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U018-C001,S01-N014-U018,,전체시작,S01-N014,implementation/norms/S01-N014.md#s01-n014-u018,SEM-S01-N014-U018,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U018-C002,S01-N014-U018,,①,S01-N014,implementation/norms/S01-N014.md#s01-n014-u018,SEM-S01-N014-U018,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U018-C003,S01-N014-U018,,②,S01-N014,implementation/norms/S01-N014.md#s01-n014-u018,SEM-S01-N014-U018,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U018-C004,S01-N014-U018,,③,S01-N014,implementation/norms/S01-N014.md#s01-n014-u018,SEM-S01-N014-U018,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U018-C005,S01-N014-U018,,④,S01-N014,implementation/norms/S01-N014.md#s01-n014-u018,SEM-S01-N014-U018,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U019-C001,S01-N014-U019,,전체시작,S01-N014,implementation/norms/S01-N014.md#s01-n014-u019,SEM-S01-N014-U019,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U019-C002,S01-N014-U019,,①,S01-N014,implementation/norms/S01-N014.md#s01-n014-u019,SEM-S01-N014-U019,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U019-C003,S01-N014-U019,,②,S01-N014,implementation/norms/S01-N014.md#s01-n014-u019,SEM-S01-N014-U019,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U019-C004,S01-N014-U019,,③,S01-N014,implementation/norms/S01-N014.md#s01-n014-u019,SEM-S01-N014-U019,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U019-C005,S01-N014-U019,S01-N014-U019-C004,1.,S01-N014,implementation/norms/S01-N014.md#s01-n014-u019,SEM-S01-N014-U019,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U019-C006,S01-N014-U019,S01-N014-U019-C004,2.,S01-N014,implementation/norms/S01-N014.md#s01-n014-u019,SEM-S01-N014-U019,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U027-C001,S01-N014-U027,,전체시작,S01-N014,implementation/norms/S01-N014.md#s01-n014-u027,SEM-S01-N014-U027,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U027-C002,S01-N014-U027,,①,S01-N014,implementation/norms/S01-N014.md#s01-n014-u027,SEM-S01-N014-U027,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U027-C003,S01-N014-U027,,②,S01-N014,implementation/norms/S01-N014.md#s01-n014-u027,SEM-S01-N014-U027,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U027-C004,S01-N014-U027,,③,S01-N014,implementation/norms/S01-N014.md#s01-n014-u027,SEM-S01-N014-U027,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U027-C005,S01-N014-U027,,④,S01-N014,implementation/norms/S01-N014.md#s01-n014-u027,SEM-S01-N014-U027,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U028-C001,S01-N014-U028,,전체시작,S01-N014,implementation/norms/S01-N014.md#s01-n014-u028,SEM-S01-N014-U028,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U028-C002,S01-N014-U028,,①,S01-N014,implementation/norms/S01-N014.md#s01-n014-u028,SEM-S01-N014-U028,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U028-C003,S01-N014-U028,,②,S01-N014,implementation/norms/S01-N014.md#s01-n014-u028,SEM-S01-N014-U028,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U028-C004,S01-N014-U028,,③,S01-N014,implementation/norms/S01-N014.md#s01-n014-u028,SEM-S01-N014-U028,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U028-C005,S01-N014-U028,S01-N014-U028-C004,1.,S01-N014,implementation/norms/S01-N014.md#s01-n014-u028,SEM-S01-N014-U028,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N014-U028-C006,S01-N014-U028,S01-N014-U028-C004,2.,S01-N014,implementation/norms/S01-N014.md#s01-n014-u028,SEM-S01-N014-U028,implementation/semantic/rules/S01-N014.csv,직전 첨부의 문자구간 · 개정 범위는 처리 정의의 확인 조건 적용
+S01-N002-U022-C001,S01-N002-U022,,전체시작,S01-N002,implementation/norms/S01-N002.md#s01-n002-u022,SEM-S01-N002-U022,implementation/semantic/rules/S01-N002.csv,확정 적용 기준 연결
+S01-N002-U022-C002,S01-N002-U022,,①,S01-N002,implementation/norms/S01-N002.md#s01-n002-u022,SEM-S01-N002-U022,implementation/semantic/rules/S01-N002.csv,확정 적용 기준 연결
+S01-N002-U022-C003,S01-N002-U022,,②,S01-N002,implementation/norms/S01-N002.md#s01-n002-u022,SEM-S01-N002-U022,implementation/semantic/rules/S01-N002.csv,확정 적용 기준 연결
+S01-N002-U022-C004,S01-N002-U022,S01-N002-U022-C003,1.,S01-N002,implementation/norms/S01-N002.md#s01-n002-u022,SEM-S01-N002-U022,implementation/semantic/rules/S01-N002.csv,확정 적용 기준 연결
+S01-N002-U022-C005,S01-N002-U022,S01-N002-U022-C003,2.,S01-N002,implementation/norms/S01-N002.md#s01-n002-u022,SEM-S01-N002-U022,implementation/semantic/rules/S01-N002.csv,확정 적용 기준 연결
+S01-N002-U022-C006,S01-N002-U022,,③,S01-N002,implementation/norms/S01-N002.md#s01-n002-u022,SEM-S01-N002-U022,implementation/semantic/rules/S01-N002.csv,확정 적용 기준 연결
+S01-N003-U022-C001,S01-N003-U022,,전체시작,S01-N003,implementation/norms/S01-N003.md#s01-n003-u022,SEM-S01-N003-U022,implementation/semantic/rules/S01-N003.csv,확정 적용 기준 연결
+S01-N003-U022-C002,S01-N003-U022,,①,S01-N003,implementation/norms/S01-N003.md#s01-n003-u022,SEM-S01-N003-U022,implementation/semantic/rules/S01-N003.csv,확정 적용 기준 연결
+S01-N003-U022-C003,S01-N003-U022,,②,S01-N003,implementation/norms/S01-N003.md#s01-n003-u022,SEM-S01-N003-U022,implementation/semantic/rules/S01-N003.csv,확정 적용 기준 연결
+S01-N055-U018-C001,S01-N055-U018,,전체시작,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
+S01-N055-U018-C002,S01-N055-U018,,①,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
+S01-N055-U018-C003,S01-N055-U018,,②,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
+S01-N055-U018-C004,S01-N055-U018,,③,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
+S04-N007-U009-C001,S04-N007-U009,,전체시작,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
+S04-N007-U009-C002,S04-N007-U009,,①,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
+S04-N007-U009-C003,S04-N007-U009,,②,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
+S04-N007-U009-C004,S04-N007-U009,,③,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
+S04-N007-U009-C005,S04-N007-U009,,④,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
+S01-N020-U008-C001,S01-N020-U008,,전체시작,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C002,S01-N020-U008,,①,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C003,S01-N020-U008,,②,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C004,S01-N020-U008,S01-N020-U008-C003,1.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C005,S01-N020-U008,S01-N020-U008-C003,2.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C006,S01-N020-U008,S01-N020-U008-C003,3.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C007,S01-N020-U008,S01-N020-U008-C003,4.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C008,S01-N020-U008,S01-N020-U008-C003,5.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C009,S01-N020-U008,S01-N020-U008-C003,6.,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N020-U008-C010,S01-N020-U008,,③,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,확정 적용 기준 연결
+S01-N021-U008-C001,S01-N021-U008,,전체시작,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C002,S01-N021-U008,,1.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C003,S01-N021-U008,,2.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C004,S01-N021-U008,,3.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C005,S01-N021-U008,,4.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C006,S01-N021-U008,,5.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C007,S01-N021-U008,,6.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C008,S01-N021-U008,,7.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U008-C009,S01-N021-U008,,8.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u008,SEM-S01-N021-U008,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C001,S01-N021-U018,,전체시작,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C002,S01-N021-U018,,①,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C003,S01-N021-U018,S01-N021-U018-C002,1.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C004,S01-N021-U018,S01-N021-U018-C002,2.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C005,S01-N021-U018,S01-N021-U018-C002,3.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C006,S01-N021-U018,,②,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C007,S01-N021-U018,S01-N021-U018-C006,1.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C008,S01-N021-U018,S01-N021-U018-C006,2.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C009,S01-N021-U018,S01-N021-U018-C006,3.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C010,S01-N021-U018,S01-N021-U018-C006,4.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C011,S01-N021-U018,,③,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C012,S01-N021-U018,S01-N021-U018-C011,1.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C013,S01-N021-U018,S01-N021-U018-C011,2.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C014,S01-N021-U018,S01-N021-U018-C011,3.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U018-C015,S01-N021-U018,S01-N021-U018-C011,4.,S01-N021,implementation/norms/S01-N021.md#s01-n021-u018,SEM-S01-N021-U018,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U022-C001,S01-N021-U022,,전체시작,S01-N021,implementation/norms/S01-N021.md#s01-n021-u022,SEM-S01-N021-U022,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U022-C002,S01-N021-U022,,①,S01-N021,implementation/norms/S01-N021.md#s01-n021-u022,SEM-S01-N021-U022,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N021-U022-C003,S01-N021-U022,,②,S01-N021,implementation/norms/S01-N021.md#s01-n021-u022,SEM-S01-N021-U022,implementation/semantic/rules/S01-N021.csv,확정 적용 기준 연결
+S01-N089-U049-C001,S01-N089-U049,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u049,SEM-S01-N089-U049,implementation/semantic/rules/S01-X002.csv,확정 적용 기준 연결
+S01-N089-U049-C002,S01-N089-U049,,①,S01-X002,implementation/norms/S01-X002.md#s01-n089-u049,SEM-S01-N089-U049,implementation/semantic/rules/S01-X002.csv,확정 적용 기준 연결
+S01-N089-U049-C003,S01-N089-U049,,②,S01-X002,implementation/norms/S01-X002.md#s01-n089-u049,SEM-S01-N089-U049,implementation/semantic/rules/S01-X002.csv,확정 적용 기준 연결
+S01-N089-U050-C001,S01-N089-U050,,전체시작,S01-X002,implementation/norms/S01-X002.md#s01-n089-u050,SEM-S01-N089-U050,implementation/semantic/rules/S01-X002.csv,확정 적용 기준 연결
+S01-N089-U050-C002,S01-N089-U050,,①,S01-X002,implementation/norms/S01-X002.md#s01-n089-u050,SEM-S01-N089-U050,implementation/semantic/rules/S01-X002.csv,확정 적용 기준 연결
+S01-N089-U050-C003,S01-N089-U050,,②,S01-X002,implementation/norms/S01-X002.md#s01-n089-u050,SEM-S01-N089-U050,implementation/semantic/rules/S01-X002.csv,확정 적용 기준 연결
+S03-N021-U001-C001,S03-N021-U001,,전체시작,S03-N021,implementation/norms/S03-N021.md#s03-n021-u001,SEM-S03-N021-U001,implementation/semantic/rules/S03-N021.csv,확정 적용 기준 연결

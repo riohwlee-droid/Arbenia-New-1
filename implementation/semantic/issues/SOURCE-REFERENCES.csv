@@ -1,11 +1,6 @@
 source_unit,issue_ids,source_title,source_location,source_path,source_anchor,source_blob_sha,extracted_text_sha256,basis_commit,source_url,review_level
-S01-N002-U022,SEM-100,제19조(관보게재 및 시행),S01 PDF 7–7쪽; 본문,implementation/norms/S01-N002.md,s01-n002-u022,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N002.md#s01-n002-u022,2026-11-26 대응 경로
-S01-N003-U016,SEM-100,제15조(의결),S01 PDF 11–11쪽; 본문,implementation/norms/S01-N003.md,s01-n003-u016,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N003.md#s01-n003-u016,2026-11-26 대응 경로
-S01-N003-U022,SEM-100,제21조(비공개 문서의 효력발생 및 통지방법),S01 PDF 12–12쪽; 본문,implementation/norms/S01-N003.md,s01-n003-u022,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N003.md#s01-n003-u022,2026-11-26 대응 경로
-S01-N009-U001,SEM-058,표제·전문·발령정보,S01 PDF 38–38쪽; 머리말,implementation/norms/S01-N009.md,s01-n009-u001,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N009.md#s01-n009-u001,2026-11-26 대응 경로
 S01-N018-U029,SEM-117,제25조(권한 및 절차),S01 PDF 95–95쪽; 본문,implementation/norms/S01-N018.md,s01-n018-u029,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N018.md#s01-n018-u029,2026-11-26 대응 경로
 S01-N019-U011,SEM-117,제7조의3(대의원의 수),S01 PDF 97–97쪽; 본문,implementation/norms/S01-N019.md,s01-n019-u011,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N019.md#s01-n019-u011,2026-11-26 대응 경로
-S01-N055-U018,SEM-100,제17조(비공개 문서의 공포 및 통지),S01 PDF 286–286쪽; 본문,implementation/norms/S01-N055.md,s01-n055-u018,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N055.md#s01-n055-u018,2026-11-26 대응 경로
 S01-N056-U025,SEM-040,제9조(경비대대),S01 PDF 290–291쪽; 부칙1,implementation/norms/S01-X001.md,s01-n056-u025,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-X001.md#s01-n056-u025,2026-11-26 대응 경로
 S01-N056-U030,SEM-040,제14조(경호경비대대·경호대대 및 경비대대의 중대),S01 PDF 291–292쪽; 부칙1,implementation/norms/S01-X001.md,s01-n056-u030,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-X001.md#s01-n056-u030,2026-11-26 대응 경로
 S01-N056-U031,SEM-040,제15조(경호경비대대·경호대대 및 경비대대의 소대),S01 PDF 292–292쪽; 부칙1,implementation/norms/S01-X001.md,s01-n056-u031,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-X001.md#s01-n056-u031,2026-11-26 대응 경로
@@ -18,9 +13,6 @@ S01-N056-U051,SEM-116,제35조(국가경호사령부 구성원의 퇴직),S01 PD
 S01-N072-U013,SEM-055,제12조(최고인민의회 휘장 및 그 패용 대상),S01 PDF 374–374쪽; 본문,implementation/norms/S01-N072.md,s01-n072-u013,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N072.md#s01-n072-u013,2026-11-26 대응 경로
 S01-N072-U014,SEM-055,제13조(최고인민의회 상임위원회 휘장 및 그 패용 대상),S01 PDF 374–374쪽; 본문,implementation/norms/S01-N072.md,s01-n072-u014,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N072.md#s01-n072-u014,2026-11-26 대응 경로
 S01-N072-U019,SEM-055,제18조(인민회의 휘장과 인민위원회 휘장 및 그 패용 대상),S01 PDF 374–375쪽; 본문,implementation/norms/S01-N072.md,s01-n072-u019,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N072.md#s01-n072-u019,2026-11-26 대응 경로
-S01-N077-U015,SEM-058,제14조(조직구성),S01 PDF 409–409쪽; 본문,implementation/norms/S01-N077.md,s01-n077-u015,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N077.md#s01-n077-u015,2026-11-26 대응 경로
-S01-N077-U019,SEM-058,제18조(사장),S01 PDF 410–410쪽; 본문,implementation/norms/S01-N077.md,s01-n077-u019,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N077.md#s01-n077-u019,2026-11-26 대응 경로
-S01-N077-U020,SEM-058,제19조(부사장),S01 PDF 410–410쪽; 본문,implementation/norms/S01-N077.md,s01-n077-u020,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N077.md#s01-n077-u020,2026-11-26 대응 경로
 S01-N080-U006,SEM-078,제5조(여권업무기관),S01 PDF 437–437쪽; 본문,implementation/norms/S01-N080.md,s01-n080-u006,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N080.md#s01-n080-u006,2026-11-26 대응 경로
 S01-N080-U041,SEM-078,제40조(효력정지),S01 PDF 443–443쪽; 본문,implementation/norms/S01-N080.md,s01-n080-u041,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N080.md#s01-n080-u041,2026-11-26 대응 경로
 S01-N080-U042,SEM-078,제41조(취소),S01 PDF 443–443쪽; 본문,implementation/norms/S01-N080.md,s01-n080-u042,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S01-N080.md#s01-n080-u042,2026-11-26 대응 경로
@@ -29,13 +21,9 @@ S01-N080-U050,SEM-078,제49조(행정처분),S01 PDF 445–445쪽; 본문,implem
 S03-N004-U010,SEM-108,제9조(대의원자격심사위원회),S03 PDF 9–9쪽; 본문,implementation/norms/S03-N004.md,s03-n004-u010,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S03-N004.md#s03-n004-u010,2026-11-26 대응 경로
 S03-N004-U016,SEM-108,제15조(성원과 개회 요건),S03 PDF 10–10쪽; 본문,implementation/norms/S03-N004.md,s03-n004-u016,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S03-N004.md#s03-n004-u016,2026-11-26 대응 경로
 S03-N004-U029,SEM-108,제28조(해석과 보충),S03 PDF 11–11쪽; 본문,implementation/norms/S03-N004.md,s03-n004-u029,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S03-N004.md#s03-n004-u029,2026-11-26 대응 경로
-S03-N021-U001,R21-ISS-006,문서 전체(비조문형),S03 PDF 80–84쪽; 전체,implementation/norms/S03-N021.md,s03-n021-u001,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S03-N021.md#s03-n021-u001,2026-11-26 대응 경로
 S04-N002-U004,SEM-076,별표 1. 국가사무위원회 청사의 구성,S04 PDF 3–6쪽; 별표,implementation/norms/S04-N002.md,s04-n002-u004,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S04-N002.md#s04-n002-u004,2026-11-26 대응 경로
 S04-N003-U004,SEM-076,별표 1. 최고인민의회 의사당의 구성,S04 PDF 6–8쪽; 별표,implementation/norms/S04-N003.md,s04-n003-u004,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S04-N003.md#s04-n003-u004,2026-11-26 대응 경로
 S04-N004-U004,SEM-076,별표 1. 아르베니아 노동당 중앙당사의 구성,S04 PDF 8–12쪽; 별표,implementation/norms/S04-N004.md,s04-n004-u004,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S04-N004.md#s04-n004-u004,2026-11-26 대응 경로
-S04-N007-U007,R21-ISS-008,제6조(국기·노동당기·국가기관기 및 직책기를 함께 배치하는 경우의 순위),S04 PDF 20–20쪽; 본문,implementation/norms/S04-N007.md,s04-n007-u007,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S04-N007.md#s04-n007-u007,2026-11-26 대응 경로
-S04-N007-U009,R21-ISS-008,제8조(복수 직책기 소지자의 직책기 선택 및 배치),S04 PDF 20–20쪽; 본문,implementation/norms/S04-N007.md,s04-n007-u009,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S04-N007.md#s04-n007-u009,2026-11-26 대응 경로
-S04-N007-U010,R21-ISS-008,제9조(동일 직급 또는 동일 성격의 직책기 배치),S04 PDF 20–21쪽; 본문,implementation/norms/S04-N007.md,s04-n007-u010,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S04-N007.md#s04-n007-u010,2026-11-26 대응 경로
 S05-N001-U009,SEM-076,<별표 1> 태양기의 도안,S05 PDF 1–1쪽; 별표,implementation/norms/S05-N001.md,s05-n001-u009,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S05-N001.md#s05-n001-u009,2026-11-26 대응 경로
 S05-N001-U010,SEM-076,<별표 2> 아르베니아 인민민주공화국 국장의 도안,S05 PDF 2–2쪽; 별표,implementation/norms/S05-N001.md,s05-n001-u010,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S05-N001.md#s05-n001-u010,2026-11-26 대응 경로
 S05-N002-U015,SEM-076,<별표 1> 국가사무위원회기의 도안,S05 PDF 3–3쪽; 별표,implementation/norms/S05-N002.md,s05-n002-u015,,,9bbe94c955f2c59db822d1ee0bf34eb0820f7868,../../norms/S05-N002.md#s05-n002-u015,2026-11-26 대응 경로

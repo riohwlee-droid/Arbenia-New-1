@@ -33,4 +33,4 @@
 
 ## 사례와 구조 확인
 
-[32개 고정입력 사례 TSEM-133~164](../../verification/semantic/CENTRAL-GOVERNMENT-CASES.csv)는 문서상 수동 문언대조다.31건은 문언상 판정을 작성했고 TSEM-144는 SEM-008 해석보류다. 실제국가 상태/예산/인사/회의를 실행하지 않았다. 기존132건과 합계164건이며 기존034/075/094 보류도 유지한다. [구조점검](../../verification/semantic/CENTRAL-GOVERNMENT-CHECKS.md).
+[32개 고정입력 사례 TSEM-133~164](../../verification/semantic/CENTRAL-GOVERNMENT-CASES.csv)는 문서상 수동 문언대조다.31건은 문언상 판정을 작성했고 TSEM-144는 위원회법 제26조와 운영규칙 제10조제1항의 개정 문언을 확인할 항목이다. 실제국가 상태/예산/인사/회의를 실행하지 않았다. 기존132건과 합계164건이며 기존034/075/094 보류도 유지한다. [구조점검](../../verification/semantic/CENTRAL-GOVERNMENT-CHECKS.md).

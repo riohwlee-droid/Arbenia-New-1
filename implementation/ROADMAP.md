@@ -21,6 +21,6 @@
 [쟁점별 근거·영향·확인 자료](semantic/issues/OPEN-QUESTIONS-20261127.md)
 
 - **0-1단계 상세 검증.** 기존 분기 634건 대조 범위 밖의 항·호별 판단, 교차인용·위임, 아직 대조가 필요한 별표와 도안을 추적한다. 첫 사건의 권한·기한·효력이 여기에 달려 있으면 해당 근거부터 확인한다. [세부 처리표](semantic/atomic/README.md) · [의존사항 목록](OPEN-DEPENDENCIES.csv)
-- **보류 쟁점.** SEM-100의 비공개 의결 공포·시행 관계와 R21-ISS-008의 복수 직책기 배치 순서는 보류한다. 당대회 최초 개회 정족수(SEM-108), 제작 중인 도안과 트레반–아르보르 접경도 해당 판단이 필요한 사건에서 근거를 확인한다. [현행 SEM 원장](semantic/issues/REGISTER.csv) · [보충 원장](semantic/issues/SUPPLEMENT.csv) · [지도 판독](revision-20261126/MAP-REFERENCE.md)
+- **정본 확인.** [현행 쟁점 원장](semantic/issues/README.md)에서 개정 문언·지침·도안의 확인이 필요한 판정을 조회한다. 확정 적용 기준과 지도 경계는 [현행 적용 기준](revision-20261126/APPLICATION.md#2026-11-27-확정-적용-기준)에 따른다.
 
 [단계별 변경 이력](PHASE3-6-CHANGELOG.md) · [이전 로드맵과 날짜별 작업 기록](https://github.com/riohwlee-droid/Arbenia-New-1/blob/0b66e0ee81d4a4109e22b963b98089c65818c0ca/implementation/ROADMAP.md)
