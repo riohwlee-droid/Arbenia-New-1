@@ -4,16 +4,20 @@
 
 |출처|최신 첨부 PDF|쪽수|PDF SHA-256|현행 추출본|
 |---|---|---:|---|---|
-|S01|아르베니아 법전(8).pdf|522|`5e9513e839fe91ff4aed7900dbc674588a1f887814fe1c1631779375bdde0a25`|[S01.txt](../sources/S01.txt)|
+|S01|아르베니아 법전(6).pdf|522|`9a1ef24ac8953762bfc1135ead62d8ed03fb27822461e669f84ab3778404e3ca`|[S01.txt](../sources/S01.txt)|
 |S02|아르베니아 각종 규칙(7).pdf|371|`7d731c572affcda352bdf4e6b7fee5bb3ffc1c50241b22795f92adfc5cd9d443`|[S02.txt](../sources/S02.txt)|
-|S03|아르베니아 당 규약(7).pdf|102|`697b9ee11565b3dbaca2f72149a5c3d180994acf8712e351fae716e31f5ee603`|[S03.txt](../sources/S03.txt)|
-|S04|아르베니아 청사법(7).pdf|47|`bc73fc761794429f8a247dc404d4c3421217f507318745a5085a44e881871eb7`|[S04.txt](../sources/S04.txt)|
+|S03|아르베니아 당 규약(5).pdf|102|`5af1ac1ef0f82ef5e5248ca47fc4a819618adc6aa2eb9c755f11168f4166f639`|[S03.txt](../sources/S03.txt)|
+|S04|아르베니아 청사법(5).pdf|47|`e561b8c0bccb99d9d4b2c1a9e3a1427f66cb24b843411eba86be961048d71bd2`|[S04.txt](../sources/S04.txt)|
 |S05|아르베니아 국가기관기법(9).pdf|4|`76bc797de2cefc82e3253de6c9f4e3dfb2b58122ee5cd296d7cd351d82e67d85`|[S05.txt](../sources/S05.txt)|
 
 법전(4) 522쪽의 PDF 텍스트를 이전 개정본 추출과 NFC·공백 제거 후 10쪽씩 64비트 문자 해시로 비교했다. 444쪽만 차이였고 여권법 제43조제1항을 최신 문언으로 교체한 뒤 모든 53개 구간 해시가 일치했다. 427쪽 출입국법 제20조제2항은 이미 일치했다. 다른 4개 법령 PDF와 지도·명단·경력표는 기존 첨부본의 PDF SHA-256과 동일하다. 이 검증은 이미지·조판의 동일성 보증이 아니다.
 
 [이전 구판 기록](https://github.com/riohwlee-droid/Arbenia-New-1/tree/bfa17c861e00c0599a9d77211e08aa5ba42665ea/sources) · [개정 전 증거 추출본](https://github.com/riohwlee-droid/Arbenia-New-1/tree/c6fa8c188500b9a6c6b1fb0faf4d7daf78e7e87d/sources/2026-11-26) · [현행 개정 적용](revision-20261126/APPLICATION.md)
 
-## 2026-11-27 첨부 확인
+## 2026-11-27 판본 추가 대조
 
-이번 첨부 PDF 8종은 이전에 등록한 출처와 SHA-256이 모두 일치한다. 법전(8)·각종 규칙(7)·당 규약(7)·청사법(7)·국가기관기법(9)은 위 표의 해시와 각각 일치한다. 지도(7)·주요 구성원 명단(6)·윌리엄 블랙우드 경력표(6)는 [이전 대조 기록](revision-20261126/README.md#첨부-파일-sha-256)의 MAP·MEM·BIO 해시와 각각 일치한다. 인민회의법 제7조의3제2·3항은 사용자 메시지에 명시된 자구를 현행 조문 전사와 문자 색인에 반영했다. PDF 추출 증거는 첨부판에 대응한다.
+파일명 끝 번호가 큰 법전(8)·당 규약(7)·청사법(7)은 직전 재첨부와 해시가 같았다. 같은 날 앞서 첨부된 법전(6)·당 규약(5)·청사법(5)의 해당 조문에는 사용자가 지정한 개정 문구와 해석공고가 있다. 위 세 PDF를 해당 출처의 현행 추출 근거로 교체했다. 개행·장식용 공백을 제외한 텍스트 차이를 대조했고, 차이가 나는 조·항과 별표는 [개정 적용대장](revision-20261126/SOURCE-UNIT-CHANGES.csv)에 기록했다. PDF 제출 날짜는 법정 공포·시행일과 구분한다.
+
+[교체 전 추출본과 원문](https://github.com/riohwlee-droid/Arbenia-New-1/tree/9a6d01e33ec748bfcf442bb6e0f074a59d08df72/sources) · [개정 조·항 대응](revision-20261126/FOLLOWUP-CLAUSES.csv)
+
+[쪽수 대응표](revision-20261126/SOURCE-PAGE-MOVES.csv)에 채택한 PDF에서 원문 위치가 바뀐 단위 666개를 기록했다. 내용이 같은 전사는 문자 위치와 기존 ID를 유지하기 위해 종전 줄바꿈을 보존했다. S01-N027 제65조제1항의 ‘부여단장’ 표기는 앞서 적용한 편제 정정에 따른 것이며, 채택 PDF에는 종전 표현 ‘부연대장’이 남아 있다.

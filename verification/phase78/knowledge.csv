@@ -1,0 +1,2 @@
+knowledge_id,knower_id,fact_id,learned_at,source_event_id,mode,confidence,access_basis,disclosed_to,correction_of
+TST-K78-01,C-RAC-SEC-U2,개정 정본 수신 및 시행 예정일 인지,2026-11-27T09:40:00,TST-N78-01,정본 수신,시험 입력,문서별 수신처 지정,,

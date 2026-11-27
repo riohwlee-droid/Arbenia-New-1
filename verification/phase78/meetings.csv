@@ -1,0 +1,2 @@
+meeting_id,body_id,legal_membership_doc,total_members,present_members,votes_for,quorum_basis,convened_at,minutes_doc,decision_doc,status
+TST-M78-01,C-RAC,../../state/blackwood-initial/appointments.csv,14,8,5,위원회법 제13조 및 운영규칙 제4·15조,2026-11-27T09:20:00,TST-D78-MINUTES,TST-D78-ADOPTED,가결 선포

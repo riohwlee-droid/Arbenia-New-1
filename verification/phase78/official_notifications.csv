@@ -1,0 +1,2 @@
+notification_id,source_case_id,sender_id,recipient_id,document_id,method,sent_at,received_at,access_scope,evidence_doc,status
+TST-N78-01,TST-C78-01,C-RAC-SEC,C-RAC-SEC-U2,TST-D78-ADOPTED,회의 의결로 지정한 문서 전달,2026-11-27T09:38:00,2026-11-27T09:40:00,의사과 지정 수신자,TST-D78-RECEIPT,시험 수신확인

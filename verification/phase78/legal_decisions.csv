@@ -1,0 +1,4 @@
+decision_id,case_id,source_unit_id,source_clause,rule_id,applicable_version_doc,actor_id,jurisdiction_evidence,input_facts_doc,evidence_doc_ids,precondition_result,exception_result,delegation_doc,deadline_id,decision_doc,decision_outcome,effective_at,before_snapshot_doc,after_snapshot_doc,notification_ids,pending_effects,verification_status
+TST-C78-01-D01,TST-C78-01,S01-N002-U029,제26조제2·3항,SEM-S01-N002-U029,법전(6).pdf 8쪽,C-RAC,,README.md,TST-D78-PROPOSAL;TST-D78-MINUTES,의결선포,,,,TST-D78-ADOPTED,가결 · 별도 시행일 전,2026-11-28,,,TST-N78-01,시행일 도래 대기,고정 입력 장부 대조
+TST-C78-02-D01,TST-C78-02,S01-N002-U029,제26조제2·3항,SEM-S01-N002-U029,법전(6).pdf 8쪽,C-RAC-SEC,,README.md,,특별발의 요건 미충족,,,,,특별발의 요건 미충족,,,,,,고정 입력 장부 대조
+TST-C78-03-D01,TST-C78-03,S01-N002-U029,제26조제2·3항,SEM-S01-N002-U029,법전(6).pdf 8쪽,C-RAC-SEC,,README.md,,연서 증빙 보완 대기,,,,,연서 증빙 보완 대기,,,,,,고정 입력 장부 대조

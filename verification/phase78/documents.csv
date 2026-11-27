@@ -1,0 +1,5 @@
+document_id,document_type,form_id,case_id,original_version,author_id,approver_id,signed_at,published_at,served_at,visibility,status
+TST-D78-PROPOSAL,시험 규칙 개정안,,TST-C78-01,1,C-RAC-SEC,,2026-11-27T09:00:00,,,회의자료 승인 범위,시험 문서
+TST-D78-MINUTES,가정 회의록,,TST-C78-01,1,C-RAC-SEC,,2026-11-27T09:36:00,,,시험 입력의 비공개 의결 범위,시험 문서
+TST-D78-ADOPTED,가정 의결 정본,,TST-C78-01,1,C-RAC,,2026-11-27T09:35:00,,,지정 수신처,시험 문서
+TST-D78-RECEIPT,가정 정본 수령증,,TST-C78-01,1,C-RAC-SEC-U2,,2026-11-27T09:40:00,,,의사과 지정 수신자,시험 문서
