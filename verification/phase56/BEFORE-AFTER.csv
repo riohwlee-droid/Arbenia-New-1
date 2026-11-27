@@ -212,10 +212,10 @@ T56-036,concurrent_offices,"[""제3급 국장관"", ""제2급 국장관""]","[""
 T56-036,after_higher_office_ends,"""해당없음:결과전용""","""제3급 국장관"""
 T56-036,after_all_concurrent_end,"""해당없음:결과전용""","""제2급 과장관"""
 T56-036,naive_original_rank_restore,"""해당없음:결과전용""",false
-T56-037,members,100,100
+T56-037,members,25,25
 T56-037,public_vote,true,true
 T56-037,lawful_nomination,true,true
-T56-037,for,51,51
+T56-037,for,13,13
 T56-037,election_passed,"""해당없음:결과전용""",true
 T56-037,state_or_military_office_granted,"""해당없음:결과전용""",false
 T56-038,final_selection_approved,true,true

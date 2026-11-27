@@ -11,12 +11,12 @@ check,calculated,expected,result
 생활반240분 이상4시간,True,True,일치
 지각4+1 보고기준,True,True,일치
 투표50/명부100 과반성립,False,False,일치
-총비서재적100 찬성51 과반,True,True,일치
+총비서 재적25명 중 유효 찬성13표 및 재적 상한 충족,True,True,일치
 가석방6년중4년2/3 도달,True,True,일치
 특별영장기각후23시간 24시간내,True,True,일치
 특별영장기각후26시간 24시간내,False,False,일치
 여권18시간후12시간내,False,False,일치
-재외신고18시간후24시간상한내,True,True,일치
+재외공민 도착18시간 후 신고는 정당한 사유가 있어도 일반 12시간 예외 초과,False,False,일치
 귀국0일 신고2일 신고3일내,True,True,일치
 귀국 D+4일 여권반납 귀국후3일내,False,False,일치
 화물30t중10t발송 남은재고,20,20,일치

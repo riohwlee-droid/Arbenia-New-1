@@ -1,6 +1,6 @@
 # 개정본 확인이 남은 쟁점
 
-[개정 반영 기준](../../revision-20261126/README.md) · [적용 기준](../../revision-20261126/APPLICATION.md) · [현재 원장](REGISTER.csv) · [보충 항목](SUPPLEMENT.md)
+[개정 반영 기준](../../revision-20261126/README.md) · [적용 기준](../../revision-20261126/APPLICATION.md) · [현재 원장](REGISTER.csv) · [보충 항목](SUPPLEMENT.md) · [쟁점이 판정을 막는 이유](OPEN-QUESTIONS-20261127.md)
 
 2026-11-26 첨부본과 확정 해석을 적용한 뒤 대장에 남기는 SEM 항목은 9건, 보충 항목은 2건이다. [기존 119개 검토 이력](https://github.com/riohwlee-droid/Arbenia-New-1/blob/bfa17c861e00c0599a9d77211e08aa5ba42665ea/implementation/semantic/issues/README.md)은 이전 커밋에서 확인할 수 있다.
 
