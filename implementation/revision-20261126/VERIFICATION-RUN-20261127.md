@@ -1,5 +1,7 @@
 # 개정 회귀 사례 18건 수동 검증
 
+2026-11-27의 검증 이력이다. 이후 개정된 기준과 새 사례는 [현행 회귀표](VERIFICATION.csv)에서 조회한다.
+
 2026-11-27. 기준 커밋 [`51033d3`](https://github.com/riohwlee-droid/Arbenia-New-1/commit/51033d3ac50080758342cf3b84d29802dc9aa112). [개정 적용 순서](SYNC-GATE.md)에 따라 현행 조문으로 18건을 각각 판정한 뒤 [기존 기대값](https://github.com/riohwlee-droid/Arbenia-New-1/blob/51033d3ac50080758342cf3b84d29802dc9aa112/implementation/revision-20261126/VERIFICATION.csv)과 대조했다. 결과는 [갱신한 사례표](VERIFICATION.csv)와 일치한다. 아래 전후값은 시험용 `TST-REV-*` 장부에서 해당 입력을 처리했을 때의 문서상 상태다. 법정 효과가 증빙을 기다리는 사례도 그 상태를 기대값으로 검증했다.
 
 ## 사례별 판정과 장부 전후

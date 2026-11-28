@@ -4,7 +4,7 @@
 
 |출처|최신 첨부 PDF|쪽수|PDF SHA-256|현행 추출본|
 |---|---|---:|---|---|
-|S01|아르베니아 법전(6).pdf|522|`9a1ef24ac8953762bfc1135ead62d8ed03fb27822461e669f84ab3778404e3ca`|[S01.txt](../sources/S01.txt)|
+|S01|아르베니아 법전(20261128-101556).pdf|522|`bc62bb3976fff69340e8c73ab74f19ffc9183ccb0131ae75bc420dd8f9b50adf`|[S01.txt](../sources/S01.txt)|
 |S02|아르베니아 각종 규칙(7).pdf|371|`7d731c572affcda352bdf4e6b7fee5bb3ffc1c50241b22795f92adfc5cd9d443`|[S02.txt](../sources/S02.txt)|
 |S03|아르베니아 당 규약(5).pdf|102|`5af1ac1ef0f82ef5e5248ca47fc4a819618adc6aa2eb9c755f11168f4166f639`|[S03.txt](../sources/S03.txt)|
 |S04|아르베니아 청사법(5).pdf|47|`e561b8c0bccb99d9d4b2c1a9e3a1427f66cb24b843411eba86be961048d71bd2`|[S04.txt](../sources/S04.txt)|
@@ -20,4 +20,10 @@
 
 [교체 전 추출본과 원문](https://github.com/riohwlee-droid/Arbenia-New-1/tree/9a6d01e33ec748bfcf442bb6e0f074a59d08df72/sources) · [개정 조·항 대응](revision-20261126/FOLLOWUP-CLAUSES.csv)
 
-[쪽수 대응표](revision-20261126/SOURCE-PAGE-MOVES.csv)에 채택한 PDF에서 원문 위치가 바뀐 단위 666개를 기록했다. 내용이 같은 전사는 문자 위치와 기존 ID를 유지하기 위해 종전 줄바꿈을 보존했다. S01-N027 제65조제1항의 ‘부여단장’ 표기는 앞서 적용한 편제 정정에 따른 것이며, 채택 PDF에는 종전 표현 ‘부연대장’이 남아 있다.
+[쪽수 대응표](revision-20261126/SOURCE-PAGE-MOVES.csv)에 채택한 PDF에서 원문 위치가 바뀐 단위 666개를 기록했다. 내용이 같은 전사는 문자 위치와 기존 ID를 유지하기 위해 종전 줄바꿈을 보존했다.
+
+## 2026-11-28 법전 대조
+
+522쪽 전부를 NFC 정규화 및 공백 제거 후 쪽별로 비교했다. 9쪽에서 차이가 확인됐고 6개 원문 단위와 2개 조문의 쪽수에 반영했다. 인민군 부대설치법 제65조제1항의 ‘부여단장’은 이번 PDF 원문에도 명시됐다. 종전 추출본과 원문 단위는 2026-11-27판 커밋에 보존한다.
+
+[교체 전 추출본](https://github.com/riohwlee-droid/Arbenia-New-1/blob/ff85180d23575d7919a8ca1e9c9778f44ab00bf2/sources/S01.txt) · [원문 단위 변경](revision-20261126/SOURCE-UNIT-CHANGES.csv)
