@@ -1,0 +1,133 @@
+clause_id,source_unit_id,marker,parent_clause_id,operation,actor,conditions,decision,limits,deadline,registers,related_sources,canonical_link
+S01-N001-U005-C001,S01-N001-U005,전체시작,,판정,국가기관·사회조직,정책·법제 판단에서 노동당 지위 확인,헌법 제4조의 정치적 향도력과 지도 역할을 근거에 기록,개별 권한과 절차는 해당 규범에서 확인,,institutions;documents,S01-N001-U061,implementation/norms/S01-N001.md#s01-n001-u005
+S01-N001-U061-C001,S01-N001-U061,전체시작,,판정,법제 및 당 규범 담당,당 규율 또는 당 문건 제출,문서 종류와 발령권한을 확인하고 규율 효력과 정책지도 적용을 구분,,,documents,S03-N010-U004;S03-N010-U007,implementation/norms/S01-N001.md#s01-n001-u061
+S01-N001-U061-C002,S01-N001-U061,①,,판정,당 규율 발령기관,당 규율의 제정,당이 정한 제정 절차를 적용하고 문서 종류·권한·의결·정본을 기록,,,party_documents;meetings,S03-N010,implementation/norms/S01-N001.md#s01-n001-u061
+S01-N001-U061-C003,S01-N001-U061,②,,판정,당 기관·적용기관,당 규율의 적용대상 확인,"당원·당 기구에 적용하고, 비당원·국가기관에는 해당 내용이 당원 전속 또는 당 내부 전속이 아닌 경우 적용",당원 전속과 당 내부 전속 여부는 적용할 조항별로 판정,,party_documents;memberships;legal_decisions,S03-N010-U004;S03-N010-U010,implementation/norms/S01-N001.md#s01-n001-u061
+S01-N001-U061-C004,S01-N001-U061,③,,판정,규율 심사기관,국가 법령으로 당 규율을 구속한다는 주장,헌법의 구속을 확인하고 헌법 외 법령으로 당 규율을 구속하지 않는다,국가기관 자체의 법정 직무·권한과 별도로 판단,,party_documents;legal_decisions,S03-N010-U030,implementation/norms/S01-N001.md#s01-n001-u061
+S01-N001-U061-C005,S01-N001-U061,④,,판정,국가기관,당 문건 관련 사무 처리,당 문건을 정책적 상위지침으로 삼아 소관 사무 처리의 근거와 결정을 기록,문건의 유형·대상 및 구체 집행권한·절차는 함께 확인. 제4항의 정책지침과 제2항의 규율 효력을 구별,,party_documents;legal_decisions;reports,S03-N005-U026;S03-N010-U007,implementation/norms/S01-N001.md#s01-n001-u061
+S01-N001-U043-C001,S01-N001-U043,전체시작,,판정,법제 담당,국가사무위원장 권한의 종류,국가대표·위원장령 제정·법률 거부의 조문 위치를 구분,,,documents,,implementation/norms/S01-N001.md#s01-n001-u043
+S01-N001-U043-C002,S01-N001-U043,①,,판정,국가사무위원장,국가대표 또는 위원장령 제정 사안,대표행위 또는 헌법·법률이 정하는 범위의 위원장령 제정을 처리,법정 범위 및 발령 절차 확인,,documents;orders,S01-N002,implementation/norms/S01-N001.md#s01-n001-u043
+S01-N001-U043-C003,S01-N001-U043,②,,재량,국가사무위원장,최고인민의회가 법률을 제정했고 위원장이 거부 의사를 행사,해당 법률·의사표시·기록시각을 거부권 행사로 등록,행사기한·형식·공포에 대한 효과·재의 절차는 개별 근거 확인 전 확정 유보,,documents;legal_decisions;knowledge,S01-N012-U040;S01-N016-U011,implementation/norms/S01-N001.md#s01-n001-u043
+S01-N003-U008-C001,S01-N003-U008,전체시작,,판정,위원·위원장,겸직 또는 이해충돌,겸직 가능과 안건 회피를 각각 판단,,,documents,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C002,S01-N003-U008,①,,판정,위원·위원장,다른 직책 겸직 여부,국가사무위원회법 제7조의 겸직 금지와 다음 각 호의 예외 대조,,,documents,S01-N002-U008,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C003,S01-N003-U008,1.,S01-N003-U008-C002,판정,위원,위원회 내부 소속 기관장 재직,제1항제1호 겸직 예외로 처리,,,documents,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C004,S01-N003-U008,2.,S01-N003-U008-C002,판정,위원,최고인민의회 대의원 재직,제1항제2호 겸직 예외로 처리,,,documents,S01-N012,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C005,S01-N003-U008,3.,S01-N003-U008-C002,판정,위원·당 인사담당,아르베니아 노동당 당원 신분 확인,제1항제3호 겸직 예외로 처리,,,appointments;memberships,S03-N001,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C006,S01-N003-U008,4.,S01-N003-U008-C002,판정,위원·당 인사담당,아르베니아 노동당 내부 소속 기관 구성원 확인,제1항제4호 겸직 예외로 처리,,,appointments;memberships,S03-N005;S03-N007;S03-N008;S03-N009,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C007,S01-N003-U008,5.,S01-N003-U008-C002,판정,위원,최고재판소 법관 또는 최고검찰소 검찰관 지위 확인,제1항제5호 겸직 예외로 처리,,,documents,S01-N029,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C008,S01-N003-U008,6.,S01-N003-U008-C002,판정,위원,별도 법률 또는 위원회 결정·규칙이 허용한 직책 확인,제1항제6호 겸직 예외의 근거를 기록,,,documents,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C009,S01-N003-U008,②,,판정,위원,위원회 안건과 본인의 이해관계 확인,제2항 각 호의 회피 사유를 확인하고 기록,,,meetings,S01-N002-U008,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C010,S01-N003-U008,1.,S01-N003-U008-C009,판정,위원,본인 재산과 관련된 안건,회피 사유 등록,,,meetings,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C011,S01-N003-U008,2.,S01-N003-U008-C009,판정,위원,본인 생명·신체와 관련된 안건,회피 사유 등록,,,meetings,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C012,S01-N003-U008,3.,S01-N003-U008-C009,판정,위원,배우자·8촌 이내 혈족·4촌 이내 인척과 관련된 안건,해당 친족관계와 안건 관련성을 기록하고 회피,,,meetings,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C013,S01-N003-U008,4.,S01-N003-U008-C009,판정,위원,본인 징계 안건,회피 사유 등록,,,meetings,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C014,S01-N003-U008,③,,판정,위원장,제1항·제2항의 적용 기준 판단 필요,위원장 판단과 근거를 기록,,,meetings;documents,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C015,S01-N003-U008,④,,판정,위원장,위원장 자신에게 제2항 사유 존재,위원장이 회피 여부를 정하고 기록,,,meetings;documents,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N003-U008-C016,S01-N003-U008,⑤,,판정,회의 담당,실제로 회피된 위원이 있음,그 위원을 해당 안건 정족수 계산에서 제외,,,meetings,,implementation/norms/S01-N003.md#s01-n003-u008
+S01-N011-U027-C001,S01-N011-U027,전체시작,,판정,당·국가 인사 담당,이 법으로 임명·선출되는 직위에 있는 당원의 건의 검토,수신기관의 법정 임면권 및 대상 직위를 조회,,,appointments;memberships,S01-N011-U019;S03-N002-U003;S03-N004-U002;S03-N005-U003,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C002,S01-N011-U027,①,,판정,당대회·폐회 중 중앙위원회·총비서 및 해당 임명권자·선출권자,"열거 의무 위반에 대한 당 규율 징계 확정, 직위와 당원 자격 확인",당 기관 또는 대표자가 해임을 건의할 수 있다. 법정 임명권자 또는 선출권자가 수신 후 정당한 사유가 없으면 수용한다. 건의·수용 판단·실제 해임을 별도 기록,건의만으로 공직을 종료하지 않는다. 정당한 불수용 사유 및 대행·추인 요건은 관계 근거와 실제 문서 확인,,party_documents;appointments;documents;official_notifications,S01-N011-U019;S03-N001-U028,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C003,S01-N011-U027,1.,S01-N011-U027-C002,요건,건의기관·접수기관,당 규율 위반,적용되는 당 규율과 확정 징계에서 인정된 위반 사실 확인,,,appointments;party_documents;evidence,,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C004,S01-N011-U027,2.,S01-N011-U027-C002,요건,건의기관·접수기관,당 지시에 불합치,당 지시의 원문·대상과 확정 징계에서 인정된 불합치 확인,,,appointments;party_documents;evidence,,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C005,S01-N011-U027,3.,S01-N011-U027-C002,요건,건의기관·접수기관,국가기관 또는 직무상 과업 불성실,과업 부여 근거와 확정 징계에서 인정된 불이행 확인,,,appointments;party_documents;evidence,,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C006,S01-N011-U027,4.,S01-N011-U027-C002,요건,건의기관·접수기관,당 재정·재산 보호 및 부정사용 방지 의무 위반,해당 재정·재산 및 확정 징계에서 인정된 위반 확인,,,appointments;party_documents;evidence,,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C007,S01-N011-U027,5.,S01-N011-U027-C002,요건,건의기관·접수기관,국가기관·당 보호대상 정보 누설,정보의 보호근거와 확정 징계에서 인정된 누설 확인,,,appointments;party_documents;evidence,,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N011-U027-C008,S01-N011-U027,②,,판정,접수기관,당 규율 징계 확정으로 제명됨,제18조의2 적용에 한해 당원으로 본다,당원권 회복이나 일반적 당원 지위 복원 없이 해당 건의 자격만 처리,,memberships;appointments,,implementation/norms/S01-N011.md#s01-n011-u027
+S01-N012-U015-C001,S01-N012-U015,전체시작,,판정,대의원,권한행사 요청,발의·질의·심사·지역활동의 해당 호를 선택,,,documents,,implementation/norms/S01-N012.md#s01-n012-u015
+S01-N012-U015-C002,S01-N012-U015,1.,,판정,대의원,법률안·의안 발의,이 법에서 정한 발의 요건을 적용,,,documents,S01-N012-U034,implementation/norms/S01-N012.md#s01-n012-u015
+S01-N012-U015-C003,S01-N012-U015,2.,,판정,대의원·의장·위원회·상임위원회,국가기관 질의 또는 자료제출 요구,의장·위원회 또는 상임위원회의 경유를 기록,대의원 개인에게 직접 강제집행 권한을 부여할 근거로 사용하지 않는다,,documents;reports,,implementation/norms/S01-N012.md#s01-n012-u015
+S01-N012-U015-C004,S01-N012-U015,3.,,판정,대의원,위원회 활동·조사·심사,참여와 활동 기록,,,meetings;reports,,implementation/norms/S01-N012.md#s01-n012-u015
+S01-N012-U015-C005,S01-N012-U015,4.,,판정,대의원,지역 대표 활동·활동보고,활동과 보고를 구분하여 기록,,,reports,,implementation/norms/S01-N012.md#s01-n012-u015
+S01-N012-U016-C001,S01-N012-U016,전체시작,,판정,대의원·의회 사무처,의무 이행 판단,해당 호에 해당하는 사실과 적용 범위를 확인,,,documents,,implementation/norms/S01-N012.md#s01-n012-u016
+S01-N012-U016-C002,S01-N012-U016,1.,,판정,대의원,본회의 및 위원회 회의,출석과 표결 참여 이행 기록,,,meetings,,implementation/norms/S01-N012.md#s01-n012-u016
+S01-N012-U016-C003,S01-N012-U016,2.,,판정,대의원,이해충돌 또는 직무상 비밀,이해충돌 신고·회피와 직무상 비밀 준수를 각각 확인,,,meetings;documents,,implementation/norms/S01-N012.md#s01-n012-u016
+S01-N012-U016-C004,S01-N012-U016,3.,,판정,대의원,의회 활동과 의사 진행,품위 및 의사질서 준수 확인,,,meetings,,implementation/norms/S01-N012.md#s01-n012-u016
+S01-N012-U016-C005,S01-N012-U016,4.,,판정,대의원,소속 정당에서 실제 지시를 발함,소속과 지시 원문을 확인하여 준수 여부를 기록,위반사실을 해임 결과로 기록하려면 별도 권한과 처분 필요,,memberships;party_documents;meetings,S01-N012-U054;S01-N012-U055,implementation/norms/S01-N012.md#s01-n012-u016
+S01-N012-U017-C001,S01-N012-U017,전체시작,,판정,의회·소관기관,대의원에 대한 강제수사 등 요청,조치 유형과 대의원 지위 확인,,,documents,,implementation/norms/S01-N012.md#s01-n012-u017
+S01-N012-U017-C002,S01-N012-U017,①,,판정,의회·상임위원회·관계기관,대의원에 대한 체포·구금·강제수사 요청,현행범 또는 국가안전사건이면 본조 동의 요건의 예외를 적용한다. 두 예외 밖이면 의회 또는 상임위원회의 동의 확인,본조상의 동의 예외만 적용하고 해당 조치의 다른 법정 요건은 관계법에서 확인,,cases;documents;meetings,S01-N034;S01-N035,implementation/norms/S01-N012.md#s01-n012-u017
+S01-N012-U017-C003,S01-N012-U017,②,,판정,법제·의회 담당,동의 절차와 신체 보호 범위의 구체화,별도 법률 또는 최고인민의회 규칙에서 구체 근거 확인,첨부 규범에 없는 절차를 법정 절차로 확정하지 않는다,,documents;cases,,implementation/norms/S01-N012.md#s01-n012-u017
+S01-N012-U054-C001,S01-N012-U054,전체시작,,판정,당대회·당대회 휴회 중 중앙위원회·최고인민의회,당원 대의원 제명 건의,당 최고기관의 건의와 최고인민의회 제명 안건 처리·의결을 구분,,,party_documents;meetings;appointments,S03-N004-U002;S03-N005-U003;S01-N012-U024;S01-N013,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C002,S01-N012-U054,①,,판정,당대회 또는 휴회 중 중앙위원회,당원 대의원의 열거 의무 위반에 대한 당 규율 징계 확정,권한 있는 당 기관이 최고인민의회에 제명을 건의할 수 있다,당 대표자의 직접해임과 별도. 건의의 송달만으로 대의원직 종료 없음,,party_documents;official_notifications;meetings,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C003,S01-N012-U054,1.,S01-N012-U054-C002,요건,건의기관·접수기관,당 규율 위반,적용되는 당 규율과 확정 징계에서 인정된 위반 사실 확인,,,party_documents;meetings;evidence,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C004,S01-N012-U054,2.,S01-N012-U054-C002,요건,건의기관·접수기관,당 지시에 불합치,당 지시의 원문·대상과 확정 징계에서 인정된 불합치 확인,,,party_documents;meetings;evidence,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C005,S01-N012-U054,3.,S01-N012-U054-C002,요건,건의기관·접수기관,국가기관 또는 직무상 과업 불성실,과업 부여 근거와 확정 징계에서 인정된 불이행 확인,,,party_documents;meetings;evidence,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C006,S01-N012-U054,4.,S01-N012-U054-C002,요건,건의기관·접수기관,당 재정·재산 보호 및 부정사용 방지 의무 위반,해당 재정·재산 및 확정 징계에서 인정된 위반 확인,,,party_documents;meetings;evidence,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C007,S01-N012-U054,5.,S01-N012-U054-C002,요건,건의기관·접수기관,국가기관·당 보호대상 정보 누설,정보의 보호근거와 확정 징계에서 인정된 누설 확인,,,party_documents;meetings;evidence,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C008,S01-N012-U054,②,,판정,접수기관,당 규율상 징계 확정으로 제명된 사람,제49조 적용에 한해 당원으로 간주,일반 당원권 및 제49조의2 당원 요건까지 일괄 복원하지 않는다,,memberships;meetings,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C009,S01-N012-U054,③,,판정,최고인민의회,건의를 송달받은 날이 의회 회기 중,송달 다음 날에 제명 안건을 처리,안건 처리와 가결 또는 직위 종료 분리,송달받은 날의 다음 날,meetings;deadlines;official_notifications,,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U054-C010,S01-N012-U054,④,,판정,최고인민의회 상임위원회·최고인민의회,건의를 송달받은 날이 의회 폐회 중,상임위원회가 소집을 결정하고 1일 임시회를 소집해 제명 안건 처리,소집 결정·건의·실제 소집·안건 처리 및 표결을 각각 기록. 임시회 일반 규정과 다른 특별기한 적용,소집 결정: 송달 후 3일 이내. 임시회 소집: 건의가 있은 후 7일 이내. 임시회 기간: 1일,meetings;deadlines;official_notifications,S01-N016-U010;S01-N013-U007,implementation/norms/S01-N012.md#s01-n012-u054
+S01-N012-U055-C001,S01-N012-U055,전체시작,,판정,노동당 대표자,현직 대의원이 실제 당원인지 확인,총비서의 당 대표 지위와 대의원의 당원 신분 검증,,,memberships;appointments,S03-N002-U003,implementation/norms/S01-N012.md#s01-n012-u055
+S01-N012-U055-C002,S01-N012-U055,①,,판정,노동당 대표자,열거 의무 위반을 판단,실제 해임 결정이 있으면 대표자 명의의 해임 경로로 기록,제49조의 징계 확정·제명 건의 요건을 이 경로에 자동 전용하지 않는다. 단일 호만 확인된 사례는 판단 기준 확인,,appointments;legal_decisions;official_notifications,,implementation/norms/S01-N012.md#s01-n012-u055
+S01-N012-U055-C003,S01-N012-U055,1.,S01-N012-U055-C002,판정,노동당 대표자,당의 정치적 향도력 준수 의무 위반 판단,헌법 제4조와 관련 행위 사실을 기록,,,evidence;legal_decisions,S01-N001-U005,implementation/norms/S01-N012.md#s01-n012-u055
+S01-N012-U055-C004,S01-N012-U055,2.,S01-N012-U055-C002,판정,노동당 대표자,당 지시 준수 의무 위반 판단,당 지시 원문과 대상 및 위반으로 판단한 행위 기록,,,party_documents;legal_decisions,,implementation/norms/S01-N012.md#s01-n012-u055
+S01-N012-U055-C005,S01-N012-U055,②,,판정,해임·불복 접수 담당,이 조 제1항 해임에 대한 불복,이 조의 불복 불가를 적용,이 조에 따른 해임에 한하여 적용,,cases;legal_decisions,,implementation/norms/S01-N012.md#s01-n012-u055
+S01-N012-U056-C001,S01-N012-U056,전체시작,,판정,국가사무위원장,대의원 해임 검토,국가사무위원장 재직 및 대의원 현직 사실을 확인,,,appointments,,implementation/norms/S01-N012.md#s01-n012-u056
+S01-N012-U056-C002,S01-N012-U056,①,,판정,국가사무위원장,열거 사유에 해당한다고 판단,실제 해임 결정이 있으면 위원장 명의의 해임 경로로 기록,당적 조건 없음. 단일 호만 확인된 사례는 판단 기준 확인,,appointments;legal_decisions;official_notifications,,implementation/norms/S01-N012.md#s01-n012-u056
+S01-N012-U056-C003,S01-N012-U056,1.,S01-N012-U056-C002,판정,국가사무위원장,인민 신임의 현저한 상실 판단,판단 이유와 입증 자료를 기록,,,legal_decisions;evidence,,implementation/norms/S01-N012.md#s01-n012-u056
+S01-N012-U056-C004,S01-N012-U056,2.,S01-N012-U056-C002,판정,국가사무위원장,대의원 행위가 당과 공화국의 일원적 지도에 반한다고 판단,해당 행위와 판단 이유를 기록,,,legal_decisions;evidence,,implementation/norms/S01-N012.md#s01-n012-u056
+S01-N012-U056-C005,S01-N012-U056,②,,판정,해임·불복 접수 담당,이 조 제1항 해임에 대한 불복,이 조의 불복 불가를 적용,이 조에 따른 해임에 한하여 적용,,cases;legal_decisions,,implementation/norms/S01-N012.md#s01-n012-u056
+S01-N012-U057-C001,S01-N012-U057,전체시작,,판정,최고인민의회·표결 담당,제49조·제49조의2·제49조의3·제49조의4 중 하나 이상을 개정하는 법률안,"재적 대의원 수 N, 찬성 A에서 3×A ≥ 2×N 충족 여부를 기록",출석자 수를 분모로 쓰지 않는다. 개정 표결에 한정하여 제명·해임 안건 표결과 구분,,meetings;legal_decisions,S01-N012-U024;S01-N012-U054;S01-N012-U055;S01-N012-U056,implementation/norms/S01-N012.md#s01-n012-u057
+S01-N012-U050-C001,S01-N012-U050,전체시작,,판정,법제담당,다른 법률과의 관계 확인,현행 제50조에서 적용 범위를 조회,,,documents,,implementation/norms/S01-N012.md#s01-n012-u050
+S01-N012-U050-C002,S01-N012-U050,①,,판정,최고인민의회·법제담당,선거 세부·보수수당·이해충돌 및 윤리·사무처 조직,대상 분야의 별도 법률을 조회하고 그 범위에서 적용,,,documents,,implementation/norms/S01-N012.md#s01-n012-u050
+S01-N012-U050-C003,S01-N012-U050,②,,판정,법제담당,권한·절차에 관한 다른 법률과 충돌,헌법과 법령 위계에 따라 해석·적용,상충하는 규정과 판단 근거를 기록,,documents,S01-N001;S01-N040,implementation/norms/S01-N012.md#s01-n012-u050
+S01-N012-U051-C001,S01-N012-U051,전체시작,,판정,의회·소관기관,회의 또는 위원회 활동 방해 사건,제12장 벌칙의 적용 규정 조회,,,documents,,implementation/norms/S01-N012.md#s01-n012-u051
+S01-N012-U051-C002,S01-N012-U051,①,,판정,행위자·의회 담당,폭력·협박·위력에 의한 회의 또는 위원회 활동 방해,금지 해당 사실과 증빙을 기록,,,cases;meetings;evidence,,implementation/norms/S01-N012.md#s01-n012-u051
+S01-N012-U051-C003,S01-N012-U051,②,,판정,형사·행정 소관기관,제51조제1항 위반의 처벌·제재 검토,관계 형사·행정 법령에 따른 소관과 요건 확인,본조에 독자 형량 또는 제재 수치 없음,,cases;documents,,implementation/norms/S01-N012.md#s01-n012-u051
+S01-N013-U006-C001,S01-N013-U006,전체시작,,판정,의장·상임위원회,정기회 일정 등록,정기회 경로 설정,,,meetings,,implementation/norms/S01-N013.md#s01-n013-u006
+S01-N013-U006-C002,S01-N013-U006,①,,판정,의장·상임위원회,연간 정기회 소집,"연 1회, 소집 기간 5일 범위에서 회기 검토",회기 변경이 있으면 별도 조문을 조회,매년 1회·5일 범위,meetings;deadlines,S01-N013-U008,implementation/norms/S01-N013.md#s01-n013-u006
+S01-N013-U006-C003,S01-N013-U006,②,,판정,상임위원회·의장,개회일·회기일수·주요 의사일정 준비,상임위원회가 안을 마련하고 의장이 공고,,,meetings;official_notifications,,implementation/norms/S01-N013.md#s01-n013-u006
+S01-N013-U007-C001,S01-N013-U007,전체시작,,판정,의장·소집권자,임시회 소집 검토,일반 임시회와 법정 특별 임시회 경로를 대조,,,meetings,,implementation/norms/S01-N013.md#s01-n013-u007
+S01-N013-U007-C002,S01-N013-U007,①,,판정,법정 소집권자,법률상 소집사유 확인,일반 임시회의 소집 기간은 3일 범위. 제49조제4항 등 개별법 특칙 우선,3일의 회기 범위와 소집 결정의 기한은 별도,일반 소집 기간 3일 범위,meetings;deadlines,S01-N012-U023;S01-N012-U054;S01-N016-U010,implementation/norms/S01-N013.md#s01-n013-u007
+S01-N013-U007-C003,S01-N013-U007,②,,판정,소집 요구자,임시회 소집요구서 제출,소집사유·안건 범위·제안자 표시 확인,,,documents;meetings,,implementation/norms/S01-N013.md#s01-n013-u007
+S01-N013-U007-C004,S01-N013-U007,③,,판정,최고인민의회 의장,임시회 요건 확인 완료,개회일과 의사일정 공고,,,meetings;official_notifications,,implementation/norms/S01-N013.md#s01-n013-u007
+S01-N016-U010-C001,S01-N016-U010,전체시작,,판정,상임위원회,최고인민의회 회기관리,소집 결정과 의제·일정 준비 구분,,,meetings,,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N016-U010-C002,S01-N016-U010,①,,판정,상임위원회,제1항에 열거된 임시회 소집 사유,해당 호와 재량 여부를 확인하여 소집 결정 처리,,,meetings;legal_decisions,,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N016-U010-C003,S01-N016-U010,1.,S01-N016-U010-C002,판정,상임위원회,국가적 긴급사안,제1호 소집 결정을 검토,,,meetings,,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N016-U010-C004,S01-N016-U010,2.,S01-N016-U010-C002,판정,상임위원회,국가기관 간 중대한 조정 필요,제2호 소집 결정을 검토,,,meetings,,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N016-U010-C005,S01-N016-U010,3.,S01-N016-U010-C002,판정,상임위원회,대의원의 임시회 소집요구,최고인민의회법 또는 의사규칙의 인원 요건 확인,법정 수치 근거가 없으면 인원 기준 확정 보류,,meetings;documents,,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N016-U010-C007,S01-N016-U010,4.,S01-N016-U010-C002,판정,상임위원회,이 법·다른 법령이 소집 결정을 허용 또는 특별절차를 규정,제4호 경로를 적용하고 특별법상 의무·기한이 있으면 그 기준 적용,,,meetings;deadlines,S01-N012-U054,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N016-U010-C006,S01-N016-U010,②,,판정,상임위원회,회기 준비,"의제 정리, 위원회 회부 및 일정안 마련 가능",,,meetings;documents,,implementation/norms/S01-N016.md#s01-n016-u010
+S01-N025-U013-C001,S01-N025-U013,전체시작,,판정,당 조직 담당·국가 국방기관,중앙군사위원회 지위 및 역할 문의,당 기관의 지위와 인민군의 별도 법정 지휘계통을 확인,,,institutions,S03-N007,implementation/norms/S01-N025.md#s01-n025-u013
+S01-N025-U013-C002,S01-N025-U013,①,,판정,중앙군사위원회,인민군에 대한 당의 역할 결정,노동당 산하 기관의 인민군 정치적 지도 관계를 기록,별도 근거 없는 작전지휘권·인민군 편제상 예속을 생성하지 않는다,,military_unit_relationships;institutions,S01-N025-U008,implementation/norms/S01-N025.md#s01-n025-u013
+S01-N025-U013-C003,S01-N025-U013,②,,판정,중앙군사위원회·관계기관,조직법에 별도로 정해지지 않은 역할,인민군 기본법 제12조를 적용,,,institutions;documents,S01-N024-U013,implementation/norms/S01-N025.md#s01-n025-u013
+S03-N001-U003-C001,S03-N001-U003,전체시작,,판정,당원 신분·당규율 담당,당원 신분·징계 절차,편의 기본원칙 및 보충 규율을 조회,,,documents,,implementation/norms/S03-N001.md#s03-n001-u003
+S03-N001-U003-C002,S03-N001-U003,①,,판정,당원 신분·당규율 담당,당원 신분 처리 또는 당규율 사건,사실을 확인하고 공정·엄정하게 처리,,,memberships;cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u003
+S03-N001-U003-C003,S03-N001-U003,②,,판정,당 조직,당원에 대한 교육·지도·평가·처분,교육·지도·평가를 결합하고 자의적 처분을 금지,,,memberships;cases,,implementation/norms/S03-N001.md#s03-n001-u003
+S03-N001-U003-C004,S03-N001-U003,③,,판정,당원 신분·당규율 담당,제2편에 규정이 없는 사항,"규약의 다른 편, 중앙위원회 규정, 중앙검열·감찰위원회 규정을 조회",,,party_documents;cases,S03-N005;S03-N007,implementation/norms/S03-N001.md#s03-n001-u003
+S03-N001-U015-C001,S03-N001-U015,전체시작,,판정,당원·당 조직,당원의 규율 또는 지시 이행 확인,"조직적 결정, 당 규율·행정지침, 개별 지시를 확인",,,documents,,implementation/norms/S03-N001.md#s03-n001-u015
+S03-N001-U015-C002,S03-N001-U015,①,,판정,당원,당 규율·당 행정지침 및 조직적 결정에 따를 상황,규율 및 행정지침에 충실하고 조직적 결정을 개인적 견해보다 우선 이행,,,party_documents;memberships,S03-N010-U004;S03-N010-U007,implementation/norms/S03-N001.md#s03-n001-u015
+S03-N001-U015-C003,S03-N001-U015,②,,판정,당원,실제 당 지시 발령 및 당원에게 적용,지시의 충실한 이행 여부를 기록,,,party_documents;memberships,,implementation/norms/S03-N001.md#s03-n001-u015
+S03-N001-U017-C001,S03-N001-U017,전체시작,,판정,당원·소속기관,당원과 근무기관 확인,직무·품행·국가기관 근무 여부별 의무를 구분,,,documents,,implementation/norms/S03-N001.md#s03-n001-u017
+S03-N001-U017-C002,S03-N001-U017,①,,판정,당원,국가기관·경제기관·사회조직 등에서 직무를 맡음,담당 직무의 성실 이행 확인,,,memberships;appointments,,implementation/norms/S03-N001.md#s03-n001-u017
+S03-N001-U017-C003,S03-N001-U017,②,,판정,당원,대중 앞에서의 품행,모범적 품행 유지 및 특권적·억압적 행태 금지 확인,,,memberships;cases,,implementation/norms/S03-N001.md#s03-n001-u017
+S03-N001-U017-C004,S03-N001-U017,③,,판정,국가기관 근무 당원,당의 통일적 정책지도에 관련된 직무,정책지도의 존중 의무 적용,국가기관에서 일하는 당원이라는 적용 대상을 확인,,memberships;appointments;party_documents,S01-N001-U061,implementation/norms/S03-N001.md#s03-n001-u017
+S03-N001-U022-C001,S03-N001-U022,전체시작,,판정,당 조직·징계 담당,당원 위반행위 검토,각 호 해당 여부와 징계 절차를 분리하여 기록,,,cases;party_documents,S03-N001-U023;S03-N001-U024,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N001-U022-C002,S03-N001-U022,1.,,판정,당원·징계 담당,"결정 거부·방해, 반대노선 선동 등 조직적 분열 조장 주장",행위·대상 결정·조직적 분열 조장에 관한 사실 확인,공개성을 독립 필수 요건으로 두지 않는다,,cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N001-U022-C003,S03-N001-U022,2.,,판정,당원·징계 담당,부패·금품수수·권한남용·사적 유용 등 주장,청렴의무 위반 사실 확인,,,cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N001-U022-C004,S03-N001-U022,3.,,판정,당원·징계 담당,국가기밀·보호정보 누설 주장,보호대상과 누설 사실 확인,,,cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N001-U022-C005,S03-N001-U022,4.,,판정,당원·징계 담당,허위보고·위조·은닉·파기 등 주장,조직질서 문란 사실 확인,,,cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N001-U022-C006,S03-N001-U022,5.,,판정,당원·징계 담당,대중에 대한 폭언·가혹행위 등 주장,당의 명예를 중대하게 손상했는지 확인,,,cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N001-U022-C007,S03-N001-U022,6.,,판정,당원·징계 담당,기타 규율 위반 주장,당의 기본방향·규율에 대한 중대 위반 여부 확인,,,cases;evidence,,implementation/norms/S03-N001.md#s03-n001-u022
+S03-N002-U002-C001,S03-N002-U002,전체시작,,범위,총비서·당 조직,해당 편의 적용 범위 확인,총비서의 지위·선출·권한과 책임·당내 보고 및 문서발령 관련 사건에 이 편의 실체·절차 조항을 연결,목적 조항만으로 별도 권한이나 정원을 생성하지 않는다,,institutions;party_documents,,implementation/norms/S03-N002.md#s03-n002-u002
+S03-N002-U004-C001,S03-N002-U004,전체시작,,판정,당·국가 선임기관,당·국가·군 일원적 지도 관련 추천,당 추천과 국가법상 선출·취임을 별도 기록,,,appointments;party_documents,,implementation/norms/S03-N002.md#s03-n002-u004
+S03-N002-U004-C002,S03-N002-U004,①,,판정,당,총비서의 국가사무위원장 겸임 추진,국가사무위원장직으로 명시하여 추천,총비서 당선·추천만으로 국가사무위원장 권한이 시작되지 않는다,,appointments;party_documents,S01-N001-U041;S01-N002,implementation/norms/S03-N002.md#s03-n002-u004
+S03-N002-U004-C003,S03-N002-U004,②,,판정,총비서 및 모든 당 조직,겸직 추천 실현을 위한 행위,국가법령이 정한 절차에 따라 통일적으로 행동,,,party_documents;appointments,S01-N002;S01-N011,implementation/norms/S03-N002.md#s03-n002-u004
+S03-N005-U002-C001,S03-N005-U002,전체시작,,범위,중앙위원회,해당 편의 적용 범위 확인,중앙위원회 구성·권한·회의·의결·권한위임·이행점검 관련 사건에 이 편의 실체·절차 조항을 연결,목적 조항만으로 별도 권한이나 정원을 생성하지 않는다,,institutions;party_documents,,implementation/norms/S03-N005.md#s03-n005-u002
+S03-N005-U024-C001,S03-N005-U024,전체시작,,판정,중앙위원회,중앙기구 또는 중앙기구 책임자 안건,안건의 조직개편·임면 성격을 기록,,,meetings;institutions;appointments,,implementation/norms/S03-N005.md#s03-n005-u024
+S03-N005-U024-C002,S03-N005-U024,①,,판정,중앙위원회,당 중앙기구 설치·개편 또는 책임자 임면 안건,중앙위원회의 심의와 결정을 기록,,,meetings;institutions;appointments,S03-N005-U003;S03-N005-U032;S03-N005-U036,implementation/norms/S03-N005.md#s03-n005-u024
+S03-N005-U024-C003,S03-N005-U024,②,,판정,중앙위원회,조직개편 결정,목적·임무·보고체계·보안요건·필요한 자원배치의 원칙 포함 확인,,,institutions;party_documents;reports,,implementation/norms/S03-N005.md#s03-n005-u024
+S03-N007-U002-C001,S03-N007-U002,전체시작,,범위,정치국·중앙군사위원회·중앙검열·감찰위원회,해당 편의 적용 범위 확인,구성·운영·회의와 의결·권한행사·보고·절차 공정성 관련 사건에 이 편의 실체·절차 조항을 연결,목적 조항만으로 별도 권한이나 정원을 생성하지 않는다,,institutions;party_documents,,implementation/norms/S03-N007.md#s03-n007-u002
+S03-N008-U003-C001,S03-N008-U003,전체시작,,판정,지방당위원회,상하급 조직의 법정 범위 확인,해당 지방행정구역과 다른 조직의 관할을 먼저 확인,,,institutions;territories,,implementation/norms/S03-N008.md#s03-n008-u003
+S03-N008-U003-C002,S03-N008-U003,1.,,판정,지방당위원회,제1호 상급 당 기관 확인,당 중앙기구 또는 해당 구역을 관할하는 상급 지방행정구역의 지방당위원회를 연결,동급·인접 구역에 임의 상급권한 부여 금지,,institutions;territories,,implementation/norms/S03-N008.md#s03-n008-u003
+S03-N008-U003-C003,S03-N008-U003,2.,,판정,지방당위원회,제2호 하급 당 조직 확인,해당 구역에 속한 하급 행정구역 지방당위원회와 기층조직을 연결,,,institutions;territories,,implementation/norms/S03-N008.md#s03-n008-u003
+S03-N009-U002-C001,S03-N009-U002,전체시작,,범위,기층조직·상급 당 기관,해당 편의 적용 범위 확인,기층조직 설치·변경·해산·책임체계·조직생활 관련 사건에 이 편의 실체·절차 조항을 연결,목적 조항만으로 별도 권한이나 정원을 생성하지 않는다,,institutions;party_documents,,implementation/norms/S03-N009.md#s03-n009-u002
+S03-N010-U004-C001,S03-N010-U004,전체시작,,판정,당 규범 담당,당 문서·기관 분류,종류별 정의와 규율 효력을 각각 판정,,,party_documents;institutions,S01-N001-U061,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U004-C002,S03-N010-U004,1.,,판정,당 규범 담당,일반적·추상적 규율을 반복 적용하는 문서,당 규범문서인지 확인하고 당 규율 또는 당 행정지침으로 분류,,,party_documents,,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U004-C003,S03-N010-U004,2.,,판정,당 규범 담당,당 규율인지 확인,제2호 열거 유형과 제5조의 위계를 조회,당 행정지침은 규율 범주와 구별,,party_documents,S03-N010-U006;S03-N010-U007,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U004-C004,S03-N010-U004,3.,,판정,중앙위원회·당 규범 담당,중앙 실무부서 여부 판정,조직지도국·선전선동국·대외연락국·전선·연대국 또는 당 규약·당 규율상 설치된 부서의 근거 확인,,,institutions;party_documents,S03-N005-U032;S03-N005-U033;S03-N005-U034;S03-N005-U035;S03-N005-U036,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U004-C005,S03-N010-U004,4.,,판정,당 규범 담당,당 행정지침의 효력 확인,내부집행 통일 문서로 분류하고 직접 대외구속력 제한 적용,헌법 제5조제4항의 정책지침과 직접 구속력을 구분,,party_documents;legal_decisions,S03-N010-U007;S01-N001-U061,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U004-C006,S03-N010-U004,5.,,판정,당 규범 담당,당공용문 등록,당 편찬의 단일 정본 기록,,,party_documents,,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U004-C007,S03-N010-U004,6.,,판정,선전선동국·당 규범 담당,기관지 또는 게재 자료 확인,『노동자의 길』과 편찬기관을 연결,,,party_documents,,implementation/norms/S03-N010.md#s03-n010-u004
+S03-N010-U030-C001,S03-N010-U030,전체시작,,판정,초안 작성기관·중앙위원회,규범 초안 심사,검토·중점심사·협조의 근거와 결과를 각각 기록,,,party_documents;reports,,implementation/norms/S03-N010.md#s03-n010-u030
+S03-N010-U030-C002,S03-N010-U030,①,,판정,초안 작성기관,당 규범 초안 작성,상위 규율 합치·중복충돌·집행가능성 검토 의무 적용,,,party_documents;reports,,implementation/norms/S03-N010.md#s03-n010-u030
+S03-N010-U030-C003,S03-N010-U030,②,,판정,중앙위원회,규율·징계·감찰 관련 규범,절차 공정성·남용 방지 장치를 중점 심사할 수 있다,,,party_documents;reports,,implementation/norms/S03-N010.md#s03-n010-u030
+S03-N010-U030-C004,S03-N010-U030,③,,판정,초안 작성기관·법무성 등 관계 국가기관,국가기관과 정합 검토가 필요한 사안,협조하여 검토할 수 있고 협조 경로와 의견을 기록,협조를 국가기관의 사전승인이나 헌법 외 법령의 당 규율 구속으로 확대하지 않는다,,party_documents;reports,S01-N001-U061,implementation/norms/S03-N010.md#s03-n010-u030

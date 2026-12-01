@@ -4,9 +4,9 @@
 
 |출처|최신 첨부 PDF|쪽수|PDF SHA-256|현행 추출본|
 |---|---|---:|---|---|
-|S01|아르베니아 법전(20261128-101556).pdf|522|`bc62bb3976fff69340e8c73ab74f19ffc9183ccb0131ae75bc420dd8f9b50adf`|[S01.txt](../sources/S01.txt)|
+|S01|아르베니아 법전(20261201-135932).pdf|518|`57e540979fd162488e6ec5b335e91fc9f4c75728ee54c0883b8c5bf0f1416c05`|[S01.txt](../sources/S01.txt)|
 |S02|아르베니아 각종 규칙(7).pdf|371|`7d731c572affcda352bdf4e6b7fee5bb3ffc1c50241b22795f92adfc5cd9d443`|[S02.txt](../sources/S02.txt)|
-|S03|아르베니아 당 규약(5).pdf|102|`5af1ac1ef0f82ef5e5248ca47fc4a819618adc6aa2eb9c755f11168f4166f639`|[S03.txt](../sources/S03.txt)|
+|S03|아르베니아 당 규약(8).pdf|102|`7b188bf4b05576fcd2efdb9be4c32fd63976cc53407db6f9aee0c8dfb1159f89`|[S03.txt](../sources/S03.txt)|
 |S04|아르베니아 청사법(5).pdf|47|`e561b8c0bccb99d9d4b2c1a9e3a1427f66cb24b843411eba86be961048d71bd2`|[S04.txt](../sources/S04.txt)|
 |S05|아르베니아 국가기관기법(9).pdf|4|`76bc797de2cefc82e3253de6c9f4e3dfb2b58122ee5cd296d7cd351d82e67d85`|[S05.txt](../sources/S05.txt)|
 
@@ -27,3 +27,7 @@
 522쪽 전부를 NFC 정규화 및 공백 제거 후 쪽별로 비교했다. 9쪽에서 차이가 확인됐고 6개 원문 단위와 2개 조문의 쪽수에 반영했다. 인민군 부대설치법 제65조제1항의 ‘부여단장’은 이번 PDF 원문에도 명시됐다. 종전 추출본과 원문 단위는 2026-11-27판 커밋에 보존한다.
 
 [교체 전 추출본](https://github.com/riohwlee-droid/Arbenia-New-1/blob/ff85180d23575d7919a8ca1e9c9778f44ab00bf2/sources/S01.txt) · [원문 단위 변경](revision-20261126/SOURCE-UNIT-CHANGES.csv)
+
+## 2026-12-01 법전·당 규약
+
+법전 518쪽과 당 규약 102쪽을 대조하고 현행 추출본과 조문 단위의 위치를 갱신했다. 청사법과 국가기관기법은 기존 추출본과 공백을 제외한 페이지별 문자 대조 결과가 같았다. 각종 규칙은 서식 예시의 말줄임표 글리프 차이 외에 규범 문언이 같아 기존 기준본을 유지했다. [이전 추출본](https://github.com/riohwlee-droid/Arbenia-New-1/tree/8bdbbd53e1b572e5996a89c7d49a091917e59874/sources) · [개정과 폐지 대응](revision-20261201/README.md)

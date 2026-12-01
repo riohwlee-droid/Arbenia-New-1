@@ -89,3 +89,7 @@
 [의회법53](../../implementation/semantic/rules/S01-N012.csv) · [의사규칙85](../../implementation/semantic/rules/S01-N013.csv) · [위원회구성31](../../implementation/semantic/rules/S01-N014.csv) · [사무처33](../../implementation/semantic/rules/S01-N015.csv) · [상임위29](../../implementation/semantic/rules/S01-N016.csv) · [상임사무국21](../../implementation/semantic/rules/S01-N017.csv) · [소관17분기](../../implementation/semantic/rules/COMMITTEE-JURISDICTION.csv).
 
 의안접수→회부→전문/법제심사→본회의→정본→상임공포→게재·시행을 연결한다. 본회의동수재투표와상임위장결정, 위원별정원/임기/겸임/최초회의, 휴회규칙개정미추인장래실효를 별도적용한다. SEM-009/010은 결론의존부분만 확인대기다. [범위와미완](../../implementation/semantic/ASSEMBLY.md) · [48개사례](../../verification/semantic/ASSEMBLY-CASES.csv).
+
+## 법률 거부 및 대의원 제명·해임
+
+헌법 제42조제2항의 법률 거부와 최고인민의회법 제49조부터 제49조의4까지의 [현행 처리 기준](../../implementation/revision-20261201/APPLICATION.md)을 먼저 조회한다. 회기 상태, 건의·송달·소집의 각 시점, 정족수, 실제 직위 변경을 기록한다.

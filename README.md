@@ -1,3 +1,5 @@
+> **2026-12-01 노동당법 폐지 및 연동 개정.** [현행 적용 및 검증](implementation/revision-20261201/README.md)에서 갱신 조문과 대체·폐지 대응을 확인한다.
+
 [현재 진행상황](implementation/ROADMAP.md) · [블랙우드 첫 장면](state/blackwood-initial/README.md)
 
 [2026-11-27 확정 적용 기준](implementation/revision-20261126/APPLICATION.md#2026-11-27-확정-적용-기준) · [개정 반영과 남은 확인](implementation/semantic/issues/OPEN-QUESTIONS-20261127.md) · [원문과 문서 경계](implementation/coverage/README.md)

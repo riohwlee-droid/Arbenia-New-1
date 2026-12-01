@@ -1141,13 +1141,6 @@ S03-N010-U003-C002,S03-N010-U003,,①,S03-N010,implementation/norms/S03-N010.md#
 S03-N010-U003-C003,S03-N010-U003,,②,S03-N010,implementation/norms/S03-N010.md#s03-n010-u003,SEM-S03-N010-U003,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
 S03-N010-U003-C004,S03-N010-U003,,③,S03-N010,implementation/norms/S03-N010.md#s03-n010-u003,SEM-S03-N010-U003,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
 S03-N010-U003-C005,S03-N010-U003,,④,S03-N010,implementation/norms/S03-N010.md#s03-n010-u003,SEM-S03-N010-U003,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C001,S03-N010-U004,,전체시작,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C002,S03-N010-U004,,1.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C003,S03-N010-U004,,2.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C004,S03-N010-U004,,3.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C005,S03-N010-U004,,4.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C006,S03-N010-U004,,5.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
-S03-N010-U004-C007,S03-N010-U004,,6.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,SEM-S03-N010-U004,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
 S03-N010-U008-C001,S03-N010-U008,,전체시작,S03-N010,implementation/norms/S03-N010.md#s03-n010-u008,SEM-S03-N010-U008,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
 S03-N010-U008-C002,S03-N010-U008,,①,S03-N010,implementation/norms/S03-N010.md#s03-n010-u008,SEM-S03-N010-U008,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
 S03-N010-U008-C003,S03-N010-U008,,②,S03-N010,implementation/norms/S03-N010.md#s03-n010-u008,SEM-S03-N010-U008,implementation/semantic/rules/S03-N010.csv,현행 처리 정의 연결
@@ -2007,3 +2000,135 @@ S01-N018-U029-C005,S01-N018-U029,,④,S01-N018,implementation/norms/S01-N018.md#
 S01-N020-U034-C001,S01-N020-U034,,전체시작,S01-N020,implementation/norms/S01-N020.md#s01-n020-u034,SEM-S01-N020-U034,implementation/semantic/rules/S01-N020.csv,현행 원문 및 2026-11-28 적용 기준 연결
 S01-N020-U034-C002,S01-N020-U034,,①,S01-N020,implementation/norms/S01-N020.md#s01-n020-u034,SEM-S01-N020-U034,implementation/semantic/rules/S01-N020.csv,현행 원문 및 2026-11-28 적용 기준 연결
 S01-N020-U034-C003,S01-N020-U034,,②,S01-N020,implementation/norms/S01-N020.md#s01-n020-u034,SEM-S01-N020-U034,implementation/semantic/rules/S01-N020.csv,현행 원문 및 2026-11-28 적용 기준 연결
+S01-N001-U005-C001,S01-N001-U005,,전체시작,S01-N001,implementation/norms/S01-N001.md#s01-n001-u005,S01-N001-U005-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U043-C001,S01-N001-U043,,전체시작,S01-N001,implementation/norms/S01-N001.md#s01-n001-u043,S01-N001-U043-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U043-C002,S01-N001-U043,,①,S01-N001,implementation/norms/S01-N001.md#s01-n001-u043,S01-N001-U043-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U043-C003,S01-N001-U043,,②,S01-N001,implementation/norms/S01-N001.md#s01-n001-u043,S01-N001-U043-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U061-C001,S01-N001-U061,,전체시작,S01-N001,implementation/norms/S01-N001.md#s01-n001-u061,S01-N001-U061-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U061-C002,S01-N001-U061,,①,S01-N001,implementation/norms/S01-N001.md#s01-n001-u061,S01-N001-U061-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U061-C003,S01-N001-U061,,②,S01-N001,implementation/norms/S01-N001.md#s01-n001-u061,S01-N001-U061-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U061-C004,S01-N001-U061,,③,S01-N001,implementation/norms/S01-N001.md#s01-n001-u061,S01-N001-U061-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N001-U061-C005,S01-N001-U061,,④,S01-N001,implementation/norms/S01-N001.md#s01-n001-u061,S01-N001-U061-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C001,S01-N003-U008,,전체시작,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C002,S01-N003-U008,,①,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C003,S01-N003-U008,S01-N003-U008-C002,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C004,S01-N003-U008,S01-N003-U008-C002,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C005,S01-N003-U008,S01-N003-U008-C002,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C006,S01-N003-U008,S01-N003-U008-C002,4.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C006,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C007,S01-N003-U008,S01-N003-U008-C002,5.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C007,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C008,S01-N003-U008,S01-N003-U008-C002,6.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C008,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C009,S01-N003-U008,,②,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C009,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C010,S01-N003-U008,S01-N003-U008-C009,1.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C010,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C011,S01-N003-U008,S01-N003-U008-C009,2.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C011,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C012,S01-N003-U008,S01-N003-U008-C009,3.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C012,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C013,S01-N003-U008,S01-N003-U008-C009,4.,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C013,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C014,S01-N003-U008,,③,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C014,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C015,S01-N003-U008,,④,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C015,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N003-U008-C016,S01-N003-U008,,⑤,S01-N003,implementation/norms/S01-N003.md#s01-n003-u008,S01-N003-U008-C016,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C001,S01-N011-U027,,전체시작,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C002,S01-N011-U027,,①,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C003,S01-N011-U027,S01-N011-U027-C002,1.,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C004,S01-N011-U027,S01-N011-U027-C002,2.,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C005,S01-N011-U027,S01-N011-U027-C002,3.,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C006,S01-N011-U027,S01-N011-U027-C002,4.,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C006,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C007,S01-N011-U027,S01-N011-U027-C002,5.,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C007,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N011-U027-C008,S01-N011-U027,,②,S01-N011,implementation/norms/S01-N011.md#s01-n011-u027,S01-N011-U027-C008,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U015-C001,S01-N012-U015,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u015,S01-N012-U015-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U015-C002,S01-N012-U015,,1.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u015,S01-N012-U015-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U015-C003,S01-N012-U015,,2.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u015,S01-N012-U015-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U015-C004,S01-N012-U015,,3.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u015,S01-N012-U015-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U015-C005,S01-N012-U015,,4.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u015,S01-N012-U015-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U016-C001,S01-N012-U016,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u016,S01-N012-U016-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U016-C002,S01-N012-U016,,1.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u016,S01-N012-U016-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U016-C003,S01-N012-U016,,2.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u016,S01-N012-U016-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U016-C004,S01-N012-U016,,3.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u016,S01-N012-U016-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U016-C005,S01-N012-U016,,4.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u016,S01-N012-U016-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U017-C001,S01-N012-U017,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u017,S01-N012-U017-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U017-C002,S01-N012-U017,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u017,S01-N012-U017-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U017-C003,S01-N012-U017,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u017,S01-N012-U017-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U050-C001,S01-N012-U050,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u050,S01-N012-U050-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U050-C002,S01-N012-U050,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u050,S01-N012-U050-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U050-C003,S01-N012-U050,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u050,S01-N012-U050-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U051-C001,S01-N012-U051,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u051,S01-N012-U051-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U051-C002,S01-N012-U051,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u051,S01-N012-U051-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U051-C003,S01-N012-U051,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u051,S01-N012-U051-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C001,S01-N012-U054,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C002,S01-N012-U054,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C003,S01-N012-U054,S01-N012-U054-C002,1.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C004,S01-N012-U054,S01-N012-U054-C002,2.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C005,S01-N012-U054,S01-N012-U054-C002,3.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C006,S01-N012-U054,S01-N012-U054-C002,4.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C006,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C007,S01-N012-U054,S01-N012-U054-C002,5.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C007,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C008,S01-N012-U054,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C008,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C009,S01-N012-U054,,③,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C009,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U054-C010,S01-N012-U054,,④,S01-N012,implementation/norms/S01-N012.md#s01-n012-u054,S01-N012-U054-C010,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U055-C001,S01-N012-U055,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u055,S01-N012-U055-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U055-C002,S01-N012-U055,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u055,S01-N012-U055-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U055-C003,S01-N012-U055,S01-N012-U055-C002,1.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u055,S01-N012-U055-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U055-C004,S01-N012-U055,S01-N012-U055-C002,2.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u055,S01-N012-U055-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U055-C005,S01-N012-U055,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u055,S01-N012-U055-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U056-C001,S01-N012-U056,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u056,S01-N012-U056-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U056-C002,S01-N012-U056,,①,S01-N012,implementation/norms/S01-N012.md#s01-n012-u056,S01-N012-U056-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U056-C003,S01-N012-U056,S01-N012-U056-C002,1.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u056,S01-N012-U056-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U056-C004,S01-N012-U056,S01-N012-U056-C002,2.,S01-N012,implementation/norms/S01-N012.md#s01-n012-u056,S01-N012-U056-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U056-C005,S01-N012-U056,,②,S01-N012,implementation/norms/S01-N012.md#s01-n012-u056,S01-N012-U056-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N012-U057-C001,S01-N012-U057,,전체시작,S01-N012,implementation/norms/S01-N012.md#s01-n012-u057,S01-N012-U057-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U006-C001,S01-N013-U006,,전체시작,S01-N013,implementation/norms/S01-N013.md#s01-n013-u006,S01-N013-U006-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U006-C002,S01-N013-U006,,①,S01-N013,implementation/norms/S01-N013.md#s01-n013-u006,S01-N013-U006-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U006-C003,S01-N013-U006,,②,S01-N013,implementation/norms/S01-N013.md#s01-n013-u006,S01-N013-U006-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U007-C001,S01-N013-U007,,전체시작,S01-N013,implementation/norms/S01-N013.md#s01-n013-u007,S01-N013-U007-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U007-C002,S01-N013-U007,,①,S01-N013,implementation/norms/S01-N013.md#s01-n013-u007,S01-N013-U007-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U007-C003,S01-N013-U007,,②,S01-N013,implementation/norms/S01-N013.md#s01-n013-u007,S01-N013-U007-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N013-U007-C004,S01-N013-U007,,③,S01-N013,implementation/norms/S01-N013.md#s01-n013-u007,S01-N013-U007-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C001,S01-N016-U010,,전체시작,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C002,S01-N016-U010,,①,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C003,S01-N016-U010,S01-N016-U010-C002,1.,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C004,S01-N016-U010,S01-N016-U010-C002,2.,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C005,S01-N016-U010,S01-N016-U010-C002,3.,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C007,S01-N016-U010,S01-N016-U010-C002,4.,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C007,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N016-U010-C006,S01-N016-U010,,②,S01-N016,implementation/norms/S01-N016.md#s01-n016-u010,S01-N016-U010-C006,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N025-U013-C001,S01-N025-U013,,전체시작,S01-N025,implementation/norms/S01-N025.md#s01-n025-u013,S01-N025-U013-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N025-U013-C002,S01-N025-U013,,①,S01-N025,implementation/norms/S01-N025.md#s01-n025-u013,S01-N025-U013-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N025-U013-C003,S01-N025-U013,,②,S01-N025,implementation/norms/S01-N025.md#s01-n025-u013,S01-N025-U013-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U003-C001,S03-N001-U003,,전체시작,S03-N001,implementation/norms/S03-N001.md#s03-n001-u003,S03-N001-U003-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U003-C002,S03-N001-U003,,①,S03-N001,implementation/norms/S03-N001.md#s03-n001-u003,S03-N001-U003-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U003-C003,S03-N001-U003,,②,S03-N001,implementation/norms/S03-N001.md#s03-n001-u003,S03-N001-U003-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U003-C004,S03-N001-U003,,③,S03-N001,implementation/norms/S03-N001.md#s03-n001-u003,S03-N001-U003-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U015-C001,S03-N001-U015,,전체시작,S03-N001,implementation/norms/S03-N001.md#s03-n001-u015,S03-N001-U015-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U015-C002,S03-N001-U015,,①,S03-N001,implementation/norms/S03-N001.md#s03-n001-u015,S03-N001-U015-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U015-C003,S03-N001-U015,,②,S03-N001,implementation/norms/S03-N001.md#s03-n001-u015,S03-N001-U015-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U017-C001,S03-N001-U017,,전체시작,S03-N001,implementation/norms/S03-N001.md#s03-n001-u017,S03-N001-U017-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U017-C002,S03-N001-U017,,①,S03-N001,implementation/norms/S03-N001.md#s03-n001-u017,S03-N001-U017-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U017-C003,S03-N001-U017,,②,S03-N001,implementation/norms/S03-N001.md#s03-n001-u017,S03-N001-U017-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U017-C004,S03-N001-U017,,③,S03-N001,implementation/norms/S03-N001.md#s03-n001-u017,S03-N001-U017-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C001,S03-N001-U022,,전체시작,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C002,S03-N001-U022,,1.,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C003,S03-N001-U022,,2.,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C004,S03-N001-U022,,3.,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C005,S03-N001-U022,,4.,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C006,S03-N001-U022,,5.,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C006,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N001-U022-C007,S03-N001-U022,,6.,S03-N001,implementation/norms/S03-N001.md#s03-n001-u022,S03-N001-U022-C007,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N002-U002-C001,S03-N002-U002,,전체시작,S03-N002,implementation/norms/S03-N002.md#s03-n002-u002,S03-N002-U002-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N002-U004-C001,S03-N002-U004,,전체시작,S03-N002,implementation/norms/S03-N002.md#s03-n002-u004,S03-N002-U004-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N002-U004-C002,S03-N002-U004,,①,S03-N002,implementation/norms/S03-N002.md#s03-n002-u004,S03-N002-U004-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N002-U004-C003,S03-N002-U004,,②,S03-N002,implementation/norms/S03-N002.md#s03-n002-u004,S03-N002-U004-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N005-U002-C001,S03-N005-U002,,전체시작,S03-N005,implementation/norms/S03-N005.md#s03-n005-u002,S03-N005-U002-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N005-U024-C001,S03-N005-U024,,전체시작,S03-N005,implementation/norms/S03-N005.md#s03-n005-u024,S03-N005-U024-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N005-U024-C002,S03-N005-U024,,①,S03-N005,implementation/norms/S03-N005.md#s03-n005-u024,S03-N005-U024-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N005-U024-C003,S03-N005-U024,,②,S03-N005,implementation/norms/S03-N005.md#s03-n005-u024,S03-N005-U024-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N007-U002-C001,S03-N007-U002,,전체시작,S03-N007,implementation/norms/S03-N007.md#s03-n007-u002,S03-N007-U002-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N008-U003-C001,S03-N008-U003,,전체시작,S03-N008,implementation/norms/S03-N008.md#s03-n008-u003,S03-N008-U003-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N008-U003-C002,S03-N008-U003,,1.,S03-N008,implementation/norms/S03-N008.md#s03-n008-u003,S03-N008-U003-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N008-U003-C003,S03-N008-U003,,2.,S03-N008,implementation/norms/S03-N008.md#s03-n008-u003,S03-N008-U003-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N009-U002-C001,S03-N009-U002,,전체시작,S03-N009,implementation/norms/S03-N009.md#s03-n009-u002,S03-N009-U002-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C001,S03-N010-U004,,전체시작,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C002,S03-N010-U004,,1.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C003,S03-N010-U004,,2.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C004,S03-N010-U004,,3.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C005,S03-N010-U004,,4.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C005,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C006,S03-N010-U004,,5.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C006,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U004-C007,S03-N010-U004,,6.,S03-N010,implementation/norms/S03-N010.md#s03-n010-u004,S03-N010-U004-C007,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U030-C001,S03-N010-U030,,전체시작,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C001,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U030-C002,S03-N010-U030,,①,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U030-C003,S03-N010-U030,,②,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S03-N010-U030-C004,S03-N010-U030,,③,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
