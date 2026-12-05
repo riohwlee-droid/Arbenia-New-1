@@ -12,6 +12,8 @@
 
 ## 적용과 검증
 
+[전문 분야 판정표·절차·장부의 후속 대조](PROCEDURE-CHECK.md)에서 직책기 배치와 형사 선고·집행의 현행 경로를 확인한다.
+
 - 배치 지침 제8조제2항·제3항으로 R21-ISS-008의 배치 순서가 확정되어 미해결 원장에서 제거했다. 같은 사람이 A와 C를 가진 경우 일반 순위 A–B–C를 A–C–B로 조정한 뒤 제7조를 적용한다.
 - [원문 단위 대응](SOURCE-UNIT-CHANGES.csv) 11개, [쪽수 이동](SOURCE-PAGE-MOVES.csv) 198개, [항·호 대응](CLAUSE-ID-CHANGES.csv), [개정 항별 처리](CLAUSE-RULES.csv), [회귀 판정 명세](VERIFICATION.csv)를 갱신했다. 원문 단위 7,029개와 문자 구간 34,040개를 집계했다.
 - [직전 판본](https://github.com/riohwlee-droid/Arbenia-New-1/tree/f6a9225b05ae1df9c335550e8bcd7c3948b0a38e)에서 개정 전 문언을 확인할 수 있다. [현행 출처](../SOURCES.md) · [현행 적용대장](../revision-20261126/ACTIVE-UNIT-GATE.csv)
