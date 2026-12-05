@@ -1,0 +1,7 @@
+person_id,age_at_award,kind,award,source
+INIT-P-001,22,훈장,제2급 붉은기훈장,sources/BLACKWOOD-CAREER.txt
+INIT-P-001,24,훈장,제1급 붉은기훈장,sources/BLACKWOOD-CAREER.txt
+INIT-P-001,24,칭호,사회주의노력영웅 칭호,sources/BLACKWOOD-CAREER.txt
+INIT-P-001,26,훈장,제1급 조국수호훈장,sources/BLACKWOOD-CAREER.txt
+INIT-P-001,29,훈장,아르베니아공화국영웅훈장,sources/BLACKWOOD-CAREER.txt
+INIT-P-001,29,칭호,아르베니아공화국영웅 칭호,sources/BLACKWOOD-CAREER.txt

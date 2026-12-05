@@ -20,3 +20,8 @@
 
 - SRC-MEM-06 · 아르베니아 주요 구성원 명단(6).pdf, 1쪽. SHA-256 93ca0a4a32a514e00d4906ac4c0dc73af0f6f44aa5a945a83c27e35ccfcb403f
 - SRC-BIO-06 · 윌리엄 블랙우드 경력표(6).pdf, 2쪽. SHA-256 7e184e6805ecbdeea8c9ce6bded1e386e79250e33a170bd8c3ae1ba9dd3af9e0
+
+## 현행 인물 참고자료
+
+- [주요 구성원 명단](../../sources/MEMBERS.txt)에서 롤런드 콜의 직위를 당 전선·연대국장으로 조회한다. [중앙검열·감찰위원회 명단](central-inspection-roster.csv)은 위원장·부위원장, 당연직 상임위원 2인과 명단상 위원 8인을 구분한다.
+- [윌리엄 블랙우드 경력표](../../sources/BLACKWOOD-CAREER.txt)와 [수훈 기록](awards.csv)은 22·24·26·29세의 훈장·칭호를 기록한다.

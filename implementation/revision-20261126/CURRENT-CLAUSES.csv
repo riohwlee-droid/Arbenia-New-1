@@ -1769,11 +1769,6 @@ S01-N055-U018-C001,S01-N055-U018,,전체시작,S01-N055,implementation/norms/S01
 S01-N055-U018-C002,S01-N055-U018,,①,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
 S01-N055-U018-C003,S01-N055-U018,,②,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
 S01-N055-U018-C004,S01-N055-U018,,③,S01-N055,implementation/norms/S01-N055.md#s01-n055-u018,SEM-S01-N055-U018,implementation/semantic/rules/S01-N055.csv,확정 적용 기준 연결
-S04-N007-U009-C001,S04-N007-U009,,전체시작,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
-S04-N007-U009-C002,S04-N007-U009,,①,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
-S04-N007-U009-C003,S04-N007-U009,,②,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
-S04-N007-U009-C004,S04-N007-U009,,③,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
-S04-N007-U009-C005,S04-N007-U009,,④,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,확정 적용 기준 연결
 S01-N020-U008-C001,S01-N020-U008,,전체시작,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 원문 및 2026-11-28 적용 기준 연결
 S01-N020-U008-C002,S01-N020-U008,,①,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 원문 및 2026-11-28 적용 기준 연결
 S01-N020-U008-C003,S01-N020-U008,,②,S01-N020,implementation/norms/S01-N020.md#s01-n020-u008,SEM-S01-N020-U008,implementation/semantic/rules/S01-N020.csv,현행 원문 및 2026-11-28 적용 기준 연결
@@ -2132,3 +2127,73 @@ S03-N010-U030-C001,S03-N010-U030,,전체시작,S03-N010,implementation/norms/S03
 S03-N010-U030-C002,S03-N010-U030,,①,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C002,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
 S03-N010-U030-C003,S03-N010-U030,,②,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C003,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
 S03-N010-U030-C004,S03-N010-U030,,③,S03-N010,implementation/norms/S03-N010.md#s03-n010-u030,S03-N010-U030-C004,implementation/revision-20261201/CLAUSE-RULES.csv,현행 항·호 처리 정의 연결
+S01-N034-U029-C001,S01-N034-U029,,전체시작,S01-N034,implementation/norms/S01-N034.md#s01-n034-u029,SEM-S01-N034-U029,implementation/semantic/rules/S01-N034.csv,현행 처리 정의 연결
+S01-N034-U029-C002,S01-N034-U029,,①,S01-N034,implementation/norms/S01-N034.md#s01-n034-u029,SEM-S01-N034-U029,implementation/semantic/rules/S01-N034.csv,현행 처리 정의 연결
+S01-N034-U029-C005,S01-N034-U029,,② <삭제>,S01-N034,implementation/norms/S01-N034.md#s01-n034-u029,,,삭제 표지
+S01-N034-U029-C004,S01-N034-U029,,③,S01-N034,implementation/norms/S01-N034.md#s01-n034-u029,SEM-S01-N034-U029,implementation/semantic/rules/S01-N034.csv,현행 처리 정의 연결
+S01-N035-U037-C001,S01-N035-U037,,전체시작,S01-N035,implementation/norms/S01-N035.md#s01-n035-u037,SEM-S01-N035-U037,implementation/semantic/rules/S01-N035.csv,현행 처리 정의 연결
+S01-N035-U037-C002,S01-N035-U037,,①,S01-N035,implementation/norms/S01-N035.md#s01-n035-u037,SEM-S01-N035-U037,implementation/semantic/rules/S01-N035.csv,현행 처리 정의 연결
+S01-N035-U037-C003,S01-N035-U037,,②,S01-N035,implementation/norms/S01-N035.md#s01-n035-u037,SEM-S01-N035-U037,implementation/semantic/rules/S01-N035.csv,현행 처리 정의 연결
+S01-N035-U037-C004,S01-N035-U037,,③,S01-N035,implementation/norms/S01-N035.md#s01-n035-u037,SEM-S01-N035-U037,implementation/semantic/rules/S01-N035.csv,현행 처리 정의 연결
+S01-N036-U036-C001,S01-N036-U036,,전체시작,S01-N036,implementation/norms/S01-N036.md#s01-n036-u036,SEM-S01-N036-U036,implementation/semantic/rules/S01-N036.csv,현행 처리 정의 연결
+S01-N036-U036-C002,S01-N036-U036,,①,S01-N036,implementation/norms/S01-N036.md#s01-n036-u036,SEM-S01-N036-U036,implementation/semantic/rules/S01-N036.csv,현행 처리 정의 연결
+S01-N036-U036-C005,S01-N036-U036,,② <삭제>,S01-N036,implementation/norms/S01-N036.md#s01-n036-u036,,,삭제 표지
+S01-N036-U036-C004,S01-N036-U036,,③,S01-N036,implementation/norms/S01-N036.md#s01-n036-u036,SEM-S01-N036-U036,implementation/semantic/rules/S01-N036.csv,현행 처리 정의 연결
+S01-N052-U003-C001,S01-N052-U003,,전체시작,S01-N052,implementation/norms/S01-N052.md#s01-n052-u003,SEM-S01-N052-U003,implementation/semantic/rules/S01-N052.csv,현행 처리 정의 연결
+S01-N052-U003-C002,S01-N052-U003,,①,S01-N052,implementation/norms/S01-N052.md#s01-n052-u003,SEM-S01-N052-U003,implementation/semantic/rules/S01-N052.csv,현행 처리 정의 연결
+S01-N052-U003-C003,S01-N052-U003,,②,S01-N052,implementation/norms/S01-N052.md#s01-n052-u003,SEM-S01-N052-U003,implementation/semantic/rules/S01-N052.csv,현행 처리 정의 연결
+S01-N052-U003-C004,S01-N052-U003,,③,S01-N052,implementation/norms/S01-N052.md#s01-n052-u003,SEM-S01-N052-U003,implementation/semantic/rules/S01-N052.csv,현행 처리 정의 연결
+S01-N052-U003-C005,S01-N052-U003,,④,S01-N052,implementation/norms/S01-N052.md#s01-n052-u003,SEM-S01-N052-U003,implementation/semantic/rules/S01-N052.csv,현행 처리 정의 연결
+S04-N004-U004-C001,S04-N004-U004,,전체시작,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C002,S04-N004-U004,,1.,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C003,S04-N004-U004,,①,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C004,S04-N004-U004,,②,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C005,S04-N004-U004,,③,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C006,S04-N004-U004,,④,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C007,S04-N004-U004,,⑤,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C008,S04-N004-U004,S04-N004-U004-C007,2.,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C009,S04-N004-U004,,①,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C010,S04-N004-U004,,②,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C011,S04-N004-U004,,③,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C012,S04-N004-U004,,④,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C013,S04-N004-U004,,⑤,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C014,S04-N004-U004,,⑥,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C015,S04-N004-U004,,⑦,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N004-U004-C016,S04-N004-U004,,⑧,S04-N004,implementation/norms/S04-N004.md#s04-n004-u004,SEM-S04-N004-U004,implementation/semantic/rules/S04-N004.csv,현행 처리 정의 연결
+S04-N005-U021-C001,S04-N005-U021,,전체시작,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C002,S04-N005-U021,,①,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C003,S04-N005-U021,S04-N005-U021-C002,1.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C004,S04-N005-U021,S04-N005-U021-C002,2.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C005,S04-N005-U021,S04-N005-U021-C002,3.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C006,S04-N005-U021,S04-N005-U021-C002,4.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C007,S04-N005-U021,S04-N005-U021-C002,5.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C008,S04-N005-U021,S04-N005-U021-C002,6.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C009,S04-N005-U021,,②,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C010,S04-N005-U021,,③,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C011,S04-N005-U021,S04-N005-U021-C010,1.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C012,S04-N005-U021,S04-N005-U021-C010,2.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C013,S04-N005-U021,S04-N005-U021-C010,3.,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C014,S04-N005-U021,,④,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U021-C015,S04-N005-U021,,⑤,S04-N005,implementation/norms/S04-N005.md#s04-n005-u021,SEM-S04-N005-U021,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U023-C001,S04-N005-U023,,전체시작,S04-N005,implementation/norms/S04-N005.md#s04-n005-u023,SEM-S04-N005-U023,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U023-C002,S04-N005-U023,,①,S04-N005,implementation/norms/S04-N005.md#s04-n005-u023,SEM-S04-N005-U023,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N005-U023-C003,S04-N005-U023,,②,S04-N005,implementation/norms/S04-N005.md#s04-n005-u023,SEM-S04-N005-U023,implementation/semantic/rules/S04-N005.csv,현행 처리 정의 연결
+S04-N006-U010-C001,S04-N006-U010,,전체시작,S04-N006,implementation/norms/S04-N006.md#s04-n006-u010,SEM-S04-N006-U010,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U010-C002,S04-N006-U010,,①,S04-N006,implementation/norms/S04-N006.md#s04-n006-u010,SEM-S04-N006-U010,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U010-C003,S04-N006-U010,,②,S04-N006,implementation/norms/S04-N006.md#s04-n006-u010,SEM-S04-N006-U010,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U010-C004,S04-N006-U010,,③,S04-N006,implementation/norms/S04-N006.md#s04-n006-u010,SEM-S04-N006-U010,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U010-C005,S04-N006-U010,,④,S04-N006,implementation/norms/S04-N006.md#s04-n006-u010,SEM-S04-N006-U010,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U020-C001,S04-N006-U020,,전체시작,S04-N006,implementation/norms/S04-N006.md#s04-n006-u020,SEM-S04-N006-U020,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U020-C004,S04-N006-U020,,①,S04-N006,implementation/norms/S04-N006.md#s04-n006-u020,SEM-S04-N006-U020,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U020-C003,S04-N006-U020,,②,S04-N006,implementation/norms/S04-N006.md#s04-n006-u020,SEM-S04-N006-U020,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N006-U020-C005,S04-N006-U020,,③,S04-N006,implementation/norms/S04-N006.md#s04-n006-u020,SEM-S04-N006-U020,implementation/semantic/rules/S04-N006.csv,현행 처리 정의 연결
+S04-N007-U009-C001,S04-N007-U009,,전체시작,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U009-C002,S04-N007-U009,,①,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U009-C003,S04-N007-U009,,②,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U009-C004,S04-N007-U009,,③,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U009-C005,S04-N007-U009,,④,S04-N007,implementation/norms/S04-N007.md#s04-n007-u009,SEM-S04-N007-U009,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U010-C001,S04-N007-U010,,전체시작,S04-N007,implementation/norms/S04-N007.md#s04-n007-u010,SEM-S04-N007-U010,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U010-C002,S04-N007-U010,,①,S04-N007,implementation/norms/S04-N007.md#s04-n007-u010,SEM-S04-N007-U010,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U010-C003,S04-N007-U010,,②,S04-N007,implementation/norms/S04-N007.md#s04-n007-u010,SEM-S04-N007-U010,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U010-C004,S04-N007-U010,,③,S04-N007,implementation/norms/S04-N007.md#s04-n007-u010,SEM-S04-N007-U010,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
+S04-N007-U010-C005,S04-N007-U010,,④,S04-N007,implementation/norms/S04-N007.md#s04-n007-u010,SEM-S04-N007-U010,implementation/semantic/rules/S04-N007.csv,현행 처리 정의 연결
