@@ -4,9 +4,9 @@
 
 |출처|최신 첨부 PDF|쪽수|PDF SHA-256|현행 추출본|
 |---|---|---:|---|---|
-|S01|아르베니아 법전(20261207-102744).pdf|522|`93be5501f8f0011b9540c1af5f9cecafafc72822fb64b259ad2f9aadcc369b8a`|[S01.txt](../sources/S01.txt)|
+|S01|아르베니아 법전(20261207-155706).pdf|522|`50a2ac1ba0898987e7b00dc66333fdf915aca7652842684b2aa1ab50fecafacd`|[S01.txt](../sources/S01.txt)|
 |S02|아르베니아 각종 규칙(20261206-001553).pdf|371|`89b15f99b2c96c1a95bc2d36d10138b33cfbe5e6ffa99e088c5d77fbd92cb8c2`|[S02.txt](../sources/S02.txt)|
-|S03|아르베니아 당 규약(20261206-072055).pdf|102|`7cf4922ac283b7309fa44edcd49e7af8ee512b4cab509db36a999b06f1662dc7`|[S03.txt](../sources/S03.txt)|
+|S03|아르베니아 당 규약(20261207-155706).pdf|102|`56c37886f8cb3c5132027e96bdaefe3e4047aa71e4cdc89f45fd15387672d4d0`|[S03.txt](../sources/S03.txt)|
 |S04|아르베니아 청사법(20261206-001551).pdf|48|`12477f2bc9b784289ec7001e892ea8fccd2efd5c1d7b4e06879b4d3ba79e1f4a`|[S04.txt](../sources/S04.txt)|
 |S05|아르베니아 국가기관기법(20261207-102744).pdf|4|`529c978ad2d125f4de306e39588397b28e90f21364f2ee4fadbff5000c33bdd0`|[S05.txt](../sources/S05.txt)|
 
@@ -67,3 +67,9 @@ S01 최고인민의회법 제49조제4항의 ‘송달받은 날아’를 ‘송
 법전 522쪽과 국가기관기법 4쪽의 본문을 NFC 정규화 및 공백 제거 후 이전 추출본과 대조했다. 국가상징법 제4조제4항의 로마자 국호와 형벌에 관한 법률 제80조를 교체하고, 법전 274–275쪽의 국가사무위원장령 제4102호를 별도 규범으로 등록했다. 페이지 구분을 제외한 본문 차이는 이 세 건이다. 법전의 [이동 단위 1,038개의 쪽수](revision-20261207/SOURCE-PAGE-MOVES.csv)를 갱신했고 내용이 같은 단위에는 기존 문자 구간과 ID를 사용한다.
 
 [반영 내역](revision-20261207/README.md) · [직전 추출본](https://github.com/riohwlee-droid/Arbenia-New-1/tree/4b9e3fa2bfd21a824fcb40d1f86101c8c38d4665/sources)
+
+## 2026-12-07 후속 법전·당 규약
+
+법전 522쪽과 당 규약 102쪽을 직전 추출본과 대조했다. 개행과 공백을 제외한 본문 차이는 제4102호 제1조 교체, 제2조제1항제9호 신설, 당 강령 제3조제2항 교체 세 건이다. 법전 274–289쪽의 재조판으로 인용 범위가 바뀐 원문 단위 10개의 위치를 갱신했다. 당 규약의 페이지별 본문 차이는 96쪽에만 있다.
+
+[후속 반영 내역](revision-20261207/README.md#후속-첨부본-반영) · [법전 인용 쪽수 변경](revision-20261207/FOLLOWUP-PAGE-MOVES.csv) · [직전 추출본](https://github.com/riohwlee-droid/Arbenia-New-1/tree/f2fa5e425d159803f04939b47cd3da00332b6b6f/sources)
