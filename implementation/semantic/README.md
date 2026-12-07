@@ -1,3 +1,5 @@
+> [국가사무위원장령 제4102호의 항·호 적용](../revision-20261207/README.md) · [조문별 처리표](rules/S01-X004.csv)
+
 > **2026-12-01 노동당법 폐지 및 연동 개정.** [현행 적용 및 검증](../revision-20261201/README.md)에서 갱신 조문과 대체·폐지 대응을 확인한다.
 
 > **현행 판정 필수:** 2026-11-26 이후 개정된 단위의 종전 파생 규칙은 자동 적용하지 않는다. [현행 적용 게이트](https://github.com/riohwlee-droid/Arbenia-New-1/blob/main/implementation/revision-20261126/SYNC-GATE.md)와 현행 적용대장부터 조회한다.

@@ -2176,7 +2176,7 @@ S01-N053-U002,S01-N053,제1조(목적),,원문경로만 연결/개별 의미분�
 S01-N053-U003,S01-N053,제2조(적용대상),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u003
 S01-N053-U004,S01-N053,제3조(삭제) <삭제>,,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u004
 S01-N053-U005,S01-N053,제4조(삭제) <삭제>,,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u005
-S01-N053-U006,S01-N053,제5조(반공화국전복),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u006
+S01-N053-U006,S01-N053,제5조(반공화국전복),SEM-S01-N053-U006,현행 조문·항호 수동 처리 연결,implementation/norms/S01-N053.md#s01-n053-u006
 S01-N053-U007,S01-N053,제6조(국가분열),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u007
 S01-N053-U008,S01-N053,제7조(간첩),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u008
 S01-N053-U009,S01-N053,제8조(적국원조),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u009
@@ -2251,8 +2251,13 @@ S01-N053-U077,S01-N053,제76조(자수와 공로),,원문경로만 연결/개별
 S01-N053-U078,S01-N053,제77조(법인의 책임),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u078
 S01-N053-U079,S01-N053,제78조(부가형의 병과),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u079
 S01-N053-U080,S01-N053,제79조(특별관리 대상),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u080
-S01-N053-U081,S01-N053,제80조(위임사항),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u081
+S01-N053-U081,S01-N053,제80조(위임사항),SEM-S01-N053-U081,현행 조문·항호 수동 처리 연결,implementation/norms/S01-N053.md#s01-n053-u081
 S01-N053-U082,S01-N053,제1조(시행일),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N053.md#s01-n053-u082
+S01-X004-U001,S01-X004,표제·전문·발령정보,SEM-S01-X004-U001,현행 조문·항호 수동 처리 연결,implementation/norms/S01-X004.md#s01-x004-u001
+S01-X004-U002,S01-X004,제1조(목적),SEM-S01-X004-U002,현행 조문·항호 수동 처리 연결,implementation/norms/S01-X004.md#s01-x004-u002
+S01-X004-U003,S01-X004,제2조(대상 조항의 적용범위),SEM-S01-X004-U003,현행 조문·항호 수동 처리 연결,implementation/norms/S01-X004.md#s01-x004-u003
+S01-X004-U004,S01-X004,제3조(적용범위의 예외),SEM-S01-X004-U004,현행 조문·항호 수동 처리 연결,implementation/norms/S01-X004.md#s01-x004-u004
+S01-X004-U005,S01-X004,제1조(시행일),SEM-S01-X004-U005,현행 조문·항호 수동 처리 연결,implementation/norms/S01-X004.md#s01-x004-u005
 S01-N054-U001,S01-N054,표제·전문·발령정보,,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N054.md#s01-n054-u001
 S01-N054-U002,S01-N054,제1조(목적),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N054.md#s01-n054-u002
 S01-N054-U003,S01-N054,제2조(정의),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S01-N054.md#s01-n054-u003
@@ -6993,7 +6998,7 @@ S04-N013-U001,S04-N013,문서 전체(비조문형),,원문경로만 연결/개�
 S05-N001-U001,S05-N001,제1조(목적),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u001
 S05-N001-U002,S05-N001,제2조(기본원칙),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u002
 S05-N001-U003,S05-N001,제3조(국기),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u003
-S05-N001-U004,S05-N001,제4조(국장),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u004
+S05-N001-U004,S05-N001,제4조(국장),SEM-S05-N001-U004,현행 조문·항호 수동 처리 연결,implementation/norms/S05-N001.md#s05-n001-u004
 S05-N001-U005,S05-N001,제5조(국가),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u005
 S05-N001-U006,S05-N001,제6조(국새),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u006
 S05-N001-U007,S05-N001,제7조(표어),,원문경로만 연결/개별 의미분해 미완,implementation/norms/S05-N001.md#s05-n001-u007
